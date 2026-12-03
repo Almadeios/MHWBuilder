@@ -46,7 +46,9 @@
     "predesktop:build": "npm run data:check",
     "predesktop:ci-build": "npm run data:check",
     "predesktop:portable": "npm run data:check",
-    "data:editor": "node scripts/data-editor.mjs"
+    "data:editor": "node scripts/data-editor.mjs",
+    "release": "node scripts/publish-update.mjs",
+    "release:status": "node scripts/publish-update.mjs --status"
   },
   "devDependencies": {
     "@playwright/test": "^1.61.1",

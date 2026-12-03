@@ -51,14 +51,13 @@ test('bounds targeted recommendation exploration', async({ page }) => {
   expect(Date.now() - startedAt).toBeLessThan(70000);
 });
 
-test('opens the discoverable builder help', async({ page }) => {
+test('navigates between search and general preferences', async({ page }) => {
   await page.goto('./');
-  await page.getByRole('button', { name: 'Open builder help' }).click();
-
-  await expect(page.getByRole('dialog', { name: 'Builder Help' })).toBeVisible();
-  await expect(page.getByRole('heading', {
-    name: 'Skills, Set Bonuses, and Group Skills'
-  })).toBeVisible();
+  await page.getByRole('tab', { name: 'Settings', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'General preferences' })).toBeVisible();
+  await page.getByRole('tab', { name: 'Search', exact: true }).click();
+  await expect(page.getByRole('tab', { name: 'Search', exact: true })).toHaveAttribute('aria-selected', 'true');
+  await expect(page.getByRole('heading', { name: 'General preferences' })).not.toBeVisible();
 });
 
 test('opens a shared set as a preview without changing pages or auto-saving it', async({ page }) => {

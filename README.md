@@ -4,6 +4,10 @@ A tool to help you find gear sets with the skills you want in Monster Hunter Wil
 
 ## Development
 
+To publish both apps, follow [Publishing updates](docs/publishing-updates.md).
+Use `npm run release -- 0.1.7` with the next unused version, then
+`npm run release:status` to check the result.
+
 This project uses Vite for development and production builds, and Vitest for the test suite.
 
 ```sh
