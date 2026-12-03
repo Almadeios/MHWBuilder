@@ -392,6 +392,11 @@ key entry can produce incorrect cached results.
 8. DATA MODEL AND JSON DATA
 ---------------------------
 
+Authoring source: data/master/. See docs/game-data-authoring.md.
+Use npm run data:clone, data:validate, data:preview and data:generate.
+The generator owns the compact/detailed catalogs, ID maps and derived skill indexes.
+Builds check generated data freshness; old manual/raw imports are references only.
+
 Compact data is used in the hot optimizer path:
   data/compact/head.json, chest.json, arms.json, waist.json, legs.json
   data/compact/talisman.json

@@ -1900,3 +1900,14 @@ html::-webkit-scrollbar-thumb:hover { background: #73808a; }
 @media (max-width: 900px) {
   .workspace-masthead { display: none; }
 }
+
+.armor-blacklist-button {
+    background: none;
+    border: 0;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+.armor-blacklist-button:hover { text-decoration: underline; }
+.armor-blacklist-button:focus-visible { outline: 2px solid skyblue; }

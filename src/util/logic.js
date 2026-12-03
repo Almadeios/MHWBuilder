@@ -1,6 +1,9 @@
 import { createSkillCapacity, pieceSkillCapacity, remainingSkillCapacity, canReachRequiredSkills } from './skillReachability';
 import { createBonusCapacity, remainingBonusCapacity, canReachRequiredBonuses } from './bonusReachability';
 import { compareBuildValue, partialBuildValue, socketCapacity } from './buildValue';
+import { configuredResistanceSkills, hasConfiguredEffects, hasConfiguredResistance, resistanceSkillsForElements } from './configuredEffects';
+import { ELEMENTS, RESISTANCE_BONUSES, defenseResistanceBonus, hasResistanceTargets, resistanceSkills,
+    resistanceStateKey, sumPieceResistances, totalResistances } from './elementalResistance';
 import TALISMANS from "../data/compact/talisman.json";
 import DECO_INVENTORY from "../data/user/deco-inventory.json";
 import DECORATIONS from "../data/compact/decoration.json";
@@ -110,6 +113,7 @@ export const buildSearchCacheKey = parameters => {
     const params = parameters || {};
     const normalizedParams = {
         version: SEARCH_CACHE_VERSION,
+        elementalResistances: normalizeQueryMap(params.elementalResistances),
         disableSkillPruning: params.disableSkillPruning !== false,
         disableMatchingCache: Boolean(params.disableMatchingCache),
         skills: normalizeQueryMap(params.skills),
@@ -299,18 +303,27 @@ export const getBestArmor = (
     customTalismans = [],
     useOnlyOwnedTalismans = false,
     customDecorations = [],
-    rank = "high"
+    rank = "high",
+    elementalResistances = {}
 ) => {
     // const fullDataFile = getJsonFromType("armor");
     const fullDataFile = Object.fromEntries(
         Object.entries(getJsonFromType("armor")).filter(([name]) => !INTERNAL_BLACKMAP[name])
     );
 
+    const customTalismanMap = customTalismansToCompact(customTalismans);
+    const generatedTalismans = useOnlyOwnedTalismans ? {} : generateTalismans(skills);
+    const talismans = {
+        ...TALISMANS,
+        ...generatedTalismans,
+        ...customTalismanMap
+    };
+
     const mandatory = {};
     mandatoryPieceNames.forEach(name => {
         if (name) {
             const foundData = fullDataFile[name];
-            const foundTalisman = TALISMANS[name];
+            const foundTalisman = talismans[name];
             if (foundData || foundTalisman) {
                 mandatory[foundData?.[0] || foundTalisman?.[0]] = name;
             } else {
@@ -323,14 +336,6 @@ export const getBestArmor = (
         .filter(([k, v]) => v[6] === rank && (!mandatory[v[0]] || k === mandatory[v[0]]) &&
             !blacklistedArmorTypes.includes(v[0]) && !blacklistedArmor.includes(k))
     );
-
-    const customTalismanMap = customTalismansToCompact(customTalismans);
-    const generatedTalismans = useOnlyOwnedTalismans ? {} : generateTalismans(skills);
-    const talismans = {
-        ...TALISMANS,
-        ...generatedTalismans,
-        ...customTalismanMap
-    };
 
     const talismanSourcePriority = talismanName => {
         if (customTalismanMap[talismanName]) { return 2; }
@@ -524,6 +529,9 @@ export const getBestArmor = (
         }
     }
 
+    if (Object.keys(elementalResistances).length) {
+        Object.entries(dataFile).forEach(([name, piece]) => { bareMinimum[piece[0]][name] = piece; });
+    }
     bareMinimum.decos = bestDecos;
     bareMinimum.talisman = topTalis;
 
@@ -657,6 +665,7 @@ export const armorCombo = (
     return {
         names: [head.name, chest.name, arms.name, waist.name, legs.name, talisman.name],
         skills: skillTotals,
+        baseResistances: sumPieceResistances([head, chest, arms, waist, legs, talisman].map(piece => piece.data)),
         slots: slots,
         weaponSlots: [...weaponSlots, ..._x.weaponSlots(talisman.data)],
         setSkills: setSkills,
@@ -674,9 +683,9 @@ const getUsefulDecoPoints = (decoSkills, skillsNeeded) => {
 
 const getRequestedDecoSkillsFromNames = (names, desiredSkills) => {
     const decoSkills = getDecoSkillsFromNames(names, currentDecorations);
-    return Object.fromEntries(
-        Object.entries(decoSkills).filter(([skillName]) => desiredSkills[skillName])
-    );
+    return Object.fromEntries(Object.entries(decoSkills).filter(([skillName]) =>
+        desiredSkills[skillName] || configuredResistanceSkills[skillName] || skillName === 'Defense Boost' ||
+        ELEMENTS.some(element => skillName === `${element} Resistance`)));
 };
 
 const getDecosToFulfillSkillsGreedy = (
@@ -1218,6 +1227,9 @@ const getDominanceSkillLevel = (piece, skillName) => {
 };
 
 const doesPieceDominate = (challenger, target, desiredSkillNames, options = {}) => {
+    if (hasConfiguredResistance && options.resistanceElements?.length &&
+        JSON.stringify([_x.setSkills(challenger), _x.groupSkills(challenger)]) !==
+        JSON.stringify([_x.setSkills(target), _x.groupSkills(target)])) { return false; }
     if (!options.bonusSignatureMatched && getPieceBonusSignature(
         challenger, options.relevantSetNames, options.relevantGroupNames
     ) !== getPieceBonusSignature(
@@ -1228,6 +1240,10 @@ const doesPieceDominate = (challenger, target, desiredSkillNames, options = {}) 
     if (!dominatesNumberArray(normalizeSlotsForDominance(_x.slots(challenger)), normalizeSlotsForDominance(_x.slots(target)))) {
         return false;
     }
+    if (options.resistanceElements?.some(element => {
+        const index = ELEMENTS.indexOf(element);
+        return (_x.resists(challenger)?.[index] || 0) < (_x.resists(target)?.[index] || 0);
+    })) { return false; }
     if (!options.feasibilityOnly) {
         if ((_x.defense(challenger) || 0) < (_x.defense(target) || 0)) {
             return false;
@@ -1312,12 +1328,13 @@ const getSortedCandidateList = (
 
     return pruneDominatedCandidateList(
         sortPiecesForSearch(gear[slot], desiredSkills, optimizationGoal),
-        desiredSkills,
+        { ...desiredSkills, ...resistanceSkills(gear) },
         profile,
-        gear.feasibilityOnly ? {
+        gear.feasibilityOnly || hasResistanceTargets(gear) ? {
             feasibilityOnly: true,
-            relevantSetNames: gear.relevantSetNames,
-            relevantGroupNames: gear.relevantGroupNames
+            resistanceElements: Object.keys(gear.elementalResistances || {}),
+            relevantSetNames: [...gear.relevantSetNames || [], ...gear.bonusDiscoverySetNames || []],
+            relevantGroupNames: [...gear.relevantGroupNames || [], ...gear.bonusDiscoveryGroupNames || []]
         } : {}
     );
 };
@@ -1424,11 +1441,11 @@ const getEquivalentArmorSignature = (
 
 export const groupEquivalentArmorCandidates = (
     entries, desiredSkills, requiredSetPoints = {}, requiredGroupPoints = {},
-    discoveryBonuses = null
+    discoveryBonuses = null, preserveResistances = false
 ) => {
     const groups = new Map();
     entries.forEach(entry => {
-        const signature = getEquivalentArmorSignature(
+        const signature = (preserveResistances ? resistanceStateKey([entry[1]]) : '') + getEquivalentArmorSignature(
             entry[1], desiredSkills, requiredSetPoints, requiredGroupPoints,
             discoveryBonuses === true ? {
                 setNames: new Set(entries.flatMap(([, piece]) => _x.setSkills(piece) || [])),
@@ -1481,13 +1498,14 @@ const buildSearchGear = (params, setSkills = params.setSkills, groupSkills = par
         ...Object.fromEntries(params.bonusDiscoveryGroupNames.map(name => [name, 1]))
     } : groupSkills;
     let gear = speed(
-        getBestArmor, params.skills, candidateSetSkills, candidateGroupSkills,
+        getBestArmor, { ...params.skills, ...resistanceSkills(params) }, candidateSetSkills, candidateGroupSkills,
         params.mandatoryArmor, params.blacklistedArmor, params.blacklistedArmorTypes,
         params.dontUseDecos, params.weaponSlots, params.setSkillBonus, params.groupSkillBonus,
-        params.customTalismans, params.useOnlyOwnedTalismans, params.customDecorations
+        params.customTalismans, params.useOnlyOwnedTalismans, params.customDecorations, "high", params.elementalResistances
     );
     gear = {
         ...gear,
+        elementalResistances: params.elementalResistances,
         weaponElementType: params.weaponElementType,
         weaponElementValue: params.weaponElementValue,
         weaponType: params.weaponType,
@@ -1718,6 +1736,7 @@ const addToMitmInfeasibleFrontier = (frontier, state) => {
 };
 
 const getMitmStateKey = state => [
+    state.resistanceKey || '',
     state.skillVector.join(','),
     state.setVector.join(','),
     state.groupVector.join(','),
@@ -1748,6 +1767,7 @@ const getMitmHalfCacheKeys = (slotsToBuild, candidateLists, vectorSchema) => {
     ]);
     const baseKey = JSON.stringify([
         slotsToBuild,
+        vectorSchema.preserveResistances || false,
         vectorSchema.skillNames,
         vectorSchema.setNames,
         vectorSchema.groupNames,
@@ -1969,6 +1989,9 @@ export const buildMitmHalf = async(
                         ) : {},
                     preserveBonusDiversity: vectorSchema.preserveBonusDiversity
                 };
+                if (vectorSchema.preserveResistances) {
+                    next.resistanceKey = resistanceStateKey(Object.values(next.pieces).map(entry => entry[1]));
+                }
                 if (skillCapacity) {
                     next.skillPotential = state.skillPotential.map((value, index) => value + addition[index]);
                 }
@@ -2113,7 +2136,7 @@ const rollCombosMeetInMiddle = async(
         }
         const grouped = groupEquivalentArmorCandidates(
             sortedCandidates, desiredSkills, requiredSetPoints, requiredGroupPoints,
-            discoveryBonuses
+            discoveryBonuses, hasResistanceTargets(gear)
         );
         grouped.membersByPiece.forEach((members, piece) => {
             equivalentMembersByPiece.set(piece, members);
@@ -2131,6 +2154,7 @@ const rollCombosMeetInMiddle = async(
     const vectorSchema = createMitmVectorSchema(
         desiredSkills, requiredSetPoints, requiredGroupPoints, discoveryBonuses
     );
+    vectorSchema.preserveResistances = hasResistanceTargets(gear);
     if (vectorSchema.setTargets.length || vectorSchema.groupTargets.length) {
         vectorSchema.bonusCapacity = createBonusCapacity(candidateLists, vectorSchema);
     }
@@ -2259,7 +2283,8 @@ const rollCombosMeetInMiddle = async(
                 const combinedWeaponSlots = [].concat(
                     gear.weaponSlots || [], left.weaponSlots, right.weaponSlots
                 );
-                const feasibilityKey = getMitmFeasibilityKey(
+                const resistanceKey = hasResistanceTargets(gear) ? `${left.resistanceKey}|${right.resistanceKey}|` : '';
+                const feasibilityKey = resistanceKey + getMitmFeasibilityKey(
                     combinedSkills, combinedArmorSlots, combinedWeaponSlots, desiredSkills
                 );
                 let reachable = skillBoundCache.get(feasibilityKey);
@@ -2295,7 +2320,7 @@ const rollCombosMeetInMiddle = async(
                     sortedArmorSlots: getMitmSortedSlots(combinedArmorSlots),
                     sortedWeaponSlots: getMitmSortedSlots(combinedWeaponSlots)
                 };
-                if (infeasibleFrontier.some(state => doesMitmStateDominate(state, dominanceState))) {
+                if (!hasResistanceTargets(gear) && infeasibleFrontier.some(state => doesMitmStateDominate(state, dominanceState))) {
                     profile.pruned++;
                     profile.dominancePruned = (profile.dominancePruned || 0) + 1;
                     continue;
@@ -2336,7 +2361,7 @@ const rollCombosMeetInMiddle = async(
                     const solverStarted = performance.now();
                     result = test(fullSet, gear.decos, desiredSkills, gear);
                     profile.decorationSolverMs = (profile.decorationSolverMs || 0) + performance.now() - solverStarted;
-                    if (!result) {
+                    if (!result && !hasResistanceTargets(gear)) {
                         infeasibleFrontier = addToMitmInfeasibleFrontier(
                             infeasibleFrontier, dominanceState
                         );
@@ -2367,6 +2392,8 @@ const rollCombosMeetInMiddle = async(
                         );
                         const expandedResult = {
                             ...result,
+                            elementalResistances: totalResistances(expandedSet.baseResistances,
+                                mergeSumMaps([expandedSet.skills, decoSkills]), expandedSet),
                             armorNames: expandedSet.names,
                             slots: expandedSet.slots,
                             weaponSlots: expandedSet.weaponSlots,
@@ -2429,6 +2456,67 @@ const rollCombosMeetInMiddle = async(
 };
 
 export const test = (armorSet, decos, desiredSkills, params = {}) => {
+    if (params.dontUseDecos) { decos = {}; }
+    if (hasResistanceTargets(params)) {
+        const base = armorSet.baseResistances || sumPieceResistances((armorSet.names || []).map(name =>
+            getJsonFromType('armor')[name] || armorSet.talismanData?.[name]));
+        let best = null;
+        if (hasConfiguredResistance) {
+            // Enumerate the levels of authored resistance skills, then fill the
+            // remaining deficit with the ordinary resistance jewels.
+            const customSkills = Object.entries(resistanceSkillsForElements(Object.keys(params.elementalResistances)));
+            const tryLevels = (index, requested) => {
+                if (index < customSkills.length) {
+                    const [name, maximum] = customSkills[index];
+                    const minimum = Math.max(requested[name] || 0, armorSet.skills[name] || 0);
+                    for (let level = Math.min(minimum, maximum); level <= maximum; level++) {
+                        tryLevels(index + 1, { ...requested, [name]: Math.max(minimum, level) });
+                    }
+                    return;
+                }
+                for (const defenseLevel of hasConfiguredEffects('Defense Boost') ? [0] : [0, 4, 6]) {
+                    const targets = { ...requested };
+                    if (defenseLevel) { targets['Defense Boost'] = Math.max(defenseLevel, targets['Defense Boost'] || 0); }
+                    const combined = { ...armorSet.skills };
+                    Object.entries(targets).forEach(([name, level]) => { combined[name] = Math.max(combined[name] || 0, level); });
+                    for (const [element, minimum] of Object.entries(params.elementalResistances)) {
+                        const name = `${element} Resistance`;
+                        if (hasConfiguredEffects(name)) { continue; }
+                        let level = Math.min(3, combined[name] || 0);
+                        while (level < 3 && totalResistances(base, { ...combined, [name]: level }, armorSet)[element] < minimum) { level++; }
+                        if (level) { targets[name] = Math.max(level, targets[name] || 0); combined[name] = Math.max(level, combined[name] || 0); }
+                    }
+                    const possible = totalResistances(base, combined, armorSet);
+                    if (Object.entries(params.elementalResistances).some(([element, minimum]) => possible[element] < minimum)) { continue; }
+                    const candidate = test(armorSet, decos, targets, { ...params, elementalResistances: {} });
+                    if (!candidate) { continue; }
+                    candidate.elementalResistances = totalResistances(base, candidate.skills, armorSet);
+                    if (Object.entries(params.elementalResistances).some(([element, minimum]) => candidate.elementalResistances[element] < minimum)) { continue; }
+                    if (!best || candidate.decoNames.length < best.decoNames.length) { best = candidate; }
+                }
+            };
+            tryLevels(0, desiredSkills);
+            return best;
+        }
+        for (const defenseLevel of [0, 4, 6]) {
+            const targets = { ...desiredSkills };
+            const defense = Math.max(defenseLevel, targets['Defense Boost'] || 0, armorSet.skills['Defense Boost'] || 0);
+            if (defenseLevel) { targets['Defense Boost'] = Math.max(defenseLevel, targets['Defense Boost'] || 0); }
+            let possible = true;
+            for (const [element, minimum] of Object.entries(params.elementalResistances)) {
+                const deficit = minimum - (base[ELEMENTS.indexOf(element)] || 0) - defenseResistanceBonus(defense);
+                const level = RESISTANCE_BONUSES.findIndex(bonus => bonus >= deficit);
+                if (level < 0) { possible = false; break; }
+                if (level) { targets[`${element} Resistance`] = Math.max(level, targets[`${element} Resistance`] || 0); }
+            }
+            if (!possible) { continue; }
+            const candidate = test(armorSet, decos, targets, { ...params, elementalResistances: {} });
+            if (!candidate) { continue; }
+            candidate.elementalResistances = totalResistances(base, candidate.skills, armorSet);
+            if (!best || candidate.decoNames.length < best.decoNames.length) { best = candidate; }
+        }
+        return best;
+    }
     const armorReservation = params.recommendationSlots?.armor?.length ?
         reserveSlots(armorSet.slots, params.recommendationSlots.armor) : { available: armorSet.slots, reserved: [] };
     const weaponReservation = params.recommendationSlots?.weapon?.length ?
@@ -2700,14 +2788,19 @@ const preparePartialResults = (rolls, params) => {
     });
     return collapseFlexibleTalismanResults(
         reorder(rankBuildsByDamage(prepared, params.optimizationGoal || 'efficient')),
-        params.skills
+        { ...params.skills, ...resistanceSkills(params) }
     ).slice(0, params.limit);
 };
 
 export const extendPriorResults = (priorResults, params, decos = currentDecorations) => {
     if (!Array.isArray(priorResults) || !priorResults.length) { return []; }
 
+    if (hasResistanceTargets(params)) { return []; }
     return priorResults.flatMap(priorResult => {
+        if (priorResult.armorNames?.some((name, index) =>
+            params.blacklistedArmor?.includes(name) ||
+            params.blacklistedArmorTypes?.includes(getArmorTypeList()[index]) && name !== "None" ||
+            params.mandatoryArmor?.[index] && params.mandatoryArmor[index] !== name)) { return []; }
         const hasRequiredSetSkills = Object.entries(params.setSkills || {}).every(
             ([skillName, level]) => (priorResult.setSkills?.[skillName] || 0) >= level
         );
@@ -2913,10 +3006,8 @@ export const search = async parameters => {
     gear.bonusDiscoveryTargetType = params.bonusDiscoveryTargetType;
     gear.bonusDiscoveryTargetName = params.bonusDiscoveryTargetName;
     gear.bonusDiscoveryTargetLevel = params.bonusDiscoveryTargetLevel;
-    // Exact recommendation proofs only need one feasible witness. In this mode,
-    // defense, resistances, and unrelated bonuses cannot affect feasibility, so
-    // they must not prevent otherwise exact dominance pruning.
-    gear.feasibilityOnly = Boolean(params.findOne);
+    // Resistance-constrained searches retain the relevant stats and skills during pruning.
+    gear.feasibilityOnly = Boolean(params.findOne) && !hasResistanceTargets(params);
     gear.disableSkillPruning = params.disableSkillPruning;
     gear.disableMatchingCache = params.disableMatchingCache;
     gear.recommendationSlots = params.recommendationSlots;
@@ -3093,7 +3184,7 @@ export const search = async parameters => {
 
     stageStartedAt = performance.now();
     const rankedRolls = rankBuildsByDamage(rolls, params.optimizationGoal || 'efficient');
-    const orderedRolls = collapseFlexibleTalismanResults(reorder(rankedRolls), params.skills);
+    const orderedRolls = collapseFlexibleTalismanResults(reorder(rankedRolls), { ...params.skills, ...resistanceSkills(params) });
     rolls = params.bonusDiscovery ? selectBonusDiscoveryWitnesses(
         orderedRolls,
         params.bonusDiscoverySetNames,

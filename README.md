@@ -81,3 +81,13 @@ git push desktop v0.1.#
 npx vite --host 127.0.0.1 --port 5173
 
 npx electron . 
+
+## Game data maintenance
+
+Double-click **Open Data Editor.cmd**, or run `npm run data:editor`, to open the
+local visual editor at http://127.0.0.1:4190. Search, create or duplicate an entry,
+edit its form and click **Save to app**. Keep the editor terminal open while using it.
+
+Game data is authored in `data/master/`. The editor generates the runtime files
+automatically. Command-line tools remain available for advanced workflows. See [the authoring guide](docs/game-data-authoring.md) for examples, stable
+ID rules, expansion metadata and current runtime limitations.

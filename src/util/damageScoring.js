@@ -1,4 +1,5 @@
 /* eslint-disable camelcase -- condition and result keys are persisted API field names */
+import { configuredConditionOptions, evaluateConfiguredEffects, hasConfiguredEffects } from './configuredEffects';
 const clamp = (value, min, max) => Math.min(Math.max(value, min), max);
 
 export const CONDITION_LABELS = {
@@ -273,10 +274,10 @@ const NEGATIVE_CRIT_MULTIPLIER = 0.75;
 
 export const getConditionOptionsForSkills = (skills = {}) => {
   const selectedSkills = Object.keys(skills || {});
-  const options = [...PERMANENT_CONDITION_OPTIONS];
+  const options = [...PERMANENT_CONDITION_OPTIONS, ...configuredConditionOptions(skills)];
 
   Object.entries(CONDITION_SKILL_TABLES).reduce((conditionOptions, [skillName, conditionMap]) => {
-    if (!selectedSkills.includes(skillName)) {
+    if (!selectedSkills.includes(skillName) || hasConfiguredEffects(skillName)) {
       return conditionOptions;
     }
 
@@ -959,13 +960,28 @@ export const buildDamageProfile = roll => {
     ...roll?.setSkills,
     ...roll?.groupSkills
   };
+  const legacyOnly = values => Object.fromEntries(Object.entries(values || {}).filter(([name]) => !hasConfiguredEffects(name)));
+  const legacySkills = legacyOnly(combinedSkills);
+  const configured = evaluateConfiguredEffects({ skills: combinedSkills,
+    setSkills: roll?.setSkillPoints || roll?.setSkills || {},
+    groupSkills: roll?.groupSkillPoints || roll?.groupSkills || {},
+    conditions: roll?.conditions || {}, elementType: roll?.weaponElementType || 'None' });
   const skillContribution = estimateSkillDamageContribution(
-    combinedSkills,
-    roll?.conditions || {},
-    roll?.setSkillPoints || roll?.setSkills || {},
-    roll?.groupSkillPoints || roll?.groupSkills || {},
-    roll?.weaponType || 'other'
+    legacySkills, roll?.conditions || {},
+    legacyOnly(roll?.setSkillPoints || roll?.setSkills || {}),
+    legacyOnly(roll?.groupSkillPoints || roll?.groupSkills || {}), roll?.weaponType || 'other'
   );
+  const sumEffect = field => configured.filter(item => item.field === field).reduce((sum, item) => sum + item.contribution, 0);
+  skillContribution.rawFlat += sumEffect('flat_raw');
+  skillContribution.rawPercent += sumEffect('raw_percent');
+  skillContribution.postRawPercent += sumEffect('post_raw_percent');
+  skillContribution.affinity += sumEffect('affinity');
+  skillContribution.critMultiplier += sumEffect('crit_bonus');
+  skillContribution.affinityContributions.push(...configured.filter(item => item.field === 'affinity'));
+  skillContribution.rawContributions.push(...configured.filter(item => ['flat_raw', 'raw_percent', 'post_raw_percent'].includes(item.field))
+    .map(item => ({ ...item, flat: item.field === 'flat_raw' ? item.contribution : 0,
+      rawPercent: item.field === 'raw_percent' ? item.contribution : 0,
+      postRawPercent: item.field === 'post_raw_percent' ? item.contribution : 0 })));
   const affinity = clamp((roll?.weaponBaseAffinity || 0) + skillContribution.affinity, -100, 100);
   const baseRaw = Number(roll?.weaponBaseRaw || 0);
   const sharpnessMultiplier = {
@@ -980,19 +996,23 @@ export const buildDamageProfile = roll => {
   const elementSharpnessMultiplier = sharpnessMultiplier > 1 ? sharpnessMultiplier * 0.85 : 0.75;
   const elementValue = Number(roll?.weaponElementValue || 0);
   const activationElementContributions = estimateActivationElementContributions(
-    combinedSkills,
+    legacySkills,
     roll?.conditions || {},
     roll?.weaponType || 'other',
     roll?.weaponElementType || 'None'
   );
   const elementContributions = estimateElementSkillContribution(
-    combinedSkills,
+    legacySkills,
     roll?.weaponElementType || 'None',
     [
       ...skillContribution.burstElementContributions,
       ...skillContribution.coalescenceElementContributions,
       ...skillContribution.setElementContributions,
-      ...activationElementContributions
+      ...activationElementContributions,
+      ...configured.filter(item => ['element_flat', 'element_percent'].includes(item.field)).map(item => ({
+        ...item, flat: item.field === 'element_flat' ? item.contribution : 0,
+        elementPercent: item.field === 'element_percent' ? item.contribution : 0
+      }))
     ]
   );
   const elementFlat = elementContributions.reduce((total, item) => total + item.flat, 0);

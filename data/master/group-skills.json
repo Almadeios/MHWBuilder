@@ -1,0 +1,206 @@
+[
+  {
+    "id": 136,
+    "name": "Neopteron Alert",
+    "expansion": "base",
+    "data": {
+      "description": "Increases the amount of Honey you gain from gathering points.",
+      "effect": "Increases the amount of honey you gain from gathering points.",
+      "pieces": 3,
+      "skill": "Honey Hunter"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 137,
+    "name": "Neopteron Camouflage",
+    "expansion": "base",
+    "data": {
+      "description": "Increases movement speed while crouching, and makes it easier to escape Large Monsters' detection.",
+      "effect": "Increases movement speed while crouching, and makes it easier to escape large monsters' detection.",
+      "pieces": 3,
+      "skill": "Fleetfoot"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 138,
+    "name": "Scaling Prowess",
+    "expansion": "base",
+    "data": {
+      "description": "Makes it easier to mount Monsters and to wound them once mounted.",
+      "effect": "Makes it easier to mount monsters and to wound them once mounted.",
+      "pieces": 3,
+      "skill": "Master Mounter"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 139,
+    "name": "Scale Layering",
+    "expansion": "base",
+    "data": {
+      "description": "Temporarily reduces stamina depletion when health is at 40% or lower.",
+      "effect": "Temporarily reduces stamina depletion when health is at 40% or lower.",
+      "pieces": 3,
+      "skill": "Adrenaline"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 140,
+    "name": "Flexible Leathercraft",
+    "expansion": "base",
+    "data": {
+      "description": "Increases gathering speed, and prevents knock back when gathering or carving.",
+      "effect": "Increases gathering speed, and prevents knock back when gathering or carving.",
+      "pieces": 3,
+      "skill": "Hunter Gatherer"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 141,
+    "name": "Buttery Leathercraft",
+    "expansion": "base",
+    "data": {
+      "description": "Increases your Affinity temporarily when sliding on terrain.",
+      "effect": "Increases your affinity temporarily when sliding on terrain.",
+      "pieces": 3,
+      "skill": "Affinity Sliding"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 142,
+    "name": "Fortifying Pelt",
+    "expansion": "base",
+    "data": {
+      "description": "Increases attack and defense after fainting during a quest. (Can be used twice.)",
+      "effect": "Increases attack and defense after fainting during a quest. (Can be used twice.)",
+      "pieces": 3,
+      "skill": "Fortify"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 143,
+    "name": "Alluring Pelt",
+    "expansion": "base",
+    "data": {
+      "description": "Increases the attention drawn to you when attacking a monster.",
+      "effect": "Increases the attention drawn to you when attacking a monster.",
+      "pieces": 3,
+      "skill": "Diversion"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 144,
+    "name": "Lord's Favor",
+    "expansion": "base",
+    "data": {
+      "description": "Temporarily increases attack power when using effects like Melody Effects that affect companions in range.",
+      "effect": "Temporarily increases attack power when using effects like Melody Effects that affect companions in range.",
+      "pieces": 3,
+      "skill": "Inspiration"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 145,
+    "name": "Lord's Fury",
+    "expansion": "base",
+    "data": {
+      "description": "Increases attack when inflicted with ailments.",
+      "effect": "Increases attack when inflicted with ailments.",
+      "pieces": 3,
+      "skill": "Resuscitate"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 146,
+    "name": "Guardian's Pulse",
+    "expansion": "base",
+    "data": {
+      "description": "Increases recovery speed of stamina and red gauge when near Wylkrystals.",
+      "effect": "Increases recovery speed of stamina and red gauge when near Wylkrystals.",
+      "pieces": 3,
+      "skill": "Wylk Burst"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 147,
+    "name": "Guardian's Protection",
+    "expansion": "base",
+    "data": {
+      "description": "Reduces elemental and unique damage while in the Ruins of Wyveria.",
+      "effect": "Reduces elemental and unique damage while in the Ruins of Wyveria.",
+      "pieces": 3,
+      "skill": "Ward of Wyveria"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 148,
+    "name": "Imparted Wisdom",
+    "expansion": "base",
+    "data": {
+      "description": "Increases the chance of finding rare gathering points.",
+      "effect": "Increases the chance of finding rare gathering points.",
+      "pieces": 3,
+      "skill": "Forager's Luck"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 156,
+    "name": "Lord's Soul",
+    "expansion": "base",
+    "data": {
+      "description": "Boosts attack and lowers defense but lets you survive one lethal hit. Afterwards, Boosts defense and resistance.",
+      "effect": "Boosts attack and lowers defense but lets you survive one lethal hit. Afterwards, boosts defense and res.",
+      "pieces": 3,
+      "skill": "Guts (Tenacity)"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 167,
+    "name": "Master of the Fist",
+    "expansion": "base",
+    "data": {
+      "description": "Increases power of special actions. Drive Impacts can trigger offset attacks. Further increases power of offset attacks.",
+      "effect": "Increases power of special actions. Drive Impacts can trigger offset attacks. Further increases power of offset attacks.",
+      "pieces": 3,
+      "skill": "Satsui No Hado"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 155,
+    "name": "Festival Spirit",
+    "expansion": "base",
+    "data": {
+      "description": "Lets you carve one additional time from carcasses during quests. (No effect when joining mid-quest.)",
+      "effect": "Lets you carve one additional time from carcasses during quests. (No effect when joining mid-quest.)",
+      "pieces": 3,
+      "skill": "Carving Master"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 151,
+    "name": "Glory's Favor",
+    "expansion": "base",
+    "data": {
+      "description": "Increases quest target rewards (no effect when joining mid-quest).",
+      "effect": "Increases quest target rewards. (No effect when joining mid-quest.)",
+      "pieces": 3,
+      "skill": "Luck"
+    },
+    "mechanicsStatus": "legacy"
+  }
+]

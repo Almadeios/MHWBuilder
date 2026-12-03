@@ -1,0 +1,6156 @@
+[
+  {
+    "id": 474,
+    "name": "Hope Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Armor crafted specifically for members of the expedition. It can handle nearly any terrain.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 504,
+    "name": "Leather Pants",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Leg armor reinforced with monster hide. Molds to the body with extended use.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 482,
+    "name": "Chainmail Pants",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Leg armor made of woven chain links. The clever weave prevents it from impairing movement.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Recovery Speed": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 446,
+    "name": "Bone Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Traditional leg armor crafted from monster bones so light it's like wearing nothing at all.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 484,
+    "name": "Chatacabra Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Leg armor made from Chatacabra spoils. A loose fit for maximum mobility.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 513,
+    "name": "Quematrice Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Quematrice leg armor. The ornate gaiters let a hunter strut like a Quematrice.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 431,
+    "name": "Alloy Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Leg armor crafted from quality ore. What it lacks in charm it more than makes up in defense.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Quick Sheathe": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 510,
+    "name": "Piragill Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Piragill leg armor. A light, skintight fit made with the most exquisite, buttery-soft leather.",
+      "dragonResistance": 1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Water Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 529,
+    "name": "Vespoid Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Leg armor made from Vespoid parts. Ingenious artisanship has further reinforced the carapace.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Survival Expert": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 461,
+    "name": "Gajau Boots",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Leg armor made from Gajau spoils. The pliable hide even has fans outside the hunter community.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Water Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 5
+    }
+  },
+  {
+    "id": 440,
+    "name": "Barina Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 8,
+      "description": "Lala Barina leg armor. Pulls the rose motif back in with subtle but elegant detailing.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 488,
+    "name": "Conga Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 8,
+      "description": "Greaves made of Congalala parts. Wild crafting perfect for those who run in the wilderness.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 437,
+    "name": "Balahara Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 12,
+      "description": "Spiny Balahara leg armor. The carapace has been split into clever, fluid parts.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 496,
+    "name": "Doshaguma Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 16,
+      "description": "Doshaguma leg armor. Whether dune or sandstorm, nothing can slow its wearer's progress.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Free Meal": 1
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 476,
+    "name": "Ingot Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 16,
+      "description": "Leg armor fashioned from lustrous, golden ore. Clever smithing makes the metal feel fluid and light.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Windproof": 1
+      },
+      "slots": [],
+      "thunderResistance": 3,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 523,
+    "name": "Rompopolo Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 18,
+      "description": "Rompopolo leg armor. Careful you don't accidentally lean on those spare vials of poison...",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Wide-Range": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 507,
+    "name": "Nerscylla Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 20,
+      "description": "Leg armor made from Nerscylla spoils. It keeps hunters light on their feet and looking good in action.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 471,
+    "name": "Hirabami Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 22,
+      "description": "Leg armor made from Hirabami spoils. Designed for mobility, they feel like walking on wind.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Ice Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 428,
+    "name": "Ajarakan Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 24,
+      "description": "Flame crested Ajarakan leg armor. A heat so fierce that each step makes the earth shudder in agony.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 1,
+        "Partbreaker": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 499,
+    "name": "Duna Wildgreaves",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Elaborately patterned Uth Duna leg armor. The design is said to invoke the forest's protection.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Peak Performance": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 520,
+    "name": "Rey Sandgreaves",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Rey Dau leg armor. A layer of latent electricity cushions blows and softens landings.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": -3,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Constitution": 1,
+        "Latent Power": 1
+      },
+      "slots": [],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 526,
+    "name": "Udra Miregreaves",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Nu Udra leg armor. The wearer could cross a sea of fire without so much as a blister.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Speed Eating": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 450,
+    "name": "G Doshaguma Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Leg armor made from Guardian Doshaguma spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Iron Skin": 1,
+        "Marathon Runner": 1
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 458,
+    "name": "G Rathalos Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Leg armor made from Guardian Rathalos spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 453,
+    "name": "G Ebony Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Leg armor made from Guardian Ebony Odogaron spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Bleeding Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 532,
+    "name": "Xu Wu Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Xu Wu leg armor. Meticulously crafted to allow the wearer to slink silently through the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [],
+      "skills": {
+        "Stamina Surge": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 502,
+    "name": "G Arkveld Greaves",
+    "expansion": "base",
+    "data": {
+      "defense": 30,
+      "description": "Guardian Arkveld leg armor. Their power grows with each relentless, hungry step.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Blight Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 475,
+    "name": "Hope Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armor crafted specifically for members of the expedition. It can handle nearly any terrain.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 505,
+    "name": "Leather Pants Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Leg armor reinforced with monster hide. Molds to the body with extended use.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Hunger Resistance": 1,
+        "Item Prolonger": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 483,
+    "name": "Chainmail Pants Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Leg armor made of woven chain links. The clever weave prevents it from impairing movement.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Recovery Speed": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 447,
+    "name": "Bone Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Traditional leg armor crafted from monster bones so light it's like wearing nothing at all.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 432,
+    "name": "Alloy Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Leg armor crafted from quality ore. What it lacks in charm it more than makes up in defense.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1,
+        "Quick Sheathe": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 511,
+    "name": "Piragill Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Piragill leg armor. A light, skintight fit made with the most exquisite, buttery-soft leather.",
+      "dragonResistance": 1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Water Resistance": 2
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 512,
+    "name": "Piragill Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Piragill leg armor. A light, skintight fit made with the most exquisite, buttery-soft leather.",
+      "dragonResistance": 1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 530,
+    "name": "Vespoid Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Leg armor made from Vespoid parts. Ingenious artisanship has further reinforced the carapace.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1,
+        "Survival Expert": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 531,
+    "name": "Vespoid Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Leg armor made from Vespoid parts. Ingenious artisanship has further reinforced the carapace.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Survival Expert": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 480,
+    "name": "Kut-Ku Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Yian Kut-Ku spoils. The exceptional design prioritizes ease of movement.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 2,
+        "Recovery Up": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 481,
+    "name": "Kut-Ku Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Yian Kut-Ku spoils. The exceptional design prioritizes ease of movement.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Recovery Up": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 485,
+    "name": "Chatacabra Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Chatacabra spoils. A loose fit for maximum mobility.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 486,
+    "name": "Chatacabra Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Chatacabra spoils. A loose fit for maximum mobility.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 514,
+    "name": "Quematrice Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Quematrice leg armor. The ornate gaiters let a hunter strut like a Quematrice.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Flinch Free": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 515,
+    "name": "Quematrice Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Quematrice leg armor. The ornate gaiters let a hunter strut like a Quematrice.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 441,
+    "name": "Barina Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina leg armor. Pulls the rose motif back in with subtle but elegant detailing.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Foray": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 442,
+    "name": "Barina Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina leg armor. Pulls the rose motif back in with subtle but elegant detailing.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 489,
+    "name": "Conga Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Greaves made of Congalala parts. Wild crafting perfect for those who run in the wilderness.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Burst": 1,
+        "Mushroomancer": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 490,
+    "name": "Conga Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Greaves made of Congalala parts. Wild crafting perfect for those who run in the wilderness.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Burst": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 524,
+    "name": "Rompopolo Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo leg armor. Careful you don't accidentally lean on those spare vials of poison...",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Wide-Range": 2
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 525,
+    "name": "Rompopolo Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo leg armor. Careful you don't accidentally lean on those spare vials of poison...",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Wide-Range": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 468,
+    "name": "Gypceros Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Gypceros spoils. The springy material is undeniably more comfortable than metal.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 2,
+        "Resentment": 1
+      },
+      "slots": [],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 469,
+    "name": "Gypceros Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Gypceros spoils. The springy material is undeniably more comfortable than metal.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 1,
+        "Resentment": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 508,
+    "name": "Nerscylla Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Nerscylla spoils. It keeps hunters light on their feet and looking good in action.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 509,
+    "name": "Nerscylla Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Nerscylla spoils. It keeps hunters light on their feet and looking good in action.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 438,
+    "name": "Balahara Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Spiny Balahara leg armor. The carapace has been split into clever, fluid parts.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Geologist": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 439,
+    "name": "Balahara Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Spiny Balahara leg armor. The carapace has been split into clever, fluid parts.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 472,
+    "name": "Hirabami Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Hirabami spoils. Designed for mobility, they feel like walking on wind.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ice Resistance": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 473,
+    "name": "Hirabami Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Hirabami spoils. Designed for mobility, they feel like walking on wind.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Peak Performance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 518,
+    "name": "Rathian Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Imbued with the Queen of the Land's strength, this Rathian leg armor tames the ground at your feet.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Recovery Speed": 2
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 519,
+    "name": "Rathian Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Imbued with the Queen of the Land's strength, this Rathian leg armor tames the ground at your feet.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 477,
+    "name": "Ingot Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor fashioned from lustrous, golden ore. Clever smithing makes the metal feel fluid and light.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 3,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 462,
+    "name": "Gajau Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor made from Gajau spoils. The pliable hide even has fans outside the hunter community.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Outdoorsman": 1,
+        "Water Resistance": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 5
+    }
+  },
+  {
+    "id": 456,
+    "name": "G Fulgur Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Fulgur Anjanath spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Coalescence": 1,
+        "Stamina Surge": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 457,
+    "name": "G Fulgur Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Fulgur Anjanath spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Coalescence": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 497,
+    "name": "Doshaguma Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma leg armor. Whether dune or sandstorm, nothing can slow its wearer's progress.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Free Meal": 1,
+        "Recovery Up": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 498,
+    "name": "Doshaguma Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma leg armor. Whether dune or sandstorm, nothing can slow its wearer's progress.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Free Meal": 1,
+        "Recovery Up": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 451,
+    "name": "G Doshaguma Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Doshaguma spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Constitution": 2,
+        "Heroics": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 452,
+    "name": "G Doshaguma Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Doshaguma spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Constitution": 1,
+        "Heroics": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 429,
+    "name": "Ajarakan Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Flame crested Ajarakan leg armor. A heat so fierce that each step makes the earth shudder in agony.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 2,
+        "Resentment": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 430,
+    "name": "Ajarakan Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Flame crested Ajarakan leg armor. A heat so fierce that each step makes the earth shudder in agony.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 2
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 454,
+    "name": "G Ebony Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Ebony Odogaron spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Divine Blessing": 2,
+        "Earplugs": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 455,
+    "name": "G Ebony Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Ebony Odogaron spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Divine Blessing": 1,
+        "Earplugs": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 533,
+    "name": "Xu Wu Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu leg armor. Meticulously crafted to allow the wearer to slink silently through the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Adrenaline Rush": 1,
+        "Ambush": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 534,
+    "name": "Xu Wu Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu leg armor. Meticulously crafted to allow the wearer to slink silently through the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Adrenaline Rush": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 516,
+    "name": "Rathalos Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Sturdy and supple, this Rathalos leg armor makes one as nimble as a fire wyvern mounting the skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Adrenaline Rush": 1,
+        "Evade Window": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 517,
+    "name": "Rathalos Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Sturdy and supple, this Rathalos leg armor makes one as nimble as a fire wyvern mounting the skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Evade Window": 2
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 459,
+    "name": "G Rathalos Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Rathalos spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1,
+        "Windproof": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 460,
+    "name": "G Rathalos Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Rathalos spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 465,
+    "name": "Gravios Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Greaves made from Gravios parts. Tightly fastened to protect like a castle gate.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Recovery Speed": 1,
+        "Tremor Resistance": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 466,
+    "name": "Gravios Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Greaves made from Gravios parts. Tightly fastened to protect like a castle gate.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Recovery Speed": 1,
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 444,
+    "name": "Blango Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Blangonga spoils. The striking, exotic shapes draw from Far Eastern ritual garb.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Counterstrike": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 445,
+    "name": "Blango Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Blangonga spoils. The striking, exotic shapes draw from Far Eastern ritual garb.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 487,
+    "name": "Commission Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor worn by hunters on an expedition to the New World. Sturdily made.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Earplugs": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 479,
+    "name": "Kunafa Chaps Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor worn in the Windsong Village. Handsome Dalthydon pelts keep the legs well protected.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 1,
+        "Wide-Range": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 436,
+    "name": "Azuz Pants Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Legwear worn in the village of the Everforge. The rubbery, oil-based material is completely waterproof.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Geologist": 3
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 494,
+    "name": "Death Stench Heel Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Modeled on the god of death. Hearing the black footsteps means your time has come.",
+      "dragonResistance": 4,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 448,
+    "name": "Butterfly Crura Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Dazzling armor made from insect parts. Its light weight and color are proof of one's class.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Evade Window": 1,
+        "Recovery Up": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 478,
+    "name": "King Beetle Crura Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor so perfect that one could get tread upon by a wyvern and not even flinch.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Heroics": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 470,
+    "name": "High Metal Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor made from a generous portion of ore. Renowned for its ability to withstand monster attacks.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bleeding Resistance": 3,
+        "Flinch Free": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 443,
+    "name": "Battle Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor designed for seasoned hunters. No compromises were made for this sought-after masterpiece.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 2,
+        "Marathon Runner": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 506,
+    "name": "Melahoa Roots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Fragrant leg armor that could intoxicate even a wyvern with its sweet, wafting aroma.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 3,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 435,
+    "name": "Artian Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor made from eldritch scraps. Wearing it bestows tremendous power.",
+      "dragonResistance": 3,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Tremor Resistance": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 495,
+    "name": "Dober Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 56,
+      "description": "Leg armor fashioned from obsidian bone of unknown provenance. It resembles an all-powerful monster.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Mushroomancer": 2
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 493,
+    "name": "Damascus Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 56,
+      "description": "This legendary steel armor is said to lead its wearer down the conqueror's path.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 2,
+        "Wide-Range": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 491,
+    "name": "Dahaad Shardgreaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Jin Dahaad leg armor. Every footfall coats the earth in spiderwebs of ice.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Agitator": 2,
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 492,
+    "name": "Dahaad Shardgreaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Jin Dahaad leg armor. Every footfall coats the earth in spiderwebs of ice.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Agitator": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 500,
+    "name": "Duna Wildgreaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Elaborately patterned Uth Duna leg armor. The design is said to invoke the forest's protection.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Peak Performance": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 501,
+    "name": "Duna Wildgreaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Elaborately patterned Uth Duna leg armor. The design is said to invoke the forest's protection.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Peak Performance": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 521,
+    "name": "Rey Sandgreaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Rey Dau leg armor. A layer of latent electricity cushions blows and softens landings.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Maximum Might": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 522,
+    "name": "Rey Sandgreaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Rey Dau leg armor. A layer of latent electricity cushions blows and softens landings.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Latent Power": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 527,
+    "name": "Udra Miregreaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Nu Udra leg armor. The wearer could cross a sea of fire without so much as a blister.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Windproof": 2
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 528,
+    "name": "Udra Miregreaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Nu Udra leg armor. The wearer could cross a sea of fire without so much as a blister.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 463,
+    "name": "Gore Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Leg armor made from Gore Magala materials. Spirits you across hunting grounds as fast as the wind.",
+      "dragonResistance": -1,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Antivirus": 1,
+        "Flinch Free": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 464,
+    "name": "Gore Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Leg armor made from Gore Magala materials. Spirits you across hunting grounds as fast as the wind.",
+      "dragonResistance": -1,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Antivirus": 1,
+        "Flinch Free": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 433,
+    "name": "Arkvulcan Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Leg armor made from Arkveld spoils. No bloody war nor bitter loss could halt the knight's march to victory.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Convert Element": 1,
+        "Quick Sheathe": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 434,
+    "name": "Arkvulcan Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Leg armor made from Arkveld spoils. No bloody war nor bitter loss could halt the knight's march to victory.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Convert Element": 1,
+        "Quick Sheathe": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 503,
+    "name": "G Arkveld Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Guardian Arkveld leg armor. Their power grows with each relentless, hungry step.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Elemental Absorption": 2,
+        "Weakness Exploit": 1
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 449,
+    "name": "G Arkveld Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Guardian Arkveld leg armor. Their power grows with each relentless, hungry step.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Elemental Absorption": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 467,
+    "name": "Guild Ace Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Leg armor worn by an Astrum Unit hunter. The design was carefully calibrated to traverse any terrain.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Foray": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 722,
+    "name": "Guild Cross Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armor for Arena champions. Painstakingly made. For true heroes.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Tremor Resistance": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 723,
+    "name": "Clerk Shoes Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Grand Hub handler leg armor. Designed to help the wearer stand for hours on end without getting sore feet.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 2,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 724,
+    "name": "Mizutsune Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune leg armor. Beautiful wedding footwear that features an enchanting split-toe design.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Burst": 2,
+        "Peak Performance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 725,
+    "name": "Mizutsune Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune leg armor. Beautiful wedding footwear that features an enchanting split-toe design.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Burst": 2
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 726,
+    "name": "Numinous Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor imbued with Zoh Shia's soul. Denies its all-consuming thirst for extermination.",
+      "dragonResistance": -4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Zoh Shia's Pulse"
+      ],
+      "skills": {
+        "Counterstrike": 2,
+        "Elemental Absorption": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 727,
+    "name": "Numinous Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor imbued with Zoh Shia's soul. Denies its all-consuming thirst for extermination.",
+      "dragonResistance": -4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Zoh Shia's Pulse"
+      ],
+      "skills": {
+        "Counterstrike": 1,
+        "Elemental Absorption": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 797,
+    "name": "Lagiacrus Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Leg armor made from Lagiacrus parts. It sharpens the wearer's senses and draws out latent abilities.",
+      "dragonResistance": -2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Thunder Resistance": 1,
+        "Weakness Exploit": 2
+      },
+      "slots": [],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 798,
+    "name": "Lagiacrus Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Leg armor made from Lagiacrus parts. It sharpens the wearer's senses and draws out latent abilities.",
+      "dragonResistance": -2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Weakness Exploit": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 799,
+    "name": "Regios Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Seregios leg armor. A shining army tramples a thousand lands underfoot and walks the path to glory.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Seregios's Tenacity"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2,
+        "Agitator": 1,
+        "Bleeding Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 800,
+    "name": "Regios Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Seregios leg armor. A shining army tramples a thousand lands underfoot and walks the path to glory.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Seregios's Tenacity"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2,
+        "Agitator": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 873,
+    "name": "Gogmazios Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Gogmazios leg armor. From beneath the earth, it wells forth on a shadowy mission to devour the world.",
+      "dragonResistance": -5,
+      "fireResistance": -4,
+      "groupSkill": [],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gogmapocalypse",
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Peak Performance": 2
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 874,
+    "name": "Gogmazios Greaves Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Gogmazios leg armor. From beneath the earth, it wells forth on a shadowy mission to devour the world.",
+      "dragonResistance": -5,
+      "fireResistance": -4,
+      "groupSkill": [],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gogmapocalypse",
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Peak Performance": 2
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 752,
+    "name": "Rey Sandgreaves Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor made from special Rey Dau materials. The azure greaves evoke the independence of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Stamina Surge": 2,
+        "Stun Resistance": 3
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 796,
+    "name": "Duna Wildgreaves Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor made from special Uth Duna materials. The vibrant patterns evoke the independence of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Quick Sheathe": 3
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 838,
+    "name": "Udra Miregreaves Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor made from special Nu Udra materials. The undulating crimson sheathing evokes the autonomy of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Counterstrike": 1,
+        "Resentment": 2,
+        "Speed Eating": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 872,
+    "name": "Dahaad Shardgreaves Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor made from special Jin Dahaad materials. The shining white greaves evoke the autonomy of the Arch-tempered.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Foray": 1,
+        "Weakness Exploit": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 753,
+    "name": "Sakuratide Hakama Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossomdance Ticket leg armor. It embodies the allure of resplendent warriors from spring sunrises past.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Blossomdance Prayer"
+      ],
+      "skills": {
+        "Foray": 1,
+        "Item Prolonger": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 751,
+    "name": "Blossom Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossom Ticket leg armor. Elegant footwear that's perfectly suited for a spring celebration.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 1,
+        "Recovery Speed": 2
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 793,
+    "name": "Afi Sandals Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flamefete Ticket leg armor. They dance breezily in the midsummer heat, sending prayers with every step and twirl.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Flamefete Prayer"
+      ],
+      "skills": {
+        "Blast Resistance": 1,
+        "Bombardier": 1,
+        "Burst": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 795,
+    "name": "Diver's Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Diving Ticket leg armor. Footwear that lets you move so fast underwater, your hunts will never go belly up.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Marathon Runner": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 835,
+    "name": "Dreamwalker Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Dreamspell Ticket leg armor. The sound of wandering footsteps stirs the souls lost in the bitter autumn night.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Dreamspell Prayer"
+      ],
+      "skills": {
+        "Flayer": 1,
+        "Wide-Range": 2
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 836,
+    "name": "Harvest Raiz Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Harvest Ticket leg armor. Spirits of the dead beneath the earth will warn the wearer of impending danger.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 2,
+        "Constitution": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 871,
+    "name": "Ceremonial Greaves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lumenhymn Ticket leg armor. Softly they walk, a wordless reminder of the splendor of winter.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Lumenhymn Prayer"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 875,
+    "name": "Orion Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Orion Ticket leg armor that's perfect for walking—nay, dancing and playing through snow and ice.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 2,
+        "Flinch Free": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 794,
+    "name": "Demon Pants Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Pants worn by a demon of combat who treads through even the holiest of domains. (Full Armor Set)",
+      "dragonResistance": 3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Master of the Fist"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 834,
+    "name": "Bale Sollerets Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor worn by a dark knight. Shadowy proof of those who protect others even at their own expense.",
+      "dragonResistance": 3,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Soul of the Dark Knight"
+      ],
+      "skills": {
+        "Latent Power": 2,
+        "Resentment": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 837,
+    "name": "Omega Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Leg armor fashioned after the apex of autonomous weaponry. Their wearer's journey is eternal.",
+      "dragonResistance": -2,
+      "fireResistance": 3,
+      "groupSkill": [],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Omega Resonance"
+      ],
+      "skills": {
+        "Evade Window": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 884,
+    "name": "Sororal Boots Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Head armor beloved by ace hunter Nadia. These earrings somehow heighten your intuition.",
+      "dragonResistance": 3,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Stamina Surge": 1,
+        "Partbreaker": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 898,
+    "name": "Arkvulcan Greaves Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Blight Resistance": 2,
+        "Flayer": 2
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 899,
+    "name": "Azure Age Geta Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "",
+      "dragonResistance": 3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Adrenaline Rush": 1,
+        "Constitution": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 900,
+    "name": "Gala Suit Slacks Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "",
+      "dragonResistance": 4,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Peak Performance": 1,
+        "Maximum Might": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1212,
+    "name": "Hope Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armor crafted specifically for members of the expedition. It can handle nearly any terrain.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 2
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1213,
+    "name": "Leather Pants Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Leg armor reinforced with monster hide. Molds to the body with extended use.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Hunger Resistance": 1,
+        "Item Prolonger": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1214,
+    "name": "Chainmail Pants Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Leg armor made of woven chain links. The clever weave prevents it from impairing movement.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Recovery Speed": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1215,
+    "name": "Bone Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Traditional leg armor crafted from monster bones so light it's like wearing nothing at all.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1216,
+    "name": "Alloy Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Leg armor crafted from quality ore. What it lacks in charm it more than makes up in defense.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1,
+        "Quick Sheathe": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1217,
+    "name": "Piragill Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Piragill leg armor. A light, skintight fit made with the most exquisite, buttery-soft leather.",
+      "dragonResistance": 1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Water Resistance": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 1218,
+    "name": "Piragill Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Piragill leg armor. A light, skintight fit made with the most exquisite, buttery-soft leather.",
+      "dragonResistance": 1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 1219,
+    "name": "Vespoid Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Leg armor made from Vespoid parts. Ingenious artisanship has further reinforced the carapace.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1,
+        "Survival Expert": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1220,
+    "name": "Vespoid Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Leg armor made from Vespoid parts. Ingenious artisanship has further reinforced the carapace.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Survival Expert": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1221,
+    "name": "Kut-Ku Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Yian Kut-Ku spoils. The exceptional design prioritizes ease of movement.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 2,
+        "Recovery Up": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1222,
+    "name": "Kut-Ku Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Yian Kut-Ku spoils. The exceptional design prioritizes ease of movement.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Recovery Up": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1223,
+    "name": "Chatacabra Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Chatacabra spoils. A loose fit for maximum mobility.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1224,
+    "name": "Chatacabra Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Chatacabra spoils. A loose fit for maximum mobility.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1225,
+    "name": "Quematrice Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Quematrice leg armor. The ornate gaiters let a hunter strut like a Quematrice.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Flinch Free": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1226,
+    "name": "Quematrice Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Quematrice leg armor. The ornate gaiters let a hunter strut like a Quematrice.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1
+      },
+      "slots": [
+        2,
+        2,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1227,
+    "name": "Barina Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina leg armor. Pulls the rose motif back in with subtle but elegant detailing.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Foray": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1228,
+    "name": "Barina Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina leg armor. Pulls the rose motif back in with subtle but elegant detailing.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        2,
+        2,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1229,
+    "name": "Conga Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Greaves made of Congalala parts. Wild crafting perfect for those who run in the wilderness.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Burst": 1,
+        "Mushroomancer": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1230,
+    "name": "Conga Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Greaves made of Congalala parts. Wild crafting perfect for those who run in the wilderness.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Burst": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1231,
+    "name": "Rompopolo Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo leg armor. Careful you don't accidentally lean on those spare vials of poison...",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Wide-Range": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1232,
+    "name": "Rompopolo Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo leg armor. Careful you don't accidentally lean on those spare vials of poison...",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Wide-Range": 2
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1233,
+    "name": "Gypceros Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Gypceros spoils. The springy material is undeniably more comfortable than metal.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 2,
+        "Resentment": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1234,
+    "name": "Gypceros Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Leg armor made from Gypceros spoils. The springy material is undeniably more comfortable than metal.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 1,
+        "Resentment": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1235,
+    "name": "Nerscylla Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Nerscylla spoils. It keeps hunters light on their feet and looking good in action.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1236,
+    "name": "Nerscylla Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Nerscylla spoils. It keeps hunters light on their feet and looking good in action.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1237,
+    "name": "Balahara Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Spiny Balahara leg armor. The carapace has been split into clever, fluid parts.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Geologist": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1238,
+    "name": "Balahara Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Spiny Balahara leg armor. The carapace has been split into clever, fluid parts.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1
+      },
+      "slots": [
+        2,
+        2,
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1239,
+    "name": "Hirabami Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Hirabami spoils. Designed for mobility, they feel like walking on wind.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ice Resistance": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1240,
+    "name": "Hirabami Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Leg armor made from Hirabami spoils. Designed for mobility, they feel like walking on wind.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Peak Performance": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1241,
+    "name": "Rathian Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Imbued with the Queen of the Land's strength, this Rathian leg armor tames the ground at your feet.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Recovery Speed": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1242,
+    "name": "Rathian Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Imbued with the Queen of the Land's strength, this Rathian leg armor tames the ground at your feet.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1243,
+    "name": "Ingot Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor fashioned from lustrous, golden ore. Clever smithing makes the metal feel fluid and light.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 3,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1244,
+    "name": "Gajau Boots Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor made from Gajau spoils. The pliable hide even has fans outside the hunter community.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Outdoorsman": 1,
+        "Water Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 5
+    }
+  },
+  {
+    "id": 1245,
+    "name": "G Fulgur Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Fulgur Anjanath spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Coalescence": 1,
+        "Stamina Surge": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1246,
+    "name": "G Fulgur Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Fulgur Anjanath spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Coalescence": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1247,
+    "name": "Doshaguma Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma leg armor. Whether dune or sandstorm, nothing can slow its wearer's progress.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Free Meal": 1,
+        "Recovery Up": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1248,
+    "name": "Doshaguma Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma leg armor. Whether dune or sandstorm, nothing can slow its wearer's progress.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Free Meal": 1,
+        "Recovery Up": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1249,
+    "name": "G Doshaguma Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Doshaguma spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Constitution": 2,
+        "Heroics": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1250,
+    "name": "G Doshaguma Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Doshaguma spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Constitution": 1,
+        "Heroics": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1251,
+    "name": "Ajarakan Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Flame crested Ajarakan leg armor. A heat so fierce that each step makes the earth shudder in agony.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 2,
+        "Resentment": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1252,
+    "name": "Ajarakan Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Flame crested Ajarakan leg armor. A heat so fierce that each step makes the earth shudder in agony.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 2
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1253,
+    "name": "G Ebony Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Ebony Odogaron spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Divine Blessing": 2,
+        "Earplugs": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1254,
+    "name": "G Ebony Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Ebony Odogaron spoils. Produces a faint white aura when worn.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Divine Blessing": 1,
+        "Earplugs": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1255,
+    "name": "Xu Wu Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu leg armor. Meticulously crafted to allow the wearer to slink silently through the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Adrenaline Rush": 1,
+        "Ambush": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1256,
+    "name": "Xu Wu Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu leg armor. Meticulously crafted to allow the wearer to slink silently through the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Adrenaline Rush": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1257,
+    "name": "Rathalos Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Sturdy and supple, this Rathalos leg armor makes one as nimble as a fire wyvern mounting the skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Adrenaline Rush": 1,
+        "Evade Window": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1258,
+    "name": "Rathalos Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Sturdy and supple, this Rathalos leg armor makes one as nimble as a fire wyvern mounting the skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Evade Window": 2
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1259,
+    "name": "G Rathalos Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Rathalos spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1,
+        "Windproof": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1260,
+    "name": "G Rathalos Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Guardian Rathalos spoils. Produces a faint white aura when worn.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1261,
+    "name": "Gravios Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Greaves made from Gravios parts. Tightly fastened to protect like a castle gate.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Recovery Speed": 1,
+        "Tremor Resistance": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1262,
+    "name": "Gravios Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Greaves made from Gravios parts. Tightly fastened to protect like a castle gate.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Recovery Speed": 1,
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1263,
+    "name": "Blango Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Blangonga spoils. The striking, exotic shapes draw from Far Eastern ritual garb.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Counterstrike": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1264,
+    "name": "Blango Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Leg armor made from Blangonga spoils. The striking, exotic shapes draw from Far Eastern ritual garb.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 1
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1265,
+    "name": "Commission Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor worn by hunters on an expedition to the New World. Sturdily made.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Earplugs": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1266,
+    "name": "Kunafa Chaps Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor worn in the Windsong Village. Handsome Dalthydon pelts keep the legs well protected.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 1,
+        "Wide-Range": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1267,
+    "name": "Azuz Pants Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Legwear worn in the village of the Everforge. The rubbery, oil-based material is completely waterproof.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Geologist": 3
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1268,
+    "name": "Death Stench Heel Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Modeled on the god of death. Hearing the black footsteps means your time has come.",
+      "dragonResistance": 4,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1269,
+    "name": "Butterfly Crura Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Dazzling armor made from insect parts. Its light weight and color are proof of one's class.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Evade Window": 1,
+        "Recovery Up": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1270,
+    "name": "King Beetle Crura Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor so perfect that one could get tread upon by a wyvern and not even flinch.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Heroics": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1271,
+    "name": "High Metal Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor made from a generous portion of ore. Renowned for its ability to withstand monster attacks.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bleeding Resistance": 3,
+        "Flinch Free": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1272,
+    "name": "Battle Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor designed for seasoned hunters. No compromises were made for this sought-after masterpiece.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 2,
+        "Marathon Runner": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "legs",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1273,
+    "name": "Melahoa Roots Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Fragrant leg armor that could intoxicate even a wyvern with its sweet, wafting aroma.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 3,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1274,
+    "name": "Artian Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Leg armor made from eldritch scraps. Wearing it bestows tremendous power.",
+      "dragonResistance": 3,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Tremor Resistance": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 1275,
+    "name": "Guild Cross Boots Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armor for Arena champions. Painstakingly made. For true heroes.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Tremor Resistance": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1276,
+    "name": "Clerk Shoes Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Grand Hub handler leg armor. Designed to help the wearer stand for hours on end without getting sore feet.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 2,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1277,
+    "name": "Mizutsune Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune leg armor. Beautiful wedding footwear that features an enchanting split-toe design.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Burst": 2,
+        "Peak Performance": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1278,
+    "name": "Mizutsune Greaves Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune leg armor. Beautiful wedding footwear that features an enchanting split-toe design.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Burst": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1279,
+    "name": "Sakuratide Hakama Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossomdance Ticket leg armor. It embodies the allure of resplendent warriors from spring sunrises past.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Blossomdance Prayer"
+      ],
+      "skills": {
+        "Foray": 1,
+        "Item Prolonger": 2
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1280,
+    "name": "Blossom Boots Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossom Ticket leg armor. Elegant footwear that's perfectly suited for a spring celebration.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 1,
+        "Recovery Speed": 2
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1281,
+    "name": "Afi Sandals Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flamefete Ticket leg armor. They dance breezily in the midsummer heat, sending prayers with every step and twirl.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Flamefete Prayer"
+      ],
+      "skills": {
+        "Blast Resistance": 1,
+        "Bombardier": 1,
+        "Burst": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1282,
+    "name": "Diver's Boots Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Diving Ticket leg armor. Footwear that lets you move so fast underwater, your hunts will never go belly up.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Marathon Runner": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 1283,
+    "name": "Dreamwalker Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Dreamspell Ticket leg armor. The sound of wandering footsteps stirs the souls lost in the bitter autumn night.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Dreamspell Prayer"
+      ],
+      "skills": {
+        "Flayer": 1,
+        "Wide-Range": 2
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1284,
+    "name": "Harvest Raiz Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Harvest Ticket leg armor. Spirits of the dead beneath the earth will warn the wearer of impending danger.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 2,
+        "Constitution": 2
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "legs",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1285,
+    "name": "Ceremonial Greaves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lumenhymn Ticket leg armor. Softly they walk, a wordless reminder of the splendor of winter.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Lumenhymn Prayer"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "legs",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1286,
+    "name": "Demon Pants Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Pants worn by a demon of combat who treads through even the holiest of domains. (Full Armor Set)",
+      "dragonResistance": 3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Master of the Fist"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "legs",
+      "waterResistance": -2
+    }
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "id": 122,
+    "name": "Doshaguma's Might",
+    "expansion": "base",
+    "data": {
+      "description": "Temporarily increases attack after a successful Power Clash or Offset attack",
+      "levels": [
+        "Temporarily grants attack +10 after a successful Power Clash or Offset attack",
+        "Temporarily grants attack +25 after a successful Power Clash or Offset attack"
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Powerhouse"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 123,
+    "name": "Rathalos's Flare",
+    "expansion": "base",
+    "data": {
+      "description": "Chance to deal additional fire damage after landing an attack.",
+      "levels": [
+        "Chance to deal additional fire damage after landing an attack.",
+        "Increases additional fire damage after landing an attack."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Scorcher"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 128,
+    "name": "Xu Wu's Vigor",
+    "expansion": "base",
+    "data": {
+      "description": "Temporarily grants attack after eating meat items (lasts 2 minutes).",
+      "levels": [
+        "Temporarily grants attack +15 after eating items such as well-done steak.",
+        "Temporarily grants attack +30 after eating items such as well-done steak."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Protein Fiend"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 125,
+    "name": "Gravios's Protection",
+    "expansion": "base",
+    "data": {
+      "description": "Reduces the damage you take when your health is full.",
+      "levels": [
+        "Reduces the damage you take by 20% when your health is full.",
+        "Reduces the damage you take by 35% when your health is full."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Flawless Armor"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 126,
+    "name": "Blangonga's Spirit",
+    "expansion": "base",
+    "data": {
+      "description": "Using the To Victory! gesture increases attack temporarily to nearby allies. Also effects Palicoes and Support Hunters.  Lasts 3 minutes.",
+      "levels": [
+        "Using the To Victory! gesture moderately  increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters.",
+        "Using the To Victory! gesture increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "War Cry"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 127,
+    "name": "Ebony Odogaron's Power",
+    "expansion": "base",
+    "data": {
+      "description": "Extends the duration of the Burst skill and grants attack while Burst is active.",
+      "levels": [
+        "Extends the duration of the Burst skill and grants attack +8 while Burst is active.",
+        "Further extends the duration of the Burst skill and grants attack +18 while Burst is active."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Burst Boost"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 124,
+    "name": "Fulgur Anjanath's Will",
+    "expansion": "base",
+    "data": {
+      "description": "Grants an additional Stamina Gauge.",
+      "levels": [
+        "Grants an additional Stamina Gauge.",
+        "Grants an additional long Stamina Gauge."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Second Wind"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 129,
+    "name": "Uth Duna's Cover",
+    "expansion": "base",
+    "data": {
+      "description": "Increases defense temporarily when using a specialized tool.",
+      "levels": [
+        "Increases defense temporarily when using a specialized tool.",
+        "Greatly increases defense and resistance temporarily when using a specialized tool."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Protective Veil"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 130,
+    "name": "Rey Dau's Voltage",
+    "expansion": "base",
+    "data": {
+      "description": "Moderately extends the activation time of the Latent Power skill.",
+      "levels": [
+        "Moderately extends the activation time of the Latent Power skill.",
+        "Extends the activation time of the Latent Power skill."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Thunderous Roar"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 131,
+    "name": "Nu Udra's Mutiny",
+    "expansion": "base",
+    "data": {
+      "description": "Deals additional damage while the Resentment skill is active.",
+      "levels": [
+        "Deals moderate additional damage while the Resentment skill is active.",
+        "Deals additional damage while the Resentment skill is active."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Bad Blood"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 132,
+    "name": "Jin Dahaad's Revolt",
+    "expansion": "base",
+    "data": {
+      "description": "Increases attack for 60 seconds after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
+      "levels": [
+        "Increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
+        "Greatly increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Binding Counter"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 133,
+    "name": "Gore Magala's Tyranny",
+    "expansion": "base",
+    "data": {
+      "description": "Infects you with Frenzy when against large monsters.",
+      "levels": [
+        "Infects you with Frenzy when against large monsters.",
+        "Infects you with Frenzy and raises attack when against large monsters. Attack power increases upon recovery."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Black Eclipse"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 135,
+    "name": "Arkveld's Hunger",
+    "expansion": "base",
+    "data": {
+      "description": "Regenerates your health as you continually attack a monster. Recovery varies by weapon.",
+      "levels": [
+        "Regenerates a small amount of your health as you continually attack a monster. Recovery varies by weapon.",
+        "Regenerates your health as you continually attack a monster. Recovery varies by weapon."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Hasten Recovery"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 134,
+    "name": "Guardian Arkveld's Vitality",
+    "expansion": "base",
+    "data": {
+      "description": "Restores a moderate amount of health when destroying a wound on a large monster.",
+      "levels": [
+        "Restores a moderate amount of health when destroying a wound on a large monster.",
+        "Restores health when destroying a wound on a large monster."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Decimator"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 149,
+    "name": "Mizutsune's Prowess",
+    "expansion": "base",
+    "data": {
+      "description": "Prevents major bubbleblight and increases evasion while afflicted with minor bubbleblight.",
+      "levels": [
+        "Prevents major bubbleblight and grants you minor bubbleblight after evading several times.",
+        "In addition to previous effects, also increases evasion while afflicted with bubbleblight."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Bubbly Dance"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 150,
+    "name": "Zoh Shia's Pulse",
+    "expansion": "base",
+    "data": {
+      "description": "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion.",
+      "levels": [
+        "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion.",
+        "Allows the Health Gauge to continue to recover up to the max value, even if there is no red portion."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Super Recovery"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 154,
+    "name": "Blossomdance Prayer",
+    "expansion": "base",
+    "data": {
+      "description": "During Blossomdance, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "levels": [
+        "During Blossomdance, adds special items to quest rewards. (No effect when joining mid-quest.)",
+        "During Blossomdance, adds special items to quest rewards, and greatly boosts attack and defense."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Blossomdance Boon"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 165,
+    "name": "Leviathan's Fury",
+    "expansion": "base",
+    "data": {
+      "description": "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
+      "levels": [
+        "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
+        "Further increases additional thunder damage and moderately extends the duration affinity is increased."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Azure Bolt"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 166,
+    "name": "Seregios's Tenacity",
+    "expansion": "base",
+    "data": {
+      "description": "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once.",
+      "levels": [
+        "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once.",
+        "Additionally, if triggered again while the skill is active, further increases attack."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Razer's Edge"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 164,
+    "name": "Flamefete Prayer",
+    "expansion": "base",
+    "data": {
+      "description": "During Flamefete, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "levels": [
+        "During Flamefete, adds special items to quest rewards. (No effect when joining mid-quest.)",
+        "During Flamefete, adds special items to quest rewards, and greatly boosts attack and defense."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Flamefete Boon"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 172,
+    "name": "Dreamspell Prayer",
+    "expansion": "base",
+    "data": {
+      "description": "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "levels": [
+        "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)",
+        "During Dreamspell, adds special items to quest rewards, and greatly boosts attack and defense."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Dreamspell Boon"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 176,
+    "name": "Lumenhymn Prayer",
+    "expansion": "base",
+    "data": {
+      "description": "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "levels": [
+        "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)",
+        "During Lumenhymn, adds special items to quest rewards, and greatly boosts attack and defense."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Lumenhymn Boon"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 174,
+    "name": "Soul of the Dark Knight",
+    "expansion": "base",
+    "data": {
+      "description": "Having recoverable damage increases elemental attack, and some great sword Lvl 3 charged slashes are strengthened.",
+      "levels": [
+        "Having recoverable damage increases elemental attack, and some great sword Lvl 3 charged slashes are strengthened.",
+        "Allows you to perform the special action: The Blackest Night."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Dark Arts/The Blackest Knight"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 173,
+    "name": "Omega Resonance",
+    "expansion": "base",
+    "data": {
+      "description": "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met.",
+      "levels": [
+        "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met.",
+        "Increases the effect of Resonance I, and the effect of the weapon skill Synthetic Shield or the effect of Synergy."
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Resonance"
+    },
+    "mechanicsStatus": "legacy"
+  },
+  {
+    "id": 175,
+    "name": "Gogmapocalypse",
+    "expansion": "base",
+    "data": {
+      "description": "Increases elemental attack when large monsters become enraged.",
+      "levels": [
+        "Increases elemental attack when large monsters become enraged.",
+        "Level I effect is increased, and you gain a temporary damage barrier. (Barrier reactivates after cooldown.)"
+      ],
+      "piecesPerLevel": [
+        2,
+        4
+      ],
+      "skill": "Mutual Hostility"
+    },
+    "mechanicsStatus": "legacy"
+  }
+]

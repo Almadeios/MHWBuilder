@@ -40,6 +40,9 @@ jobs:
       - name: Install NPM Packages
         run: npm ci
 
+      - name: Validate game data pipeline
+        run: npm run data:check && npm run data:test
+
       - name: Lint source
         run: npm run lint
 

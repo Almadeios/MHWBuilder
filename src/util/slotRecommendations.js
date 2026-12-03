@@ -1,3 +1,5 @@
+import { getJsonFromType } from './tools';
+import { totalResistances, sumPieceResistances, resistanceSkills } from './elementalResistance';
 import DECORATIONS from '../data/compact/decoration.json';
 import INVENTORY from '../data/user/deco-inventory.json';
 import SKILLS from '../data/compact/skills.json';
@@ -69,7 +71,10 @@ export const createSlotRecommendationAnalyzer = (params, candidates) => {
         placement.decoNames.forEach(name => Object.entries(decorations[name][1]).forEach(([skill, level]) => {
             skills[skill] = Math.min(SKILLS[skill] || Infinity, (skills[skill] || 0) + level);
         }));
-        return { ...source, skills, decoNames: placement.decoNames,
+        const baseResistances = sumPieceResistances((source.armorNames || []).map(name =>
+            getJsonFromType('armor')[name] || source.talismanData?.[name]));
+        return { ...source, skills, elementalResistances: totalResistances(baseResistances, skills),
+            decoNames: placement.decoNames,
             requiredDecoNames: placement.decoNames, autoDecoNames: [],
             freeSlots: placement.freeSlots.concat(reserved), freeWeaponSlots: placement.freeWeaponSlots };
     };
@@ -82,6 +87,11 @@ export const createSlotRecommendationAnalyzer = (params, candidates) => {
                 const source = family[round];
                 if (!source?.baseSkills || !source.slots || !source.weaponSlots) { continue; }
                 examined++;
+                if (source.armorNames?.some(name => params.blacklistedArmor?.includes(name))) { continue; }
+                const targets = { ...params.skills };
+                Object.keys(resistanceSkills(params)).forEach(name => {
+                    targets[name] = Math.max(targets[name] || 0, source.skills?.[name] || 0);
+                });
                 if (!Object.entries(params.setSkills || {}).every(([name, level]) => (source.setSkills?.[name] || 0) >= level) ||
                     !Object.entries(params.groupSkills || {}).every(([name, level]) =>
                         (source.groupSkills?.[name] || 0) >= level)) {
@@ -97,7 +107,7 @@ export const createSlotRecommendationAnalyzer = (params, candidates) => {
                         const pool = type === 'weapon' ? source.weaponSlots : armor.available;
                         const reservation = reserveSlots(pool, [size]);
                         if (!reservation) { continue; }
-                        const placement = solve(source.baseSkills, params.skills || {},
+                        const placement = solve(source.baseSkills, targets,
                             type === 'armor' ? reservation.available : armor.available,
                             type === 'weapon' ? reservation.available : source.weaponSlots);
                         if (placement) { capacities[type] = size; break; }
@@ -108,12 +118,13 @@ export const createSlotRecommendationAnalyzer = (params, candidates) => {
                     const known = Math.max(params.skills?.[candidate.name] || 0, recommendations[candidate.name]?.level || 0);
                     for (let level = known + 1; level <= candidate.max; level++) {
                         let witnessSource = source;
-                        let placement = solve(source.baseSkills, { ...params.skills, [candidate.name]: level },
+                        const skillTargets = { ...targets, [candidate.name]: Math.max(level, targets[candidate.name] || 0) };
+                        let placement = solve(source.baseSkills, skillTargets,
                             armor.available, source.weaponSlots);
                         if (!placement) {
                             const alternative = alternativeCharm(source, candidate);
                             if (alternative) {
-                                placement = solve(alternative.baseSkills, { ...params.skills, [candidate.name]: level },
+                                placement = solve(alternative.baseSkills, skillTargets,
                                     armor.available, source.weaponSlots);
                                 witnessSource = alternative;
                             }

@@ -1,3 +1,4 @@
+import { normalizeResistanceTargets } from "./elementalResistance";
 import { DEBUG, LIMIT } from "./constants";
 import HEAD from "../data/compact/head.json";
 import CHEST from "../data/compact/chest.json";
@@ -17,6 +18,7 @@ export const getSearchParameters = parameters => {
         return Number.isFinite(parsed) ? parsed : fallback;
     };
     return {
+        elementalResistances: normalizeResistanceTargets(parameters.elementalResistances),
         skills: parameters.skills || {},
         setSkills: parameters.setSkills || {},
         groupSkills: parameters.groupSkills || {},

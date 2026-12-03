@@ -99,3 +99,19 @@ it('uses legal generated charm substitutions only when ownership and pinning all
         }
     }
 });
+
+it('keeps resistance jewels when evaluating extra skills and spare slots', () => {
+    const resistanceParams = { ...params, skills: {}, elementalResistances: { Dragon: 20 }, customDecorations: [
+        { name: 'Dragon', type: 'armor', size: 1, skills: { 'Dragon Resistance': 3 }, amount: 1 },
+        { name: 'Comfort', type: 'armor', size: 1, skills: { 'Divine Blessing': 1 }, amount: 1 }
+    ] };
+    const analyzer = createSlotRecommendationAnalyzer(resistanceParams, [
+        { name: 'Divine Blessing', max: 3, slotTypes: ['armor'] },
+        { name: 'Dragon Resistance', max: 3, slotTypes: ['armor'] }
+    ]);
+    analyzer.analyze([{ armorNames: [], baseSkills: {}, skills: { 'Dragon Resistance': 3 },
+        slots: [1], weaponSlots: [], decoNames: ['Dragon'], freeSlots: [], freeWeaponSlots: [] }]);
+    expect(analyzer.recommendations['Divine Blessing']).toBeUndefined();
+    expect(analyzer.capacities.armor).toBe(0);
+    expect(analyzer.recommendations['Dragon Resistance'].seedResults[0].skills['Dragon Resistance']).toBe(3);
+});

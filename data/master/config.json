@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "expansions": [
+    "base"
+  ],
+  "ranks": [
+    "low",
+    "high",
+    "master"
+  ],
+  "limits": {
+    "maxSlots": 3,
+    "maxSlotSize": 4,
+    "maxRarity": 12
+  },
+  "catalogs": {
+    "head": "head.json",
+    "chest": "chest.json",
+    "arms": "arms.json",
+    "waist": "waist.json",
+    "legs": "legs.json",
+    "talisman": "talisman.json",
+    "decoration": "decoration.json",
+    "skills": "skills.json",
+    "set-skills": "set-skills.json",
+    "group-skills": "group-skills.json",
+    "bow": "bow.json",
+    "charge blade": "charge blade.json",
+    "dual blades": "dual blades.json",
+    "great sword": "great sword.json",
+    "gunlance": "gunlance.json",
+    "hammer": "hammer.json",
+    "heavy bowgun": "heavy bowgun.json",
+    "hunting horn": "hunting horn.json",
+    "insect glaive": "insect glaive.json",
+    "lance": "lance.json",
+    "light bowgun": "light bowgun.json",
+    "long sword": "long sword.json",
+    "switch axe": "switch axe.json",
+    "sword & shield": "sword & shield.json"
+  }
+}

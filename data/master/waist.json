@@ -1,0 +1,6084 @@
+[
+  {
+    "id": 368,
+    "name": "Hope Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Armor crafted specifically for members of the expedition. It is optimized for quick access.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 376,
+    "name": "Leather Belt",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Waistgear reinforced with monster hide. Hunters swear by its no-nonsense functionality.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 377,
+    "name": "Chainmail Belt",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Waistgear made of woven chain links. A smart combination of materials keeps it extra light.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Recovery Speed": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 340,
+    "name": "Bone Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Traditional waistgear bound with monster bones. Looks crude, but it does the job.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 1
+      },
+      "slots": [],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 379,
+    "name": "Chatacabra Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Chatacabra waistgear. The charming, heart-shaped pouch is made from its ample tongue.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Speed Eating": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 405,
+    "name": "Quematrice Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Flaunt-worthy Quematrice waistgear. Nothing shouts haute couture like flowing tassets.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Fire Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 326,
+    "name": "Alloy Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Waistgear crafted from quality ore. The complexly shaded patina and sleek design are quite stunning.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Tremor Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 422,
+    "name": "Vespoid Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Vespoid waistgear. The design arose from the study of highly defensive exoskeletons.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 334,
+    "name": "Barina Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 8,
+      "description": "Lala Barina waistgear that nobility would gladly don just to make an impression.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 383,
+    "name": "Conga Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 8,
+      "description": "Waistgear made from Congalala materials, complete with an array of handy pockets!",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [],
+      "skills": {
+        "Stench Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 331,
+    "name": "Balahara Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 12,
+      "description": "Balahara waistgear. The fabric is colored a shade of red that stirs a competitive spirit.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 391,
+    "name": "Doshaguma Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 16,
+      "description": "Waistgear made from Doshaguma parts. Nothing can muss the thick pile of this sturdy sash.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Item Prolonger": 1
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 370,
+    "name": "Ingot Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 16,
+      "description": "Waistgear fashioned from lustrous, golden ore. It joins haute design with the very latest in armor craft.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1
+      },
+      "slots": [],
+      "thunderResistance": 3,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 415,
+    "name": "Rompopolo Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 18,
+      "description": "Rompopolo waistgear fully equipped with instruments needed to handle poison.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 1,
+        "Wide-Range": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 402,
+    "name": "Nerscylla Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 20,
+      "description": "Waistgear made from Nerscylla spoils. A work of art that exhibits a deep dedication to armor craft.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 1,
+        "Sleep Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 365,
+    "name": "Hirabami Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 22,
+      "description": "Waistgear made from Hirabami spoils. The elegant sash harnesses the wind to mitigate impacts.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Ice Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 323,
+    "name": "Ajarakan Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 24,
+      "description": "Ajarakan waistgear. It acts as a tether to quell the wearer's exploding rage.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 1,
+        "Bombardier": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 354,
+    "name": "G Seikret Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 22,
+      "description": "Guardian Seikret waistgear. The long, white feathers produce a faint, exquisite glow.",
+      "dragonResistance": -3,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [],
+      "skills": {
+        "Jump Master": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 394,
+    "name": "Duna Wildcoil",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Uth Duna waistgear. The fabric is imbued with the breath of the forest, absorbing any impact.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 412,
+    "name": "Rey Sandcoil",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Rey Dau waistgear. The faintly glowing buckle inspires awe and respect.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": -3,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Constitution": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 419,
+    "name": "Udra Mirecoil",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Nu Udra waistgear. The gnash of spikes and fangs are bound by a personalized curse.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Resentment": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 343,
+    "name": "G Doshaguma Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Waistgear made from Guardian Doshaguma spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 1,
+        "Marathon Runner": 1
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 351,
+    "name": "G Rathalos Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Waistgear made from Guardian Rathalos spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Intimidator": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 346,
+    "name": "G Ebony Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Waistgear made from Guardian Ebony Odogaron spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Bleeding Resistance": 1,
+        "Burst": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 425,
+    "name": "Xu Wu Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Slinky Xu Wu waistgear. The uniquely textured leather moves silent as a whisper.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [],
+      "skills": {
+        "Maximum Might": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 397,
+    "name": "G Arkveld Coil",
+    "expansion": "base",
+    "data": {
+      "defense": 30,
+      "description": "Guardian Arkveld waistgear. The chains writhe subtly, eager to ensnare prey.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Blight Resistance": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 369,
+    "name": "Hope Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armor crafted specifically for members of the expedition. It is optimized for quick access.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1,
+        "Stun Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 400,
+    "name": "Leather Belt Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Waistgear reinforced with monster hide. Hunters swear by its no-nonsense functionality.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 378,
+    "name": "Chainmail Belt Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Waistgear made of woven chain links. A smart combination of materials keeps it extra light.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ice Resistance": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 341,
+    "name": "Bone Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Traditional waistgear bound with monster bones. Looks crude, but it does the job.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 327,
+    "name": "Alloy Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Waistgear crafted from quality ore. The complexly shaded patina and sleek design are quite stunning.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Quick Sheathe": 1,
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 423,
+    "name": "Vespoid Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid waistgear. The design arose from the study of highly defensive exoskeletons.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 424,
+    "name": "Vespoid Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid waistgear. The design arose from the study of highly defensive exoskeletons.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 374,
+    "name": "Kut-Ku Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear crafted from Yian Kut-Ku parts. Beware of its sharp, spine-covered exterior!",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Recovery Up": 2
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 375,
+    "name": "Kut-Ku Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear crafted from Yian Kut-Ku parts. Beware of its sharp, spine-covered exterior!",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Recovery Up": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 380,
+    "name": "Chatacabra Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra waistgear. The charming, heart-shaped pouch is made from its ample tongue.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1,
+        "Speed Eating": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 381,
+    "name": "Chatacabra Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra waistgear. The charming, heart-shaped pouch is made from its ample tongue.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Speed Eating": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 406,
+    "name": "Quematrice Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flaunt-worthy Quematrice waistgear. Nothing shouts haute couture like flowing tassets.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Fire Resistance": 1,
+        "Latent Power": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 407,
+    "name": "Quematrice Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flaunt-worthy Quematrice waistgear. Nothing shouts haute couture like flowing tassets.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Fire Resistance": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 335,
+    "name": "Barina Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina waistgear that nobility would gladly don just to make an impression.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 336,
+    "name": "Barina Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina waistgear that nobility would gladly don just to make an impression.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 384,
+    "name": "Conga Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Congalala materials, complete with an array of handy pockets!",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Free Meal": 1,
+        "Mushroomancer": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 385,
+    "name": "Conga Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Congalala materials, complete with an array of handy pockets!",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 416,
+    "name": "Rompopolo Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo waistgear fully equipped with instruments needed to handle poison.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Wide-Range": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 417,
+    "name": "Rompopolo Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo waistgear fully equipped with instruments needed to handle poison.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 362,
+    "name": "Gypceros Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Gypceros materials. The thick, meaty skin provides ample protection.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 363,
+    "name": "Gypceros Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Gypceros materials. The thick, meaty skin provides ample protection.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Stamina Surge": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 403,
+    "name": "Nerscylla Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Nerscylla spoils. A work of art that exhibits a deep dedication to armor craft.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 1,
+        "Sleep Resistance": 2
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 404,
+    "name": "Nerscylla Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Nerscylla spoils. A work of art that exhibits a deep dedication to armor craft.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 332,
+    "name": "Balahara Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara waistgear. The fabric is colored a shade of red that stirs a competitive spirit.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Evade Window": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 333,
+    "name": "Balahara Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara waistgear. The fabric is colored a shade of red that stirs a competitive spirit.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 366,
+    "name": "Hirabami Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Hirabami spoils. The elegant sash harnesses the wind to mitigate impacts.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 2
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 367,
+    "name": "Hirabami Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Hirabami spoils. The elegant sash harnesses the wind to mitigate impacts.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 410,
+    "name": "Rathian Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Resplendent with judicious light, this Rathian waistgear strikes fear into even the most vicious monsters.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 411,
+    "name": "Rathian Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Resplendent with judicious light, this Rathian waistgear strikes fear into even the most vicious monsters.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 371,
+    "name": "Ingot Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear fashioned from lustrous, golden ore. It joins haute design with the very latest in armor craft.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1,
+        "Resentment": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 3,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 355,
+    "name": "G Seikret Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Guardian Seikret waistgear. The long, white feathers produce a faint, exquisite glow.",
+      "dragonResistance": -3,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 2,
+        "Jump Master": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 356,
+    "name": "G Seikret Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Guardian Seikret waistgear. The long, white feathers produce a faint, exquisite glow.",
+      "dragonResistance": -3,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Jump Master": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 349,
+    "name": "G Fulgur Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Fulgur Anjanath spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Maximum Might": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 350,
+    "name": "G Fulgur Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Fulgur Anjanath spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Stamina Surge": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 392,
+    "name": "Doshaguma Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Doshaguma parts. Nothing can muss the thick pile of this sturdy sash.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Latent Power": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 393,
+    "name": "Doshaguma Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Doshaguma parts. Nothing can muss the thick pile of this sturdy sash.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Latent Power": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 344,
+    "name": "G Doshaguma Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Doshaguma spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 2,
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 345,
+    "name": "G Doshaguma Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Doshaguma spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 324,
+    "name": "Ajarakan Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Ajarakan waistgear. It acts as a tether to quell the wearer's exploding rage.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 2,
+        "Partbreaker": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 325,
+    "name": "Ajarakan Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Ajarakan waistgear. It acts as a tether to quell the wearer's exploding rage.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 1,
+        "Partbreaker": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 347,
+    "name": "G Ebony Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Ebony Odogaron spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Bleeding Resistance": 1,
+        "Burst": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 348,
+    "name": "G Ebony Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Ebony Odogaron spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 426,
+    "name": "Xu Wu Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Slinky Xu Wu waistgear. The uniquely textured leather moves silent as a whisper.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 1,
+        "Heroics": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 427,
+    "name": "Xu Wu Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Slinky Xu Wu waistgear. The uniquely textured leather moves silent as a whisper.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 1,
+        "Heroics": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 408,
+    "name": "Rathalos Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts, this waistgear has the wearer appear as if they were a wyvern themself.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2,
+        "Evade Window": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 409,
+    "name": "Rathalos Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts, this waistgear has the wearer appear as if they were a wyvern themself.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 352,
+    "name": "G Rathalos Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Rathalos spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 353,
+    "name": "G Rathalos Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Rathalos spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Windproof": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 359,
+    "name": "Gravios Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Waist armor made with Gravios parts. Its thickness and weight are indicative of its defensive power.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Flinch Free": 2,
+        "Peak Performance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 360,
+    "name": "Gravios Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Waist armor made with Gravios parts. Its thickness and weight are indicative of its defensive power.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Flinch Free": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 338,
+    "name": "Blango Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made of Blangonga parts with technology from the \"Eastern Land of the Gods.\"",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 2,
+        "Wide-Range": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 339,
+    "name": "Blango Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made of Blangonga parts with technology from the \"Eastern Land of the Gods.\"",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 2
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 382,
+    "name": "Commission Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear worn by hunters on an expedition to the New World. Sturdily made.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 373,
+    "name": "Kunafa Sash Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear worn in the Windsong Village. The sash's patterns represent their hopes and prayers.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 1,
+        "Speed Eating": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 418,
+    "name": "Suja Sash Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear worn in the Peaks of Accord. A ritual blade hangs at the sash as blessed protection.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 3
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 389,
+    "name": "Death Stench Bowels Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "This gear gives off a stench of decay, as though death's aroma permeates the air around you...",
+      "dragonResistance": 4,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Intimidator": 2,
+        "Resentment": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 342,
+    "name": "Butterfly Elytra Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Dazzling armor made from insect parts. It radiates style akin to that of nobility.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Evade Extender": 1,
+        "Evade Window": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 372,
+    "name": "King Beetle Elytra Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear made from insect materials. Wearers resemble a black bullet when running.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Heroics": 1,
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 364,
+    "name": "High Metal Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor made from a generous portion of ore. Has multiple layers for extra protection.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 2,
+        "Bombardier": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 337,
+    "name": "Battle Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear designed for seasoned hunters. The striking design offers a light, functional build.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 2,
+        "Item Prolonger": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 401,
+    "name": "Melahoa Folia Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Fragrant waistgear that is silky to the touch. Its sweet scent reminds hunters of times gone by.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bleeding Resistance": 2,
+        "Recovery Up": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 3,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 330,
+    "name": "Artian Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear made from eldritch scraps. Its original purpose remains a mystery.",
+      "dragonResistance": 3,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Windproof": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 390,
+    "name": "Dober Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 56,
+      "description": "Waistgear made of unknown black bones, perhaps from an ancient dragon king.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Marathon Runner": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 388,
+    "name": "Damascus Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 56,
+      "description": "Steel waistgear said to lead its wearer to glory. Rarely glimpsed in a lifetime.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 1,
+        "Wide-Range": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 386,
+    "name": "Dahaad Shardcoil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Jin Dahaad waistgear. The ornate design recalls the majesty of a lost dynasty.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Tremor Resistance": 2,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 387,
+    "name": "Dahaad Shardcoil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Jin Dahaad waistgear. The ornate design recalls the majesty of a lost dynasty.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Tremor Resistance": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 395,
+    "name": "Duna Wildcoil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Uth Duna waistgear. The fabric is imbued with the breath of the forest, absorbing any impact.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Peak Performance": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 396,
+    "name": "Duna Wildcoil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Uth Duna waistgear. The fabric is imbued with the breath of the forest, absorbing any impact.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Peak Performance": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 413,
+    "name": "Rey Sandcoil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Rey Dau waistgear. The faintly glowing buckle inspires awe and respect.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Stamina Surge": 2,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 414,
+    "name": "Rey Sandcoil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Rey Dau waistgear. The faintly glowing buckle inspires awe and respect.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Stamina Surge": 1,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 420,
+    "name": "Udra Mirecoil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Nu Udra waistgear. The gnash of spikes and fangs are bound by a personalized curse.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Resentment": 2,
+        "Speed Eating": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 421,
+    "name": "Udra Mirecoil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Nu Udra waistgear. The gnash of spikes and fangs are bound by a personalized curse.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Resentment": 2
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 357,
+    "name": "Gore Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Waistgear made from Gore Magala materials. Darkens the world and seduces prey toward certain demise.",
+      "dragonResistance": -1,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Antivirus": 1,
+        "Constitution": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 358,
+    "name": "Gore Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Waistgear made from Gore Magala materials. Darkens the world and seduces prey toward certain demise.",
+      "dragonResistance": -1,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Constitution": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 328,
+    "name": "Arkvulcan Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Waistgear made from Arkveld spoils. Until the kingdom was restored, the knight bowed before no hardship.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Recovery Speed": 2,
+        "Weakness Exploit": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 329,
+    "name": "Arkvulcan Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Waistgear made from Arkveld spoils. Until the kingdom was restored, the knight bowed before no hardship.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Recovery Speed": 1,
+        "Weakness Exploit": 2
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 398,
+    "name": "G Arkveld Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Guardian Arkveld waistgear. The chains writhe subtly, eager to ensnare prey.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Elemental Absorption": 1,
+        "Flayer": 2
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 399,
+    "name": "G Arkveld Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Guardian Arkveld waistgear. The chains writhe subtly, eager to ensnare prey.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Flayer": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 361,
+    "name": "Guild Ace Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Waistgear worn by an Astrum Unit hunter. Ensures you can get what you need when you need it.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Foray": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 716,
+    "name": "Guild Cross Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armor for Arena champions. Finely made. Proves the wearer is a true champion.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Windproof": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 717,
+    "name": "Clerk Belt Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Grand Hub handler waistgear. A fine piece of equipment that's unparalleled in both form and function.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 2,
+        "Tool Specialist": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 718,
+    "name": "Mizutsune Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune waistgear. Wedding attire so stunning, people wouldn't notice if you grew a second head.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Constitution": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 719,
+    "name": "Mizutsune Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune waistgear. Wedding attire so stunning, people wouldn't notice if you grew a second head.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Constitution": 2
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 720,
+    "name": "Numinous Overlay Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waistgear imbued with Zoh Shia's soul, which resists the instinct to obliterate all living things.",
+      "dragonResistance": -4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Zoh Shia's Pulse"
+      ],
+      "skills": {
+        "Agitator": 2,
+        "Coalescence": 2
+      },
+      "slots": [],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 721,
+    "name": "Numinous Overlay Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waistgear imbued with Zoh Shia's soul, which resists the instinct to obliterate all living things.",
+      "dragonResistance": -4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Zoh Shia's Pulse"
+      ],
+      "skills": {
+        "Agitator": 2,
+        "Coalescence": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 789,
+    "name": "Lagiacrus Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Waistgear made from Lagiacrus parts. Its heavy plating boasts exceptional resistance and is a true emblem of honor.",
+      "dragonResistance": -2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Maximum Might": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 790,
+    "name": "Lagiacrus Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Waistgear made from Lagiacrus parts. Its heavy plating boasts exceptional resistance and is a true emblem of honor.",
+      "dragonResistance": -2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Maximum Might": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 791,
+    "name": "Regios Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Seregios waistgear. A shining army claims victory in a thousand wars and brings their conquest to the ends of the earth.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Seregios's Tenacity"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Bleeding Resistance": 1,
+        "Evade Window": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 792,
+    "name": "Regios Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Seregios waistgear. A shining army claims victory in a thousand wars and brings their conquest to the ends of the earth.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Seregios's Tenacity"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Evade Window": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 868,
+    "name": "Gogmazios Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Gogmazios waistgear. Its tendrils creep grotesquely across the night, seizing control of prey.",
+      "dragonResistance": -5,
+      "fireResistance": -4,
+      "groupSkill": [],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gogmapocalypse",
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 2,
+        "Peak Performance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 869,
+    "name": "Gogmazios Coil Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Gogmazios waistgear. Its tendrils creep grotesquely across the night, seizing control of prey.",
+      "dragonResistance": -5,
+      "fireResistance": -4,
+      "groupSkill": [],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gogmapocalypse",
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Burst": 2,
+        "Peak Performance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 749,
+    "name": "Rey Sandcoil Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waist armor made from special Rey Dau materials. The azure design evokes the fortitude of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Latent Power": 2,
+        "Maximum Might": 2
+      },
+      "slots": [],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 788,
+    "name": "Duna Wildcoil Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waist armor made from special Uth Duna materials. The vibrant fabric evokes the fortitude of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Tool Specialist": 2
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 833,
+    "name": "Udra Mirecoil Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waist armor made from special Nu Udra materials. The undulating crimson ornamentation evokes the fortitude of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Ambush": 1,
+        "Burst": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 867,
+    "name": "Dahaad Shardcoil Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waist armor made from special Jin Dahaad materials. The shining white ornamentation evokes the fortitude of the Arch-tempered.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Agitator": 3,
+        "Bind Resistance": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 750,
+    "name": "Sakuratide Obi Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossomdance Ticket waistgear. It embodies the determination of resplendent warriors from spring sunrises past.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Blossomdance Prayer"
+      ],
+      "skills": {
+        "Adaptability": 1,
+        "Quick Sheathe": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 748,
+    "name": "Blossom Coat Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossom Ticket waistgear. Sure to make you as graceful as a spring butterfly floating among the flowers.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Entomologist": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 785,
+    "name": "Afi Wrap Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flamefete Ticket waistgear. Its strikingly vibrant colors flutter in the midsummer heat, painting the wind.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Flamefete Prayer"
+      ],
+      "skills": {
+        "Blast Resistance": 2,
+        "Burst": 1,
+        "Fire Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 787,
+    "name": "Diver's Belt Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Diving Ticket waistgear. As versatile as it is stylish, no underwater adventure is complete without this utility belt.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 830,
+    "name": "Dreamwalker Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Dreamspell Ticket waistgear. The scent of roses evokes hazy memories of lingering shadows in the crisp autumn air.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Dreamspell Prayer"
+      ],
+      "skills": {
+        "Ambush": 2,
+        "Flayer": 1
+      },
+      "slots": [],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 831,
+    "name": "Harvest Hoja Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Harvest Ticket waistgear. The pumpkins on the sides grin back when you meet their hollow eyes.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 1,
+        "Constitution": 1,
+        "Free Meal": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 866,
+    "name": "Ceremonial Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lumenhymn Ticket waistgear. A comforting presence, like the sun in the splendor of winter.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Lumenhymn Prayer"
+      ],
+      "skills": {
+        "Convert Element": 1,
+        "Divine Blessing": 1,
+        "Dragon Resistance": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 870,
+    "name": "Orion Coat Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Orion Ticket waistgear adorned with festive, sparkly snowflakes that warm the heart.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Cliffhanger": 1,
+        "Earplugs": 1
+      },
+      "slots": [
+        2,
+        2,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 786,
+    "name": "Demon Belt Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "The belt worn by a demon of combat who lives for brutal duels to the death. (Full Armor Set)",
+      "dragonResistance": 3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Master of the Fist"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 829,
+    "name": "Bale Flanchard Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waistgear worn by a dark knight. Shadowy proof of those who resort to anything to realize their ideals.",
+      "dragonResistance": 3,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Soul of the Dark Knight"
+      ],
+      "skills": {
+        "Constitution": 2,
+        "Resentment": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 832,
+    "name": "Omega Accessory Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Waistgear fashioned after the apex of autonomous weaponry. Initiate experimentation on target subjects.",
+      "dragonResistance": -2,
+      "fireResistance": 3,
+      "groupSkill": [],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Omega Resonance"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Divine Blessing": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 865,
+    "name": "Blessed Waistchain Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Waist protection said to bring hunters safety and prosperity, each link woven a blessing.",
+      "dragonResistance": 3,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 4,
+        "Divine Blessing": 3
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 883,
+    "name": "Sororal Coil Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Head armor beloved by ace hunter Nadia. These earrings somehow heighten your intuition.",
+      "dragonResistance": 3,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Burst": 2,
+        "Evade Extender": 2
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 895,
+    "name": "Arkvulcan Coil Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Flayer": 1,
+        "Elemental Absorption": 3
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 896,
+    "name": "Azure Age Obi Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "",
+      "dragonResistance": 3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Adrenaline Rush": 1,
+        "Quick Sheathe": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 897,
+    "name": "Gala Suit Tail Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "",
+      "dragonResistance": 4,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Peak Performance": 2,
+        "Coalescence": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1138,
+    "name": "Hope Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armor crafted specifically for members of the expedition. It is optimized for quick access.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1,
+        "Stun Resistance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1139,
+    "name": "Leather Belt Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Waistgear reinforced with monster hide. Hunters swear by its no-nonsense functionality.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1140,
+    "name": "Chainmail Belt Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Waistgear made of woven chain links. A smart combination of materials keeps it extra light.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ice Resistance": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1141,
+    "name": "Bone Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Traditional waistgear bound with monster bones. Looks crude, but it does the job.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1142,
+    "name": "Alloy Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Waistgear crafted from quality ore. The complexly shaded patina and sleek design are quite stunning.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Quick Sheathe": 1,
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1143,
+    "name": "Vespoid Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid waistgear. The design arose from the study of highly defensive exoskeletons.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1144,
+    "name": "Vespoid Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid waistgear. The design arose from the study of highly defensive exoskeletons.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1145,
+    "name": "Kut-Ku Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear crafted from Yian Kut-Ku parts. Beware of its sharp, spine-covered exterior!",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Recovery Up": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1146,
+    "name": "Kut-Ku Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear crafted from Yian Kut-Ku parts. Beware of its sharp, spine-covered exterior!",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Recovery Up": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1147,
+    "name": "Chatacabra Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra waistgear. The charming, heart-shaped pouch is made from its ample tongue.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1,
+        "Speed Eating": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1148,
+    "name": "Chatacabra Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra waistgear. The charming, heart-shaped pouch is made from its ample tongue.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Speed Eating": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1149,
+    "name": "Quematrice Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flaunt-worthy Quematrice waistgear. Nothing shouts haute couture like flowing tassets.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Fire Resistance": 1,
+        "Latent Power": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1150,
+    "name": "Quematrice Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flaunt-worthy Quematrice waistgear. Nothing shouts haute couture like flowing tassets.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Fire Resistance": 2
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1151,
+    "name": "Barina Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina waistgear that nobility would gladly don just to make an impression.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 2
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1152,
+    "name": "Barina Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina waistgear that nobility would gladly don just to make an impression.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1153,
+    "name": "Conga Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Congalala materials, complete with an array of handy pockets!",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Free Meal": 1,
+        "Mushroomancer": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1154,
+    "name": "Conga Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Congalala materials, complete with an array of handy pockets!",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1155,
+    "name": "Rompopolo Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo waistgear fully equipped with instruments needed to handle poison.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Wide-Range": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1156,
+    "name": "Rompopolo Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo waistgear fully equipped with instruments needed to handle poison.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1157,
+    "name": "Gypceros Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Gypceros materials. The thick, meaty skin provides ample protection.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1158,
+    "name": "Gypceros Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Waistgear made from Gypceros materials. The thick, meaty skin provides ample protection.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Stamina Surge": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1159,
+    "name": "Nerscylla Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Nerscylla spoils. A work of art that exhibits a deep dedication to armor craft.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 1,
+        "Sleep Resistance": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1160,
+    "name": "Nerscylla Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Nerscylla spoils. A work of art that exhibits a deep dedication to armor craft.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1161,
+    "name": "Balahara Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara waistgear. The fabric is colored a shade of red that stirs a competitive spirit.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Evade Window": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1162,
+    "name": "Balahara Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara waistgear. The fabric is colored a shade of red that stirs a competitive spirit.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1163,
+    "name": "Hirabami Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Hirabami spoils. The elegant sash harnesses the wind to mitigate impacts.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1164,
+    "name": "Hirabami Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Waistgear made from Hirabami spoils. The elegant sash harnesses the wind to mitigate impacts.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1165,
+    "name": "Rathian Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Resplendent with judicious light, this Rathian waistgear strikes fear into even the most vicious monsters.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1166,
+    "name": "Rathian Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Resplendent with judicious light, this Rathian waistgear strikes fear into even the most vicious monsters.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1167,
+    "name": "Ingot Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear fashioned from lustrous, golden ore. It joins haute design with the very latest in armor craft.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1,
+        "Resentment": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 3,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1168,
+    "name": "G Seikret Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Guardian Seikret waistgear. The long, white feathers produce a faint, exquisite glow.",
+      "dragonResistance": -3,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 2,
+        "Jump Master": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1169,
+    "name": "G Seikret Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Guardian Seikret waistgear. The long, white feathers produce a faint, exquisite glow.",
+      "dragonResistance": -3,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Jump Master": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1170,
+    "name": "G Fulgur Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Fulgur Anjanath spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Maximum Might": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1171,
+    "name": "G Fulgur Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Fulgur Anjanath spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Stamina Surge": 1
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1172,
+    "name": "Doshaguma Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Doshaguma parts. Nothing can muss the thick pile of this sturdy sash.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Latent Power": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1173,
+    "name": "Doshaguma Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Doshaguma parts. Nothing can muss the thick pile of this sturdy sash.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Latent Power": 1
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1174,
+    "name": "G Doshaguma Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Doshaguma spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 2,
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1175,
+    "name": "G Doshaguma Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Doshaguma spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1176,
+    "name": "Ajarakan Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Ajarakan waistgear. It acts as a tether to quell the wearer's exploding rage.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 2,
+        "Partbreaker": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1177,
+    "name": "Ajarakan Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Ajarakan waistgear. It acts as a tether to quell the wearer's exploding rage.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 1,
+        "Partbreaker": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1178,
+    "name": "G Ebony Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Ebony Odogaron spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Bleeding Resistance": 1,
+        "Burst": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1179,
+    "name": "G Ebony Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Ebony Odogaron spoils. The white areas self-repair when damaged.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1180,
+    "name": "Xu Wu Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Slinky Xu Wu waistgear. The uniquely textured leather moves silent as a whisper.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 1,
+        "Heroics": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1181,
+    "name": "Xu Wu Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Slinky Xu Wu waistgear. The uniquely textured leather moves silent as a whisper.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 1,
+        "Heroics": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1182,
+    "name": "Rathalos Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts, this waistgear has the wearer appear as if they were a wyvern themself.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2,
+        "Evade Window": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1183,
+    "name": "Rathalos Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts, this waistgear has the wearer appear as if they were a wyvern themself.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1184,
+    "name": "G Rathalos Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Rathalos spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1,
+        "Windproof": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1185,
+    "name": "G Rathalos Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made from Guardian Rathalos spoils. The white areas self-repair when damaged.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Windproof": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1186,
+    "name": "Gravios Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Waist armor made with Gravios parts. Its thickness and weight are indicative of its defensive power.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Flinch Free": 2,
+        "Peak Performance": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1187,
+    "name": "Gravios Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Waist armor made with Gravios parts. Its thickness and weight are indicative of its defensive power.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Flinch Free": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1188,
+    "name": "Blango Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made of Blangonga parts with technology from the \"Eastern Land of the Gods.\"",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 2,
+        "Wide-Range": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1189,
+    "name": "Blango Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Waistgear made of Blangonga parts with technology from the \"Eastern Land of the Gods.\"",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 2
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1190,
+    "name": "Commission Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear worn by hunters on an expedition to the New World. Sturdily made.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1191,
+    "name": "Kunafa Sash Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear worn in the Windsong Village. The sash's patterns represent their hopes and prayers.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 1,
+        "Speed Eating": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1192,
+    "name": "Suja Sash Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear worn in the Peaks of Accord. A ritual blade hangs at the sash as blessed protection.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 3
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1193,
+    "name": "Death Stench Bowels Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "This gear gives off a stench of decay, as though death's aroma permeates the air around you...",
+      "dragonResistance": 4,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Intimidator": 2,
+        "Resentment": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1194,
+    "name": "Butterfly Elytra Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Dazzling armor made from insect parts. It radiates style akin to that of nobility.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Evade Extender": 1,
+        "Evade Window": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1195,
+    "name": "King Beetle Elytra Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear made from insect materials. Wearers resemble a black bullet when running.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Heroics": 1,
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1196,
+    "name": "High Metal Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor made from a generous portion of ore. Has multiple layers for extra protection.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 2,
+        "Bombardier": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1197,
+    "name": "Battle Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear designed for seasoned hunters. The striking design offers a light, functional build.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 2,
+        "Item Prolonger": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "waist",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1198,
+    "name": "Melahoa Folia Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Fragrant waistgear that is silky to the touch. Its sweet scent reminds hunters of times gone by.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bleeding Resistance": 2,
+        "Recovery Up": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 3,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1199,
+    "name": "Artian Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Waistgear made from eldritch scraps. Its original purpose remains a mystery.",
+      "dragonResistance": 3,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Flayer": 1,
+        "Windproof": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 1200,
+    "name": "Guild Cross Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armor for Arena champions. Finely made. Proves the wearer is a true champion.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Windproof": 2
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1201,
+    "name": "Clerk Belt Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Grand Hub handler waistgear. A fine piece of equipment that's unparalleled in both form and function.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 2,
+        "Tool Specialist": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1202,
+    "name": "Mizutsune Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune waistgear. Wedding attire so stunning, people wouldn't notice if you grew a second head.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Constitution": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1203,
+    "name": "Mizutsune Coil Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune waistgear. Wedding attire so stunning, people wouldn't notice if you grew a second head.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Constitution": 2
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1204,
+    "name": "Sakuratide Obi Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossomdance Ticket waistgear. It embodies the determination of resplendent warriors from spring sunrises past.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Blossomdance Prayer"
+      ],
+      "skills": {
+        "Adaptability": 1,
+        "Quick Sheathe": 2
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1205,
+    "name": "Blossom Coat Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossom Ticket waistgear. Sure to make you as graceful as a spring butterfly floating among the flowers.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Entomologist": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1206,
+    "name": "Afi Wrap Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flamefete Ticket waistgear. Its strikingly vibrant colors flutter in the midsummer heat, painting the wind.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Flamefete Prayer"
+      ],
+      "skills": {
+        "Blast Resistance": 2,
+        "Burst": 1,
+        "Fire Resistance": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1207,
+    "name": "Diver's Belt Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Diving Ticket waistgear. As versatile as it is stylish, no underwater adventure is complete without this utility belt.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 1208,
+    "name": "Dreamwalker Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Dreamspell Ticket waistgear. The scent of roses evokes hazy memories of lingering shadows in the crisp autumn air.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Dreamspell Prayer"
+      ],
+      "skills": {
+        "Ambush": 2,
+        "Flayer": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1209,
+    "name": "Harvest Hoja Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Harvest Ticket waistgear. The pumpkins on the sides grin back when you meet their hollow eyes.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 1,
+        "Constitution": 1,
+        "Free Meal": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "waist",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1210,
+    "name": "Ceremonial Coil Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lumenhymn Ticket waistgear. A comforting presence, like the sun in the splendor of winter.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Lumenhymn Prayer"
+      ],
+      "skills": {
+        "Convert Element": 1,
+        "Divine Blessing": 1,
+        "Dragon Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "waist",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1211,
+    "name": "Demon Belt Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "The belt worn by a demon of combat who lives for brutal duels to the death. (Full Armor Set)",
+      "dragonResistance": 3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Master of the Fist"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "waist",
+      "waterResistance": -2
+    }
+  }
+]

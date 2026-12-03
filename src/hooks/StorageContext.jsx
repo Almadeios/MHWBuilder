@@ -38,6 +38,7 @@ const DEFAULTS = {
     decoInventory: {},
     customDecorations: [],
     mandatoryArmor: ['', '', '', '', '', ''],
+    elementalResistances: {},
     blacklistedArmor: [],
     blacklistedArmorTypes: [],
     dontUseDecos: false,

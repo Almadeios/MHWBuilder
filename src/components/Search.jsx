@@ -1,4 +1,6 @@
 import { useState, useEffect, useRef } from "react";
+import GearBlacklist from "./GearBlacklist";
+import ElementalResistanceControls from "./ElementalResistanceControls";
 import SkillsPicker from "../components/SkillsPicker";
 import SKILLS from '../data/compact/skills.json';
 import GROUP_SKILLS from '../data/compact/group-skills.json';
@@ -72,7 +74,8 @@ const Search = () => {
     const normalQueryKey = JSON.stringify([fields.skills, fields.slotFilters, fields.weaponSlots,
         fields.weaponType, fields.weaponElementType, fields.setSkillBonus, fields.groupSkillBonus,
         fields.customTalismans, fields.useOnlyOwnedTalismans, fields.mandatoryArmor,
-        fields.blacklistedArmor, fields.blacklistedArmorTypes, fields.decoInventory, fields.customDecorations]);
+        fields.elementalResistances, fields.blacklistedArmor, fields.blacklistedArmorTypes,
+        fields.decoInventory, fields.customDecorations]);
     useEffect(() => {
         resetNormalRecommendations();
         setShowMore(false);
@@ -177,6 +180,7 @@ const Search = () => {
             customTalismans: fields.customTalismans,
             useOnlyOwnedTalismans: fields.useOnlyOwnedTalismans,
             mandatoryArmor: fields.mandatoryArmor,
+            elementalResistances: fields.elementalResistances,
             blacklistedArmor: fields.blacklistedArmor,
             blacklistedArmorTypes: fields.blacklistedArmorTypes,
             decoMods: fields.decoInventory,
@@ -209,6 +213,7 @@ const Search = () => {
 
         // check if we search is a repeat from last search
         const paramStr = [
+            JSON.stringify(params.elementalResistances),
             Object.entries(fields.skills).map(x => `${x[0]}-${x[1]}`).sort().join("."),
             Object.entries(params.slotFilters).map(x => `${x[0]}-${x[1]}`).sort().join("."),
             [...params.blacklistedArmor].sort().join("."),
@@ -620,6 +625,7 @@ const Search = () => {
             customTalismans: fields.customTalismans,
             useOnlyOwnedTalismans: fields.useOnlyOwnedTalismans,
             mandatoryArmor: fields.mandatoryArmor,
+            elementalResistances: fields.elementalResistances,
             blacklistedArmor: fields.blacklistedArmor,
             blacklistedArmorTypes: fields.blacklistedArmorTypes,
             decoMods: fields.decoInventory,
@@ -1196,6 +1202,8 @@ return (
                 </p>
                 <WeaponSearchControls fields={fields} updateField={updateField} />
             </section>
+            <ElementalResistanceControls />
+            <GearBlacklist />
             {renderConditionsPanel()}
             <div className="search-actions">
                 <Button className="search-primary-action" variant="contained" size="large"

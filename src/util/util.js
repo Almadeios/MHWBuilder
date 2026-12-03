@@ -1,4 +1,5 @@
 import SKILLS from '../data/compact/skills.json';
+import { applyConfiguredDefense } from './configuredEffects';
 import SET_SKILLS from '../data/compact/set-skills.json';
 import GROUP_SKILLS from '../data/compact/group-skills.json';
 import HEAD from "../data/detailed/head.json";
@@ -395,7 +396,7 @@ export const stringToId = str => {
     return Math.abs(hash).toString(36); // Base36 for shorter, alphanumeric ID
 };
 
-export const getArmorDefenseFromNames = theNames => {
+export const getArmorDefenseFromNames = (theNames, result = {}) => {
     const names = theNames.length > 5 ? theNames.slice(0, 5) : theNames;
     const baseArr = [];
     let base = 0;
@@ -412,10 +413,7 @@ export const getArmorDefenseFromNames = theNames => {
         upgraded += data.defense + levels * 2;
     }
 
-    return {
-        base,
-        upgraded,
-    };
+    return applyConfiguredDefense({ base, upgraded }, result);
 };
 
 export const saveToLocalStorage = (key, data) => {

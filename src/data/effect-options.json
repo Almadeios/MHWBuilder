@@ -1,0 +1,36 @@
+{
+  "fields": {
+    "flat_raw": "Raw attack: add flat amount",
+    "raw_percent": "Base raw attack: increase %",
+    "post_raw_percent": "Raw attack after flat bonuses: increase %",
+    "affinity": "Affinity: add percentage points",
+    "crit_bonus": "Critical damage: add percentage points",
+    "element_flat": "Elemental attack: add flat amount",
+    "element_percent": "Elemental attack: increase %",
+    "defense_flat": "Defense: add flat amount",
+    "defense_percent": "Defense: increase %",
+    "resistance_Fire": "Fire resistance: add points",
+    "resistance_Water": "Water resistance: add points",
+    "resistance_Thunder": "Thunder resistance: add points",
+    "resistance_Ice": "Ice resistance: add points",
+    "resistance_Dragon": "Dragon resistance: add points"
+  },
+  "conditions": {
+    "always": "Always while skill / bonus is active",
+    "monster_enraged": "Monster enraged",
+    "weak_point": "Attacking a weak point",
+    "wound": "Attacking a wound",
+    "full_health": "Full health",
+    "red_health": "Red / recoverable health",
+    "full_stamina": "Full stamina",
+    "frenzy_cured": "Frenzy cured",
+    "burst_active": "Burst active",
+    "draw_attack": "Draw attack",
+    "offensive_guard_active": "Offensive Guard active",
+    "heroics_active": "Heroics active",
+    "coalescence_active": "Coalescence active",
+    "adrenaline_rush_active": "Adrenaline Rush active",
+    "counterstrike_active": "Counterstrike active",
+    "monster_poisoned_or_paralyzed": "Monster poisoned or paralyzed"
+  }
+}

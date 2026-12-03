@@ -140,7 +140,7 @@ const Results = ({
     };
 
     const renderDefense = result => {
-        const defense = getArmorDefenseFromNames(result.armorNames);
+        const defense = getArmorDefenseFromNames(result.armorNames, result);
 
         return <div className="defense">
             {`${defense.upgraded} (${defense.base} base)`}
@@ -556,8 +556,11 @@ const Results = ({
                         onClick={excludeFunc} /> : <ExcludeIcon className={cls || 'blacklist-icon'}
                             title="Exclude" onClick={excludeFunc} />}
                     <ArmorSvgWrapper type={type} rarity={armor.rarity} />
-                    <span className="armor-name">{type === 'talisman' ?
-                        charmDisplayName(armor.name, Boolean(result.talismanFlex)) : armorNameFormat(armor.name)}</span>
+                    <button type="button" className="armor-name armor-blacklist-button" disabled={disabled}
+                        aria-label={`${isBlacklisted ? 'Allow' : 'Blacklist'} ${armor.name}`}
+                        title={isBlacklisted ? 'Remove from blacklist' : 'Add to blacklist'}
+                        onClick={excludeFunc}>{type === 'talisman' ?
+                        charmDisplayName(armor.name, Boolean(result.talismanFlex)) : armorNameFormat(armor.name)}</button>
                     {type !== "talisman" && !isMobile && <div className="def-holder">
                         <img className="armor-def-img" src={`images/defense-up.png`} />
                         <div className="def-value">{defense?.upgraded || 0}</div>
@@ -646,7 +649,7 @@ const Results = ({
                 ...talismanLookup,
                 ...resolvedTalismanData ? { [talismanName]: resolvedTalismanData } : {}
             });
-            const defense = getArmorDefenseFromNames(armorNames);
+            const defense = getArmorDefenseFromNames(armorNames, selectedResult);
             sharedArmor = armor;
             sharedDefense = defense;
 
@@ -668,12 +671,17 @@ const Results = ({
             const extraExist = !isEmpty(extraSkills);
             // setSpacer = setExist || groupExist ? <div style={{ marginTop: '1em' }}></div> : setSpacer;
 
-            defenseTotal = <div className="def-total-holder">
+            defenseTotal = <><div className="def-total-holder">
                 <span className="set-label" style={{ transform: 'translateY(-2px)' }}>Defense:</span>
                 <img className="armor-def-img" src={`images/defense-up.png`} />
                 <div className="def-value">{defense.upgraded}</div>
                 <div className="def-value base">({defense.base} base)</div>
-            </div>;
+            </div>
+            {selectedResult.elementalResistances && <div className="def-total-holder" style={{ flexWrap: 'wrap', gap: 12 }}>
+                <span className="set-label">Resistances:</span>
+                {Object.entries(selectedResult.elementalResistances).map(([element, value]) =>
+                    <span key={element}>{element}: {value}</span>)}
+            </div>}</>;
 
             const breakdown = selectedResult?.damageProfile?.breakdown;
             const activeSetSkills = Object.entries(selectedResult.setSkills || {})

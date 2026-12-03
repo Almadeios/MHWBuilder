@@ -35,7 +35,18 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "preview": "vite preview",
-    "lint": "eslint src scripts e2e vite.config.mjs playwright.config.mjs --ext .js,.jsx,.mjs"
+    "lint": "eslint src scripts e2e vite.config.mjs playwright.config.mjs --ext .js,.jsx,.mjs",
+    "data:validate": "node scripts/game-data.mjs validate",
+    "data:preview": "node scripts/game-data.mjs preview",
+    "data:generate": "node scripts/game-data.mjs generate",
+    "data:check": "node scripts/game-data.mjs check",
+    "data:clone": "node scripts/game-data.mjs clone",
+    "data:test": "node --test scripts/game-data.test.mjs",
+    "prebuild": "npm run data:check",
+    "predesktop:build": "npm run data:check",
+    "predesktop:ci-build": "npm run data:check",
+    "predesktop:portable": "npm run data:check",
+    "data:editor": "node scripts/data-editor.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.61.1",
@@ -44,6 +55,7 @@
     "electron-builder": "^26.15.3",
     "eslint": "^8.57.1",
     "eslint-plugin-react": "^7.37.5",
+    "exceljs": "^4.4.0",
     "jsdom": "^29.1.1",
     "vite": "^8.1.5",
     "vitest": "^4.1.10"

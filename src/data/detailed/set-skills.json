@@ -1,663 +1,663 @@
 {
-    "Doshaguma's Might": {
-        "armor": [
-            "Doshaguma Helm",
-            "Doshaguma Mail",
-            "Doshaguma Braces",
-            "Doshaguma Coil",
-            "Doshaguma Greaves",
-            "G Doshaguma Helm",
-            "G Doshaguma Mail",
-            "G Doshaguma Braces",
-            "G Doshaguma Coil",
-            "G Doshaguma Greaves",
-            "Doshaguma Helm Alpha",
-            "Doshaguma Mail Alpha",
-            "Doshaguma Braces Alpha",
-            "Doshaguma Coil Alpha",
-            "Doshaguma Greaves Alpha",
-            "Doshaguma Helm Beta",
-            "Doshaguma Mail Beta",
-            "Doshaguma Braces Beta",
-            "Doshaguma Coil Beta",
-            "Doshaguma Greaves Beta",
-            "G Doshaguma Helm Alpha",
-            "G Doshaguma Mail Alpha",
-            "G Doshaguma Braces Alpha",
-            "G Doshaguma Coil Alpha",
-            "G Doshaguma Greaves Alpha",
-            "G Doshaguma Helm Beta",
-            "G Doshaguma Mail Beta",
-            "G Doshaguma Braces Beta",
-            "G Doshaguma Coil Beta",
-            "G Doshaguma Greaves Beta",
-            "Gogmazios Greaves Alpha",
-            "Doshagumask Alpha"
-        ],
-        "description": "Temporarily increases attack after a successful Power Clash or Offset attack",
-        "levels": [
-            "Temporarily grants attack +10 after a successful Power Clash or Offset attack",
-            "Temporarily grants attack +25 after a successful Power Clash or Offset attack"
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Powerhouse"
-    },
-    "Rathalos's Flare": {
-        "armor": [
-            "G Rathalos Helm",
-            "G Rathalos Mail",
-            "G Rathalos Vambraces",
-            "G Rathalos Coil",
-            "G Rathalos Greaves",
-            "G Rathalos Helm Alpha",
-            "G Rathalos Mail Alpha",
-            "G Rathalos Vambraces Alpha",
-            "G Rathalos Coil Alpha",
-            "G Rathalos Greaves Alpha",
-            "G Rathalos Helm Beta",
-            "G Rathalos Mail Beta",
-            "G Rathalos Vambraces Beta",
-            "G Rathalos Coil Beta",
-            "G Rathalos Greaves Beta",
-            "Rathalos Helm Alpha",
-            "Rathalos Mail Alpha",
-            "Rathalos Vambraces Alpha",
-            "Rathalos Coil Alpha",
-            "Rathalos Greaves Alpha",
-            "Rathalos Helm Beta",
-            "Rathalos Mail Beta",
-            "Rathalos Vambraces Beta",
-            "Rathalos Coil Beta",
-            "Rathalos Greaves Beta",
-            "Gogmazios Mail Beta"
-        ],
-        "description": "Chance to deal additional fire damage after landing an attack.",
-        "levels": [
-            "Chance to deal additional fire damage after landing an attack.",
-            "Increases additional fire damage after landing an attack."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Scorcher"
-    },
-    "Xu Wu's Vigor": {
-        "armor": [
-            "Xu Wu Helm Alpha",
-            "Xu Wu Mail Alpha",
-            "Xu Wu Vambraces Alpha",
-            "Xu Wu Coil Alpha",
-            "Xu Wu Greaves Alpha",
-            "Xu Wu Helm Beta",
-            "Xu Wu Mail Beta",
-            "Xu Wu Vambraces Beta",
-            "Xu Wu Coil Beta",
-            "Xu Wu Greaves Beta",
-            "Gogmazios Mail Alpha"
-        ],
-        "description": "Temporarily grants attack after eating meat items (lasts 2 minutes).",
-        "levels": [
-            "Temporarily grants attack +15 after eating items such as well-done steak.",
-            "Temporarily grants attack +30 after eating items such as well-done steak."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Protein Fiend"
-    },
-    "Gravios's Protection": {
-        "armor": [
-            "Gravios Helm Alpha",
-            "Gravios Mail Alpha",
-            "Gravios Vambraces Alpha",
-            "Gravios Coil Alpha",
-            "Gravios Greaves Alpha",
-            "Gravios Helm Beta",
-            "Gravios Mail Beta",
-            "Gravios Vambraces Beta",
-            "Gravios Coil Beta",
-            "Gravios Greaves Beta",
-            "Gogmazios Greaves Beta"
-        ],
-        "description": "Reduces the damage you take when your health is full.",
-        "levels": [
-            "Reduces the damage you take by 20% when your health is full.",
-            "Reduces the damage you take by 35% when your health is full."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Flawless Armor"
-    },
-    "Blangonga's Spirit": {
-        "armor": [
-            "Blango Helm Alpha",
-            "Blango Mail Alpha",
-            "Blango Vambraces Alpha",
-            "Blango Coil Alpha",
-            "Blango Greaves Alpha",
-            "Blango Helm Beta",
-            "Blango Mail Beta",
-            "Blango Vambraces Beta",
-            "Blango Coil Beta",
-            "Blango Greaves Beta",
-            "Gogmazios Vambraces Beta"
-        ],
-        "description": "Using the To Victory! gesture increases attack temporarily to nearby allies. Also effects Palicoes and Support Hunters.  Lasts 3 minutes.",
-        "levels": [
-            "Using the To Victory! gesture moderately  increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters.",
-            "Using the To Victory! gesture increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "War Cry"
-    },
-    "Ebony Odogaron's Power": {
-        "armor": [
-            "G Ebony Helm",
-            "G Ebony Mail",
-            "G Ebony Braces",
-            "G Ebony Coil",
-            "G Ebony Greaves",
-            "G Ebony Helm Alpha",
-            "G Ebony Mail Alpha",
-            "G Ebony Braces Alpha",
-            "G Ebony Coil Alpha",
-            "G Ebony Greaves Alpha",
-            "G Ebony Helm Beta",
-            "G Ebony Mail Beta",
-            "G Ebony Braces Beta",
-            "G Ebony Coil Beta",
-            "G Ebony Greaves Beta",
-            "Gogmazios Coil Alpha"
-        ],
-        "description": "Extends the duration of the Burst skill and grants attack while Burst is active.",
-        "levels": [
-            "Extends the duration of the Burst skill and grants attack +8 while Burst is active.",
-            "Further extends the duration of the Burst skill and grants attack +18 while Burst is active."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Burst Boost"
-    },
-    "Fulgur Anjanath's Will": {
-        "armor": [
-            "G Fulgur Helm Alpha",
-            "G Fulgur Mail Alpha",
-            "G Fulgur Vambraces Alpha",
-            "G Fulgur Coil Alpha",
-            "G Fulgur Greaves Alpha",
-            "G Fulgur Helm Beta",
-            "G Fulgur Mail Beta",
-            "G Fulgur Vambraces Beta",
-            "G Fulgur Coil Beta",
-            "G Fulgur Greaves Beta",
-            "Gogmazios Vambraces Alpha"
-        ],
-        "description": "Grants an additional Stamina Gauge.",
-        "levels": [
-            "Grants an additional Stamina Gauge.",
-            "Grants an additional long Stamina Gauge."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Second Wind"
-    },
-    "Uth Duna's Cover": {
-        "armor": [
-            "Duna Wildhelm",
-            "Duna Wildmail",
-            "Duna Wildbraces",
-            "Duna Wildcoil",
-            "Duna Wildgreaves",
-            "Duna Wildhelm Alpha",
-            "Duna Wildmail Alpha",
-            "Duna Wildbraces Alpha",
-            "Duna Wildcoil Alpha",
-            "Duna Wildgreaves Alpha",
-            "Duna Wildhelm Beta",
-            "Duna Wildmail Beta",
-            "Duna Wildbraces Beta",
-            "Duna Wildcoil Beta",
-            "Duna Wildgreaves Beta",
-            "Duna Wildhelm Gamma",
-            "Duna Wildmail Gamma",
-            "Duna Wildbraces Gamma",
-            "Duna Wildcoil Gamma",
-            "Duna Wildgreaves Gamma"
-        ],
-        "description": "Increases defense temporarily when using a specialized tool.",
-        "levels": [
-            "Increases defense temporarily when using a specialized tool.",
-            "Greatly increases defense and resistance temporarily when using a specialized tool."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Protective Veil"
-    },
-    "Rey Dau's Voltage": {
-        "armor": [
-            "Rey Sandhelm",
-            "Rey Sandmail",
-            "Rey Sandbraces",
-            "Rey Sandcoil",
-            "Rey Sandgreaves",
-            "Rey Sandhelm Alpha",
-            "Rey Sandmail Alpha",
-            "Rey Sandbraces Alpha",
-            "Rey Sandcoil Alpha",
-            "Rey Sandgreaves Alpha",
-            "Rey Sandhelm Beta",
-            "Rey Sandmail Beta",
-            "Rey Sandbraces Beta",
-            "Rey Sandcoil Beta",
-            "Rey Sandgreaves Beta",
-            "Rey Sandhelm Gamma",
-            "Rey Sandmail Gamma",
-            "Rey Sandbraces Gamma",
-            "Rey Sandcoil Gamma",
-            "Rey Sandgreaves Gamma"
-        ],
-        "description": "Moderately extends the activation time of the Latent Power skill.",
-        "levels": [
-            "Moderately extends the activation time of the Latent Power skill.",
-            "Extends the activation time of the Latent Power skill."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Thunderous Roar"
-    },
-    "Nu Udra's Mutiny": {
-        "armor": [
-            "Udra Mirehelm",
-            "Udra Miremail",
-            "Udra Mirebraces",
-            "Udra Mirecoil",
-            "Udra Miregreaves",
-            "Udra Mirehelm Alpha",
-            "Udra Miremail Alpha",
-            "Udra Mirebraces Alpha",
-            "Udra Mirecoil Alpha",
-            "Udra Miregreaves Alpha",
-            "Udra Mirehelm Beta",
-            "Udra Miremail Beta",
-            "Udra Mirebraces Beta",
-            "Udra Mirecoil Beta",
-            "Udra Miregreaves Beta",
-            "Udra Mirehelm Gamma",
-            "Udra Miremail Gamma",
-            "Udra Mirebraces Gamma",
-            "Udra Mirecoil Gamma",
-            "Udra Miregreaves Gamma"
-        ],
-        "description": "Deals additional damage while the Resentment skill is active.",
-        "levels": [
-            "Deals moderate additional damage while the Resentment skill is active.",
-            "Deals additional damage while the Resentment skill is active."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Bad Blood"
-    },
-    "Jin Dahaad's Revolt": {
-        "armor": [
-            "Dahaad Shardhelm Alpha",
-            "Dahaad Shardmail Alpha",
-            "Dahaad Shardbraces Alpha",
-            "Dahaad Shardcoil Alpha",
-            "Dahaad Shardgreaves Alpha",
-            "Dahaad Shardhelm Beta",
-            "Dahaad Shardmail Beta",
-            "Dahaad Shardbraces Beta",
-            "Dahaad Shardcoil Beta",
-            "Dahaad Shardgreaves Beta",
-            "Dahaad Shardhelm Gamma",
-            "Dahaad Shardmail Gamma",
-            "Dahaad Shardbraces Gamma",
-            "Dahaad Shardcoil Gamma",
-            "Dahaad Shardgreaves Gamma"
-        ],
-        "description": "Increases attack for 60 seconds after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
-        "levels": [
-            "Increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
-            "Greatly increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Binding Counter"
-    },
-    "Gore Magala's Tyranny": {
-        "armor": [
-            "Gore Helm Alpha",
-            "Gore Mail Alpha",
-            "Gore Vambraces Alpha",
-            "Gore Coil Alpha",
-            "Gore Greaves Alpha",
-            "Gore Helm Beta",
-            "Gore Mail Beta",
-            "Gore Vambraces Beta",
-            "Gore Coil Beta",
-            "Gore Greaves Beta"
-        ],
-        "description": "Infects you with Frenzy when against large monsters.",
-        "levels": [
-            "Infects you with Frenzy when against large monsters.",
-            "Infects you with Frenzy and raises attack when against large monsters. Attack power increases upon recovery."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Black Eclipse"
-    },
-    "Arkveld's Hunger": {
-        "armor": [
-            "Arkvulcan Helm Alpha",
-            "Arkvulcan Mail Alpha",
-            "Arkvulcan Vambraces Alpha",
-            "Arkvulcan Coil Alpha",
-            "Arkvulcan Greaves Alpha",
-            "Arkvulcan Helm Beta",
-            "Arkvulcan Mail Beta",
-            "Arkvulcan Vambraces Beta",
-            "Arkvulcan Coil Beta",
-            "Arkvulcan Greaves Beta"
-        ],
-        "description": "Regenerates your health as you continually attack a monster. Recovery varies by weapon.",
-        "levels": [
-            "Regenerates a small amount of your health as you continually attack a monster. Recovery varies by weapon.",
-            "Regenerates your health as you continually attack a monster. Recovery varies by weapon."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Hasten Recovery"
-    },
-    "Guardian Arkveld's Vitality": {
-        "armor": [
-            "G Arkveld Helm",
-            "G Arkveld Mail",
-            "G Arkveld Vambraces",
-            "G Arkveld Coil",
-            "G Arkveld Greaves",
-            "G Arkveld Helm Alpha",
-            "G Arkveld Mail Alpha",
-            "G Arkveld Vambraces Alpha",
-            "G Arkveld Coil Alpha",
-            "G Arkveld Greaves Alpha",
-            "G Arkveld Helm Beta",
-            "G Arkveld Mail Beta",
-            "G Arkveld Vambraces Beta",
-            "G Arkveld Coil Beta",
-            "G Arkveld Greaves Beta",
-            "Gogmazios Helm Beta"
-        ],
-        "description": "Restores a moderate amount of health when destroying a wound on a large monster.",
-        "levels": [
-            "Restores a moderate amount of health when destroying a wound on a large monster.",
-            "Restores health when destroying a wound on a large monster."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Decimator"
-    },
-    "Mizutsune's Prowess": {
-        "armor": [
-            "Mizutsune Helm Alpha",
-            "Mizutsune Mail Alpha",
-            "Mizutsune Braces Alpha",
-            "Mizutsune Coil Alpha",
-            "Mizutsune Greaves Alpha",
-            "Mizutsune Helm Beta",
-            "Mizutsune Mail Beta",
-            "Mizutsune Braces Beta",
-            "Mizutsune Coil Beta",
-            "Mizutsune Greaves Beta",
-            "Gogmazios Coil Beta"
-        ],
-        "description": "Prevents major bubbleblight and increases evasion while afflicted with minor bubbleblight.",
-        "levels": [
-            "Prevents major bubbleblight and grants you minor bubbleblight after evading several times.",
-            "In addition to previous effects, also increases evasion while afflicted with bubbleblight."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Bubbly Dance"
-    },
-    "Zoh Shia's Pulse": {
-        "armor": [
-            "Numinous Crown Alpha",
-            "Numinous Shroud Alpha",
-            "Numinous Vambraces Alpha",
-            "Numinous Overlay Alpha",
-            "Numinous Greaves Alpha",
-            "Numinous Crown Beta",
-            "Numinous Shroud Beta",
-            "Numinous Vambraces Beta",
-            "Numinous Overlay Beta",
-            "Numinous Greaves Beta",
-            "Gogmazios Helm Alpha"
-        ],
-        "description": "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion.",
-        "levels": [
-            "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion.",
-            "Allows the Health Gauge to continue to recover up to the max value, even if there is no red portion."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Super Recovery"
-    },
-    "Blossomdance Prayer": {
-        "armor": [
-            "Sakuratide Headgear Alpha",
-            "Sakuratide Robe Alpha",
-            "Sakuratide Bracers Alpha",
-            "Sakuratide Obi Alpha",
-            "Sakuratide Hakama Alpha"
-        ],
-        "description": "During Blossomdance, adds special items to quest rewards. (No effect when joining mid-quest.)",
-        "levels": [
-            "During Blossomdance, adds special items to quest rewards. (No effect when joining mid-quest.)",
-            "During Blossomdance, adds special items to quest rewards, and greatly boosts attack and defense."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Blossomdance Boon"
-    },
-    "Leviathan's Fury": {
-        "armor": [
-            "Lagiacrus Helm Alpha",
-            "Lagiacrus Mail Alpha",
-            "Lagiacrus Braces Alpha",
-            "Lagiacrus Coil Alpha",
-            "Lagiacrus Greaves Alpha",
-            "Lagiacrus Helm Beta",
-            "Lagiacrus Mail Beta",
-            "Lagiacrus Braces Beta",
-            "Lagiacrus Coil Beta",
-            "Lagiacrus Greaves Beta"
-        ],
-        "description": "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
-        "levels": [
-            "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
-            "Further increases additional thunder damage and moderately extends the duration affinity is increased."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Azure Bolt"
-    },
-    "Seregios's Tenacity": {
-        "armor": [
-            "Regios Helm Alpha",
-            "Regios Mail Alpha",
-            "Regios Vambraces Alpha",
-            "Regios Coil Alpha",
-            "Regios Greaves Alpha",
-            "Regios Helm Beta",
-            "Regios Mail Beta",
-            "Regios Vambraces Beta",
-            "Regios Coil Beta",
-            "Regios Greaves Beta"
-        ],
-        "description": "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once.",
-        "levels": [
-            "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once.",
-            "Additionally, if triggered again while the skill is active, further increases attack."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Razer's Edge"
-    },
-    "Flamefete Prayer": {
-        "armor": [
-            "Afi Crown Alpha",
-            "Afi Top Alpha",
-            "Afi Armguards Alpha",
-            "Afi Wrap Alpha",
-            "Afi Sandals Alpha"
-        ],
-        "description": "During Flamefete, adds special items to quest rewards. (No effect when joining mid-quest.)",
-        "levels": [
-            "During Flamefete, adds special items to quest rewards. (No effect when joining mid-quest.)",
-            "During Flamefete, adds special items to quest rewards, and greatly boosts attack and defense."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Flamefete Boon"
-    },
-    "Dreamspell Prayer": {
-        "armor": [
-            "Dreamwalker Helm Alpha",
-            "Dreamwalker Mail Alpha",
-            "Dreamwalker Braces Alpha",
-            "Dreamwalker Coil Alpha",
-            "Dreamwalker Greaves Alpha"
-        ],
-        "description": "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)",
-        "levels": [
-            "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)",
-            "During Dreamspell, adds special items to quest rewards, and greatly boosts attack and defense."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Dreamspell Boon"
-    },
-    "Lumenhymn Prayer": {
-        "armor": [
-            "Ceremonial Helm Alpha",
-            "Ceremonial Mail Alpha",
-            "Ceremonial Vambraces Alpha",
-            "Ceremonial Coil Alpha",
-            "Ceremonial Greaves Alpha"
-        ],
-        "description": "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)",
-        "levels": [
-            "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)",
-            "During Lumenhymn, adds special items to quest rewards, and greatly boosts attack and defense."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Lumenhymn Boon"
-    },
-    "Soul of the Dark Knight": {
-        "armor": [
-            "Bale Burgeonet Alpha",
-            "Bale Cuirass Alpha",
-            "Bale Gauntlets Alpha",
-            "Bale Flanchard Alpha",
-            "Bale Sollerets Alpha"
-        ],
-        "description": "Having recoverable damage increases elemental attack, and some great sword Lvl 3 charged slashes are strengthened.",
-        "levels": [
-            "Having recoverable damage increases elemental attack, and some great sword Lvl 3 charged slashes are strengthened.",
-            "Allows you to perform the special action: The Blackest Night."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Dark Arts/The Blackest Knight"
-    },
-    "Omega Resonance": {
-        "armor": [
-            "Omega Ear Cuffs Alpha",
-            "Omega Suit Alpha",
-            "Omega Vambraces Alpha",
-            "Omega Accessory Alpha",
-            "Omega Boots Alpha"
-        ],
-        "description": "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met.",
-        "levels": [
-            "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met.",
-            "Increases the effect of Resonance I, and the effect of the weapon skill Synthetic Shield or the effect of Synergy."
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Resonance"
-    },
-    "Gogmapocalypse": {
-        "armor": [
-            "Gogmazios Helm Alpha",
-            "Gogmazios Mail Alpha",
-            "Gogmazios Vambraces Alpha",
-            "Gogmazios Coil Alpha",
-            "Gogmazios Greaves Alpha",
-            "Gogmazios Helm Beta",
-            "Gogmazios Mail Beta",
-            "Gogmazios Vambraces Beta",
-            "Gogmazios Coil Beta",
-            "Gogmazios Greaves Beta"
-        ],
-        "description": "Increases elemental attack when large monsters become enraged.",
-        "levels": [
-            "Increases elemental attack when large monsters become enraged.",
-            "Level I effect is increased, and you gain a temporary damage barrier. (Barrier reactivates after cooldown.)"
-        ],
-        "piecesPerLevel": [
-            2,
-            4
-        ],
-        "skill": "Mutual Hostility"
-    }
+  "Doshaguma's Might": {
+    "description": "Temporarily increases attack after a successful Power Clash or Offset attack",
+    "levels": [
+      "Temporarily grants attack +10 after a successful Power Clash or Offset attack",
+      "Temporarily grants attack +25 after a successful Power Clash or Offset attack"
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Powerhouse",
+    "armor": [
+      "Doshaguma Helm",
+      "Doshaguma Mail",
+      "Doshaguma Braces",
+      "Doshaguma Coil",
+      "Doshaguma Greaves",
+      "G Doshaguma Helm",
+      "G Doshaguma Mail",
+      "G Doshaguma Braces",
+      "G Doshaguma Coil",
+      "G Doshaguma Greaves",
+      "Doshaguma Helm Alpha",
+      "Doshaguma Mail Alpha",
+      "Doshaguma Braces Alpha",
+      "Doshaguma Coil Alpha",
+      "Doshaguma Greaves Alpha",
+      "Doshaguma Helm Beta",
+      "Doshaguma Mail Beta",
+      "Doshaguma Braces Beta",
+      "Doshaguma Coil Beta",
+      "Doshaguma Greaves Beta",
+      "G Doshaguma Helm Alpha",
+      "G Doshaguma Mail Alpha",
+      "G Doshaguma Braces Alpha",
+      "G Doshaguma Coil Alpha",
+      "G Doshaguma Greaves Alpha",
+      "G Doshaguma Helm Beta",
+      "G Doshaguma Mail Beta",
+      "G Doshaguma Braces Beta",
+      "G Doshaguma Coil Beta",
+      "G Doshaguma Greaves Beta",
+      "Gogmazios Greaves Alpha",
+      "Doshagumask Alpha"
+    ]
+  },
+  "Rathalos's Flare": {
+    "description": "Chance to deal additional fire damage after landing an attack.",
+    "levels": [
+      "Chance to deal additional fire damage after landing an attack.",
+      "Increases additional fire damage after landing an attack."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Scorcher",
+    "armor": [
+      "G Rathalos Helm",
+      "G Rathalos Mail",
+      "G Rathalos Vambraces",
+      "G Rathalos Coil",
+      "G Rathalos Greaves",
+      "G Rathalos Helm Alpha",
+      "G Rathalos Mail Alpha",
+      "G Rathalos Vambraces Alpha",
+      "G Rathalos Coil Alpha",
+      "G Rathalos Greaves Alpha",
+      "G Rathalos Helm Beta",
+      "G Rathalos Mail Beta",
+      "G Rathalos Vambraces Beta",
+      "G Rathalos Coil Beta",
+      "G Rathalos Greaves Beta",
+      "Rathalos Helm Alpha",
+      "Rathalos Mail Alpha",
+      "Rathalos Vambraces Alpha",
+      "Rathalos Coil Alpha",
+      "Rathalos Greaves Alpha",
+      "Rathalos Helm Beta",
+      "Rathalos Mail Beta",
+      "Rathalos Vambraces Beta",
+      "Rathalos Coil Beta",
+      "Rathalos Greaves Beta",
+      "Gogmazios Mail Beta"
+    ]
+  },
+  "Xu Wu's Vigor": {
+    "description": "Temporarily grants attack after eating meat items (lasts 2 minutes).",
+    "levels": [
+      "Temporarily grants attack +15 after eating items such as well-done steak.",
+      "Temporarily grants attack +30 after eating items such as well-done steak."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Protein Fiend",
+    "armor": [
+      "Xu Wu Helm Alpha",
+      "Xu Wu Mail Alpha",
+      "Xu Wu Vambraces Alpha",
+      "Xu Wu Coil Alpha",
+      "Xu Wu Greaves Alpha",
+      "Xu Wu Helm Beta",
+      "Xu Wu Mail Beta",
+      "Xu Wu Vambraces Beta",
+      "Xu Wu Coil Beta",
+      "Xu Wu Greaves Beta",
+      "Gogmazios Mail Alpha"
+    ]
+  },
+  "Gravios's Protection": {
+    "description": "Reduces the damage you take when your health is full.",
+    "levels": [
+      "Reduces the damage you take by 20% when your health is full.",
+      "Reduces the damage you take by 35% when your health is full."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Flawless Armor",
+    "armor": [
+      "Gravios Helm Alpha",
+      "Gravios Mail Alpha",
+      "Gravios Vambraces Alpha",
+      "Gravios Coil Alpha",
+      "Gravios Greaves Alpha",
+      "Gravios Helm Beta",
+      "Gravios Mail Beta",
+      "Gravios Vambraces Beta",
+      "Gravios Coil Beta",
+      "Gravios Greaves Beta",
+      "Gogmazios Greaves Beta"
+    ]
+  },
+  "Blangonga's Spirit": {
+    "description": "Using the To Victory! gesture increases attack temporarily to nearby allies. Also effects Palicoes and Support Hunters.  Lasts 3 minutes.",
+    "levels": [
+      "Using the To Victory! gesture moderately  increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters.",
+      "Using the To Victory! gesture increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "War Cry",
+    "armor": [
+      "Blango Helm Alpha",
+      "Blango Mail Alpha",
+      "Blango Vambraces Alpha",
+      "Blango Coil Alpha",
+      "Blango Greaves Alpha",
+      "Blango Helm Beta",
+      "Blango Mail Beta",
+      "Blango Vambraces Beta",
+      "Blango Coil Beta",
+      "Blango Greaves Beta",
+      "Gogmazios Vambraces Beta"
+    ]
+  },
+  "Ebony Odogaron's Power": {
+    "description": "Extends the duration of the Burst skill and grants attack while Burst is active.",
+    "levels": [
+      "Extends the duration of the Burst skill and grants attack +8 while Burst is active.",
+      "Further extends the duration of the Burst skill and grants attack +18 while Burst is active."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Burst Boost",
+    "armor": [
+      "G Ebony Helm",
+      "G Ebony Mail",
+      "G Ebony Braces",
+      "G Ebony Coil",
+      "G Ebony Greaves",
+      "G Ebony Helm Alpha",
+      "G Ebony Mail Alpha",
+      "G Ebony Braces Alpha",
+      "G Ebony Coil Alpha",
+      "G Ebony Greaves Alpha",
+      "G Ebony Helm Beta",
+      "G Ebony Mail Beta",
+      "G Ebony Braces Beta",
+      "G Ebony Coil Beta",
+      "G Ebony Greaves Beta",
+      "Gogmazios Coil Alpha"
+    ]
+  },
+  "Fulgur Anjanath's Will": {
+    "description": "Grants an additional Stamina Gauge.",
+    "levels": [
+      "Grants an additional Stamina Gauge.",
+      "Grants an additional long Stamina Gauge."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Second Wind",
+    "armor": [
+      "G Fulgur Helm Alpha",
+      "G Fulgur Mail Alpha",
+      "G Fulgur Vambraces Alpha",
+      "G Fulgur Coil Alpha",
+      "G Fulgur Greaves Alpha",
+      "G Fulgur Helm Beta",
+      "G Fulgur Mail Beta",
+      "G Fulgur Vambraces Beta",
+      "G Fulgur Coil Beta",
+      "G Fulgur Greaves Beta",
+      "Gogmazios Vambraces Alpha"
+    ]
+  },
+  "Uth Duna's Cover": {
+    "description": "Increases defense temporarily when using a specialized tool.",
+    "levels": [
+      "Increases defense temporarily when using a specialized tool.",
+      "Greatly increases defense and resistance temporarily when using a specialized tool."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Protective Veil",
+    "armor": [
+      "Duna Wildhelm",
+      "Duna Wildmail",
+      "Duna Wildbraces",
+      "Duna Wildcoil",
+      "Duna Wildgreaves",
+      "Duna Wildhelm Alpha",
+      "Duna Wildmail Alpha",
+      "Duna Wildbraces Alpha",
+      "Duna Wildcoil Alpha",
+      "Duna Wildgreaves Alpha",
+      "Duna Wildhelm Beta",
+      "Duna Wildmail Beta",
+      "Duna Wildbraces Beta",
+      "Duna Wildcoil Beta",
+      "Duna Wildgreaves Beta",
+      "Duna Wildhelm Gamma",
+      "Duna Wildmail Gamma",
+      "Duna Wildbraces Gamma",
+      "Duna Wildcoil Gamma",
+      "Duna Wildgreaves Gamma"
+    ]
+  },
+  "Rey Dau's Voltage": {
+    "description": "Moderately extends the activation time of the Latent Power skill.",
+    "levels": [
+      "Moderately extends the activation time of the Latent Power skill.",
+      "Extends the activation time of the Latent Power skill."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Thunderous Roar",
+    "armor": [
+      "Rey Sandhelm",
+      "Rey Sandmail",
+      "Rey Sandbraces",
+      "Rey Sandcoil",
+      "Rey Sandgreaves",
+      "Rey Sandhelm Alpha",
+      "Rey Sandmail Alpha",
+      "Rey Sandbraces Alpha",
+      "Rey Sandcoil Alpha",
+      "Rey Sandgreaves Alpha",
+      "Rey Sandhelm Beta",
+      "Rey Sandmail Beta",
+      "Rey Sandbraces Beta",
+      "Rey Sandcoil Beta",
+      "Rey Sandgreaves Beta",
+      "Rey Sandhelm Gamma",
+      "Rey Sandmail Gamma",
+      "Rey Sandbraces Gamma",
+      "Rey Sandcoil Gamma",
+      "Rey Sandgreaves Gamma"
+    ]
+  },
+  "Nu Udra's Mutiny": {
+    "description": "Deals additional damage while the Resentment skill is active.",
+    "levels": [
+      "Deals moderate additional damage while the Resentment skill is active.",
+      "Deals additional damage while the Resentment skill is active."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Bad Blood",
+    "armor": [
+      "Udra Mirehelm",
+      "Udra Miremail",
+      "Udra Mirebraces",
+      "Udra Mirecoil",
+      "Udra Miregreaves",
+      "Udra Mirehelm Alpha",
+      "Udra Miremail Alpha",
+      "Udra Mirebraces Alpha",
+      "Udra Mirecoil Alpha",
+      "Udra Miregreaves Alpha",
+      "Udra Mirehelm Beta",
+      "Udra Miremail Beta",
+      "Udra Mirebraces Beta",
+      "Udra Mirecoil Beta",
+      "Udra Miregreaves Beta",
+      "Udra Mirehelm Gamma",
+      "Udra Miremail Gamma",
+      "Udra Mirebraces Gamma",
+      "Udra Mirecoil Gamma",
+      "Udra Miregreaves Gamma"
+    ]
+  },
+  "Jin Dahaad's Revolt": {
+    "description": "Increases attack for 60 seconds after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
+    "levels": [
+      "Increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash.",
+      "Greatly increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Binding Counter",
+    "armor": [
+      "Dahaad Shardhelm Alpha",
+      "Dahaad Shardmail Alpha",
+      "Dahaad Shardbraces Alpha",
+      "Dahaad Shardcoil Alpha",
+      "Dahaad Shardgreaves Alpha",
+      "Dahaad Shardhelm Beta",
+      "Dahaad Shardmail Beta",
+      "Dahaad Shardbraces Beta",
+      "Dahaad Shardcoil Beta",
+      "Dahaad Shardgreaves Beta",
+      "Dahaad Shardhelm Gamma",
+      "Dahaad Shardmail Gamma",
+      "Dahaad Shardbraces Gamma",
+      "Dahaad Shardcoil Gamma",
+      "Dahaad Shardgreaves Gamma"
+    ]
+  },
+  "Gore Magala's Tyranny": {
+    "description": "Infects you with Frenzy when against large monsters.",
+    "levels": [
+      "Infects you with Frenzy when against large monsters.",
+      "Infects you with Frenzy and raises attack when against large monsters. Attack power increases upon recovery."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Black Eclipse",
+    "armor": [
+      "Gore Helm Alpha",
+      "Gore Mail Alpha",
+      "Gore Vambraces Alpha",
+      "Gore Coil Alpha",
+      "Gore Greaves Alpha",
+      "Gore Helm Beta",
+      "Gore Mail Beta",
+      "Gore Vambraces Beta",
+      "Gore Coil Beta",
+      "Gore Greaves Beta"
+    ]
+  },
+  "Arkveld's Hunger": {
+    "description": "Regenerates your health as you continually attack a monster. Recovery varies by weapon.",
+    "levels": [
+      "Regenerates a small amount of your health as you continually attack a monster. Recovery varies by weapon.",
+      "Regenerates your health as you continually attack a monster. Recovery varies by weapon."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Hasten Recovery",
+    "armor": [
+      "Arkvulcan Helm Alpha",
+      "Arkvulcan Mail Alpha",
+      "Arkvulcan Vambraces Alpha",
+      "Arkvulcan Coil Alpha",
+      "Arkvulcan Greaves Alpha",
+      "Arkvulcan Helm Beta",
+      "Arkvulcan Mail Beta",
+      "Arkvulcan Vambraces Beta",
+      "Arkvulcan Coil Beta",
+      "Arkvulcan Greaves Beta"
+    ]
+  },
+  "Guardian Arkveld's Vitality": {
+    "description": "Restores a moderate amount of health when destroying a wound on a large monster.",
+    "levels": [
+      "Restores a moderate amount of health when destroying a wound on a large monster.",
+      "Restores health when destroying a wound on a large monster."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Decimator",
+    "armor": [
+      "G Arkveld Helm",
+      "G Arkveld Mail",
+      "G Arkveld Vambraces",
+      "G Arkveld Coil",
+      "G Arkveld Greaves",
+      "G Arkveld Helm Alpha",
+      "G Arkveld Mail Alpha",
+      "G Arkveld Vambraces Alpha",
+      "G Arkveld Coil Alpha",
+      "G Arkveld Greaves Alpha",
+      "G Arkveld Helm Beta",
+      "G Arkveld Mail Beta",
+      "G Arkveld Vambraces Beta",
+      "G Arkveld Coil Beta",
+      "G Arkveld Greaves Beta",
+      "Gogmazios Helm Beta"
+    ]
+  },
+  "Mizutsune's Prowess": {
+    "description": "Prevents major bubbleblight and increases evasion while afflicted with minor bubbleblight.",
+    "levels": [
+      "Prevents major bubbleblight and grants you minor bubbleblight after evading several times.",
+      "In addition to previous effects, also increases evasion while afflicted with bubbleblight."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Bubbly Dance",
+    "armor": [
+      "Mizutsune Helm Alpha",
+      "Mizutsune Mail Alpha",
+      "Mizutsune Braces Alpha",
+      "Mizutsune Coil Alpha",
+      "Mizutsune Greaves Alpha",
+      "Mizutsune Helm Beta",
+      "Mizutsune Mail Beta",
+      "Mizutsune Braces Beta",
+      "Mizutsune Coil Beta",
+      "Mizutsune Greaves Beta",
+      "Gogmazios Coil Beta"
+    ]
+  },
+  "Zoh Shia's Pulse": {
+    "description": "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion.",
+    "levels": [
+      "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion.",
+      "Allows the Health Gauge to continue to recover up to the max value, even if there is no red portion."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Super Recovery",
+    "armor": [
+      "Numinous Crown Alpha",
+      "Numinous Shroud Alpha",
+      "Numinous Vambraces Alpha",
+      "Numinous Overlay Alpha",
+      "Numinous Greaves Alpha",
+      "Numinous Crown Beta",
+      "Numinous Shroud Beta",
+      "Numinous Vambraces Beta",
+      "Numinous Overlay Beta",
+      "Numinous Greaves Beta",
+      "Gogmazios Helm Alpha"
+    ]
+  },
+  "Blossomdance Prayer": {
+    "description": "During Blossomdance, adds special items to quest rewards. (No effect when joining mid-quest.)",
+    "levels": [
+      "During Blossomdance, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "During Blossomdance, adds special items to quest rewards, and greatly boosts attack and defense."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Blossomdance Boon",
+    "armor": [
+      "Sakuratide Headgear Alpha",
+      "Sakuratide Robe Alpha",
+      "Sakuratide Bracers Alpha",
+      "Sakuratide Obi Alpha",
+      "Sakuratide Hakama Alpha"
+    ]
+  },
+  "Leviathan's Fury": {
+    "description": "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
+    "levels": [
+      "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)",
+      "Further increases additional thunder damage and moderately extends the duration affinity is increased."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Azure Bolt",
+    "armor": [
+      "Lagiacrus Helm Alpha",
+      "Lagiacrus Mail Alpha",
+      "Lagiacrus Braces Alpha",
+      "Lagiacrus Coil Alpha",
+      "Lagiacrus Greaves Alpha",
+      "Lagiacrus Helm Beta",
+      "Lagiacrus Mail Beta",
+      "Lagiacrus Braces Beta",
+      "Lagiacrus Coil Beta",
+      "Lagiacrus Greaves Beta"
+    ]
+  },
+  "Seregios's Tenacity": {
+    "description": "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once.",
+    "levels": [
+      "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once.",
+      "Additionally, if triggered again while the skill is active, further increases attack."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Razer's Edge",
+    "armor": [
+      "Regios Helm Alpha",
+      "Regios Mail Alpha",
+      "Regios Vambraces Alpha",
+      "Regios Coil Alpha",
+      "Regios Greaves Alpha",
+      "Regios Helm Beta",
+      "Regios Mail Beta",
+      "Regios Vambraces Beta",
+      "Regios Coil Beta",
+      "Regios Greaves Beta"
+    ]
+  },
+  "Flamefete Prayer": {
+    "description": "During Flamefete, adds special items to quest rewards. (No effect when joining mid-quest.)",
+    "levels": [
+      "During Flamefete, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "During Flamefete, adds special items to quest rewards, and greatly boosts attack and defense."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Flamefete Boon",
+    "armor": [
+      "Afi Crown Alpha",
+      "Afi Top Alpha",
+      "Afi Armguards Alpha",
+      "Afi Wrap Alpha",
+      "Afi Sandals Alpha"
+    ]
+  },
+  "Dreamspell Prayer": {
+    "description": "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)",
+    "levels": [
+      "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "During Dreamspell, adds special items to quest rewards, and greatly boosts attack and defense."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Dreamspell Boon",
+    "armor": [
+      "Dreamwalker Helm Alpha",
+      "Dreamwalker Mail Alpha",
+      "Dreamwalker Braces Alpha",
+      "Dreamwalker Coil Alpha",
+      "Dreamwalker Greaves Alpha"
+    ]
+  },
+  "Lumenhymn Prayer": {
+    "description": "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)",
+    "levels": [
+      "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)",
+      "During Lumenhymn, adds special items to quest rewards, and greatly boosts attack and defense."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Lumenhymn Boon",
+    "armor": [
+      "Ceremonial Helm Alpha",
+      "Ceremonial Mail Alpha",
+      "Ceremonial Vambraces Alpha",
+      "Ceremonial Coil Alpha",
+      "Ceremonial Greaves Alpha"
+    ]
+  },
+  "Soul of the Dark Knight": {
+    "description": "Having recoverable damage increases elemental attack, and some great sword Lvl 3 charged slashes are strengthened.",
+    "levels": [
+      "Having recoverable damage increases elemental attack, and some great sword Lvl 3 charged slashes are strengthened.",
+      "Allows you to perform the special action: The Blackest Night."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Dark Arts/The Blackest Knight",
+    "armor": [
+      "Bale Burgeonet Alpha",
+      "Bale Cuirass Alpha",
+      "Bale Gauntlets Alpha",
+      "Bale Flanchard Alpha",
+      "Bale Sollerets Alpha"
+    ]
+  },
+  "Omega Resonance": {
+    "description": "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met.",
+    "levels": [
+      "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met.",
+      "Increases the effect of Resonance I, and the effect of the weapon skill Synthetic Shield or the effect of Synergy."
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Resonance",
+    "armor": [
+      "Omega Ear Cuffs Alpha",
+      "Omega Suit Alpha",
+      "Omega Vambraces Alpha",
+      "Omega Accessory Alpha",
+      "Omega Boots Alpha"
+    ]
+  },
+  "Gogmapocalypse": {
+    "description": "Increases elemental attack when large monsters become enraged.",
+    "levels": [
+      "Increases elemental attack when large monsters become enraged.",
+      "Level I effect is increased, and you gain a temporary damage barrier. (Barrier reactivates after cooldown.)"
+    ],
+    "piecesPerLevel": [
+      2,
+      4
+    ],
+    "skill": "Mutual Hostility",
+    "armor": [
+      "Gogmazios Helm Alpha",
+      "Gogmazios Mail Alpha",
+      "Gogmazios Vambraces Alpha",
+      "Gogmazios Coil Alpha",
+      "Gogmazios Greaves Alpha",
+      "Gogmazios Helm Beta",
+      "Gogmazios Mail Beta",
+      "Gogmazios Vambraces Beta",
+      "Gogmazios Coil Beta",
+      "Gogmazios Greaves Beta"
+    ]
+  }
 }

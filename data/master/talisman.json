@@ -1,0 +1,2400 @@
+[
+  {
+    "id": 638,
+    "name": "Marathon Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Marathon Runner skill.",
+      "rarity": 4,
+      "skills": {
+        "Marathon Runner": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 639,
+    "name": "Marathon Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Marathon Runner skill.",
+      "rarity": 5,
+      "skills": {
+        "Marathon Runner": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 640,
+    "name": "Marathon Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Marathon Runner skill.",
+      "rarity": 6,
+      "skills": {
+        "Marathon Runner": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 591,
+    "name": "Fitness Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Constitution skill.",
+      "rarity": 4,
+      "skills": {
+        "Constitution": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 592,
+    "name": "Fitness Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Constitution skill.",
+      "rarity": 5,
+      "skills": {
+        "Constitution": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 593,
+    "name": "Fitness Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Constitution skill.",
+      "rarity": 6,
+      "skills": {
+        "Constitution": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 594,
+    "name": "Fitness Charm IV",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Constitution skill.",
+      "rarity": 7,
+      "skills": {
+        "Constitution": 4
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 732,
+    "name": "Fitness Charm V",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Constitution skill.",
+      "rarity": 8,
+      "skills": {
+        "Constitution": 5
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 662,
+    "name": "Sheathe Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Quick Sheathe skill.",
+      "rarity": 4,
+      "skills": {
+        "Quick Sheathe": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 663,
+    "name": "Sheathe Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Quick Sheathe skill.",
+      "rarity": 5,
+      "skills": {
+        "Quick Sheathe": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 664,
+    "name": "Sheathe Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Quick Sheathe skill.",
+      "rarity": 6,
+      "skills": {
+        "Quick Sheathe": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 559,
+    "name": "Challenger Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Agitator skill.",
+      "rarity": 5,
+      "skills": {
+        "Agitator": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 560,
+    "name": "Challenger Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Agitator skill.",
+      "rarity": 7,
+      "skills": {
+        "Agitator": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 878,
+    "name": "Challenger Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Agitator skill.",
+      "rarity": 8,
+      "skills": {
+        "Agitator": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 686,
+    "name": "Unscathed Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Peak Performance skill.",
+      "rarity": 5,
+      "skills": {
+        "Peak Performance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 687,
+    "name": "Unscathed Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Peak Performance skill.",
+      "rarity": 7,
+      "skills": {
+        "Peak Performance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 808,
+    "name": "Unscathed Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Peak Performance skill.",
+      "rarity": 8,
+      "skills": {
+        "Peak Performance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 601,
+    "name": "Fury Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Resentment skill.",
+      "rarity": 5,
+      "skills": {
+        "Resentment": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 602,
+    "name": "Fury Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Resentment skill.",
+      "rarity": 7,
+      "skills": {
+        "Resentment": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 842,
+    "name": "Fury Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Resentment skill.",
+      "rarity": 8,
+      "skills": {
+        "Resentment": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 583,
+    "name": "Exploiter Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Weakness Exploit skill.",
+      "rarity": 5,
+      "skills": {
+        "Weakness Exploit": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 584,
+    "name": "Exploiter Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Weakness Exploit skill.",
+      "rarity": 7,
+      "skills": {
+        "Weakness Exploit": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 654,
+    "name": "Power Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Latent Power skill.",
+      "rarity": 5,
+      "skills": {
+        "Latent Power": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 655,
+    "name": "Power Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Latent Power skill.",
+      "rarity": 7,
+      "skills": {
+        "Latent Power": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 733,
+    "name": "Power Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Latent Power skill.",
+      "rarity": 8,
+      "skills": {
+        "Latent Power": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 641,
+    "name": "Mighty Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Maximum Might skill.",
+      "rarity": 5,
+      "skills": {
+        "Maximum Might": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 642,
+    "name": "Mighty Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Maximum Might skill.",
+      "rarity": 7,
+      "skills": {
+        "Maximum Might": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 806,
+    "name": "Mighty Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Maximum Might skill.",
+      "rarity": 8,
+      "skills": {
+        "Maximum Might": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 674,
+    "name": "Surge Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Stamina Surge skill.",
+      "rarity": 4,
+      "skills": {
+        "Stamina Surge": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 675,
+    "name": "Surge Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Stamina Surge skill.",
+      "rarity": 5,
+      "skills": {
+        "Stamina Surge": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 676,
+    "name": "Surge Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Stamina Surge skill.",
+      "rarity": 6,
+      "skills": {
+        "Stamina Surge": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 567,
+    "name": "Defense Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Defense Boost skill.",
+      "rarity": 2,
+      "skills": {
+        "Defense Boost": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 568,
+    "name": "Defense Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Defense Boost skill.",
+      "rarity": 4,
+      "skills": {
+        "Defense Boost": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 569,
+    "name": "Defense Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Defense Boost skill.",
+      "rarity": 5,
+      "skills": {
+        "Defense Boost": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 570,
+    "name": "Defense Charm IV",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Defense Boost skill.",
+      "rarity": 6,
+      "skills": {
+        "Defense Boost": 4
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 729,
+    "name": "Defense Charm V",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Defense Boost skill.",
+      "rarity": 7,
+      "skills": {
+        "Defense Boost": 5
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 541,
+    "name": "Blessing Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Divine Blessing skill.",
+      "rarity": 3,
+      "skills": {
+        "Divine Blessing": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 542,
+    "name": "Blessing Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Divine Blessing skill.",
+      "rarity": 4,
+      "skills": {
+        "Divine Blessing": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 543,
+    "name": "Blessing Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Divine Blessing skill.",
+      "rarity": 5,
+      "skills": {
+        "Divine Blessing": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 656,
+    "name": "Recovery Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Recovery Up skill.",
+      "rarity": 3,
+      "skills": {
+        "Recovery Up": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 657,
+    "name": "Recovery Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Recovery Up skill.",
+      "rarity": 4,
+      "skills": {
+        "Recovery Up": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 658,
+    "name": "Recovery Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Recovery Up skill.",
+      "rarity": 5,
+      "skills": {
+        "Recovery Up": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 668,
+    "name": "Speed Heal Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Recovery Speed skill.",
+      "rarity": 2,
+      "skills": {
+        "Recovery Speed": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 669,
+    "name": "Speed Heal Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Recovery Speed skill.",
+      "rarity": 4,
+      "skills": {
+        "Recovery Speed": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 670,
+    "name": "Speed Heal Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Recovery Speed skill.",
+      "rarity": 5,
+      "skills": {
+        "Recovery Speed": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 606,
+    "name": "Glutton's Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Speed Eating skill.",
+      "rarity": 2,
+      "skills": {
+        "Speed Eating": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 607,
+    "name": "Glutton's Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Speed Eating skill.",
+      "rarity": 4,
+      "skills": {
+        "Speed Eating": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 608,
+    "name": "Glutton's Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Speed Eating skill.",
+      "rarity": 5,
+      "skills": {
+        "Speed Eating": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 576,
+    "name": "Earplugs Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Earplugs skill.",
+      "rarity": 6,
+      "skills": {
+        "Earplugs": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 730,
+    "name": "Earplugs Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Earplugs skill.",
+      "rarity": 7,
+      "skills": {
+        "Earplugs": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 691,
+    "name": "Windproof Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Windproof skill.",
+      "rarity": 4,
+      "skills": {
+        "Windproof": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 692,
+    "name": "Windproof Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Windproof skill.",
+      "rarity": 5,
+      "skills": {
+        "Windproof": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 693,
+    "name": "Windproof Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Windproof skill.",
+      "rarity": 6,
+      "skills": {
+        "Windproof": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 683,
+    "name": "Tremor Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Tremor Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Tremor Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 684,
+    "name": "Tremor Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Tremor Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Tremor Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 685,
+    "name": "Tremor Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Tremor Resistance skill.",
+      "rarity": 6,
+      "skills": {
+        "Tremor Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 580,
+    "name": "Evasion Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Evade Window skill.",
+      "rarity": 4,
+      "skills": {
+        "Evade Window": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 581,
+    "name": "Evasion Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Evade Window skill.",
+      "rarity": 5,
+      "skills": {
+        "Evade Window": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 582,
+    "name": "Evasion Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Evade Window skill.",
+      "rarity": 6,
+      "skills": {
+        "Evade Window": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 731,
+    "name": "Evasion Charm IV",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Evade Window skill.",
+      "rarity": 7,
+      "skills": {
+        "Evade Window": 4
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 629,
+    "name": "Leaping Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Evade Extender skill.",
+      "rarity": 4,
+      "skills": {
+        "Evade Extender": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 630,
+    "name": "Leaping Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Evade Extender skill.",
+      "rarity": 5,
+      "skills": {
+        "Evade Extender": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 631,
+    "name": "Leaping Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Evade Extender skill.",
+      "rarity": 6,
+      "skills": {
+        "Evade Extender": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 588,
+    "name": "Fire Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Fire Resistance skill.",
+      "rarity": 2,
+      "skills": {
+        "Fire Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 589,
+    "name": "Fire Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Fire Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Fire Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 590,
+    "name": "Fire Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Fire Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Fire Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 688,
+    "name": "Water Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Water Resistance skill.",
+      "rarity": 2,
+      "skills": {
+        "Water Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 689,
+    "name": "Water Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Water Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Water Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 690,
+    "name": "Water Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Water Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Water Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 680,
+    "name": "Thunder Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Thunder Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Thunder Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 681,
+    "name": "Thunder Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Thunder Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Thunder Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 682,
+    "name": "Thunder Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Thunder Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Thunder Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 619,
+    "name": "Ice Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Ice Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Ice Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 620,
+    "name": "Ice Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Ice Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Ice Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 621,
+    "name": "Ice Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Ice Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Ice Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 573,
+    "name": "Dragon Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Dragon Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Dragon Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 574,
+    "name": "Dragon Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Dragon Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Dragon Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 575,
+    "name": "Dragon Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Dragon Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Dragon Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 544,
+    "name": "Blight Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Blight Resistance skill.",
+      "rarity": 6,
+      "skills": {
+        "Blight Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 545,
+    "name": "Blight Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Blight Resistance skill.",
+      "rarity": 7,
+      "skills": {
+        "Blight Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 876,
+    "name": "Blight Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Blight Resistance skill.",
+      "rarity": 8,
+      "skills": {
+        "Blight Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 651,
+    "name": "Poison Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Poison Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Poison Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 652,
+    "name": "Poison Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Poison Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Poison Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 653,
+    "name": "Poison Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Poison Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Poison Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 646,
+    "name": "Paralysis Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Paralysis Resistance skill.",
+      "rarity": 2,
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 647,
+    "name": "Paralysis Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Paralysis Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Paralysis Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 648,
+    "name": "Paralysis Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Paralysis Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Paralysis Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 665,
+    "name": "Sleep Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Sleep Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Sleep Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 666,
+    "name": "Sleep Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Sleep Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Sleep Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 667,
+    "name": "Sleep Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Sleep Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Sleep Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 671,
+    "name": "Stun Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Stun Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Stun Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 672,
+    "name": "Stun Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Stun Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Stun Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 673,
+    "name": "Stun Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Stun Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Stun Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 535,
+    "name": "Blast Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Blast Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Blast Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 536,
+    "name": "Blast Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Blast Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Blast Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 537,
+    "name": "Blast Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Blast Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Blast Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 549,
+    "name": "Botany Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Botanist skill.",
+      "rarity": 2,
+      "skills": {
+        "Botanist": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 550,
+    "name": "Botany Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Botanist skill.",
+      "rarity": 4,
+      "skills": {
+        "Botanist": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 551,
+    "name": "Botany Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Botanist skill.",
+      "rarity": 4,
+      "skills": {
+        "Botanist": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 552,
+    "name": "Botany Charm IV",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Botanist skill.",
+      "rarity": 5,
+      "skills": {
+        "Botanist": 4
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 603,
+    "name": "Geology Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Geologist skill.",
+      "rarity": 2,
+      "skills": {
+        "Geologist": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 604,
+    "name": "Geology Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Geologist skill.",
+      "rarity": 4,
+      "skills": {
+        "Geologist": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 605,
+    "name": "Geology Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Geologist skill.",
+      "rarity": 5,
+      "skills": {
+        "Geologist": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 553,
+    "name": "Breaker Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Partbreaker skill.",
+      "rarity": 5,
+      "skills": {
+        "Partbreaker": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 554,
+    "name": "Breaker Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Partbreaker skill.",
+      "rarity": 7,
+      "skills": {
+        "Partbreaker": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 877,
+    "name": "Breaker Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Partbreaker skill.",
+      "rarity": 8,
+      "skills": {
+        "Partbreaker": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 546,
+    "name": "Bombardier Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bombardier skill.",
+      "rarity": 4,
+      "skills": {
+        "Bombardier": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 547,
+    "name": "Bombardier Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bombardier skill.",
+      "rarity": 5,
+      "skills": {
+        "Bombardier": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 548,
+    "name": "Bombardier Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bombardier skill.",
+      "rarity": 6,
+      "skills": {
+        "Bombardier": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 643,
+    "name": "Mushroom Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Mushroomancer skill.",
+      "rarity": 4,
+      "skills": {
+        "Mushroomancer": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 644,
+    "name": "Mushroom Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Mushroomancer skill.",
+      "rarity": 6,
+      "skills": {
+        "Mushroomancer": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 645,
+    "name": "Mushroom Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Mushroomancer skill.",
+      "rarity": 7,
+      "skills": {
+        "Mushroomancer": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 585,
+    "name": "Extension Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Item Prolonger skill.",
+      "rarity": 3,
+      "skills": {
+        "Item Prolonger": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 586,
+    "name": "Extension Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Item Prolonger skill.",
+      "rarity": 4,
+      "skills": {
+        "Item Prolonger": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 587,
+    "name": "Extension Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Item Prolonger skill.",
+      "rarity": 5,
+      "skills": {
+        "Item Prolonger": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 597,
+    "name": "Friendship Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Wide-Range skill.",
+      "rarity": 3,
+      "skills": {
+        "Wide-Range": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 598,
+    "name": "Friendship Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Wide-Range skill.",
+      "rarity": 4,
+      "skills": {
+        "Wide-Range": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 599,
+    "name": "Friendship Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Wide-Range skill.",
+      "rarity": 4,
+      "skills": {
+        "Wide-Range": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 600,
+    "name": "Friendship Charm IV",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Wide-Range skill.",
+      "rarity": 5,
+      "skills": {
+        "Wide-Range": 4
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 802,
+    "name": "Friendship Charm V",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Wide-Range skill.",
+      "rarity": 6,
+      "skills": {
+        "Wide-Range": 5
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 632,
+    "name": "Light Eater's Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Free Meal skill.",
+      "rarity": 4,
+      "skills": {
+        "Free Meal": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 633,
+    "name": "Light Eater's Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Free Meal skill.",
+      "rarity": 5,
+      "skills": {
+        "Free Meal": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 634,
+    "name": "Light Eater's Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Free Meal skill.",
+      "rarity": 6,
+      "skills": {
+        "Free Meal": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 609,
+    "name": "Grit Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Heroics skill.",
+      "rarity": 4,
+      "skills": {
+        "Heroics": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 610,
+    "name": "Grit Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Heroics skill.",
+      "rarity": 6,
+      "skills": {
+        "Heroics": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 611,
+    "name": "Grit Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Heroics skill.",
+      "rarity": 7,
+      "skills": {
+        "Heroics": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 803,
+    "name": "Grit Charm IV",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Heroics skill.",
+      "rarity": 8,
+      "skills": {
+        "Heroics": 4
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 623,
+    "name": "Impact Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Flinch Free skill.",
+      "rarity": 3,
+      "skills": {
+        "Flinch Free": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 624,
+    "name": "Impact Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Flinch Free skill.",
+      "rarity": 4,
+      "skills": {
+        "Flinch Free": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 625,
+    "name": "Impact Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Flinch Free skill.",
+      "rarity": 5,
+      "skills": {
+        "Flinch Free": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 616,
+    "name": "Hungerless Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Hunger Resistance skill.",
+      "rarity": 2,
+      "skills": {
+        "Hunger Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 617,
+    "name": "Hungerless Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Hunger Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Hunger Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 618,
+    "name": "Hungerless Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Hunger Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Hunger Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 562,
+    "name": "Counter Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Counterstrike skill.",
+      "rarity": 5,
+      "skills": {
+        "Counterstrike": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 563,
+    "name": "Counter Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Counterstrike skill.",
+      "rarity": 6,
+      "skills": {
+        "Counterstrike": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 564,
+    "name": "Counter Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Counterstrike skill.",
+      "rarity": 7,
+      "skills": {
+        "Counterstrike": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 595,
+    "name": "Foray Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Foray skill.",
+      "rarity": 4,
+      "skills": {
+        "Foray": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 596,
+    "name": "Foray Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Foray skill.",
+      "rarity": 6,
+      "skills": {
+        "Foray": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 841,
+    "name": "Foray Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Foray skill.",
+      "rarity": 7,
+      "skills": {
+        "Foray": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 649,
+    "name": "Phoenix Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Coalescence skill.",
+      "rarity": 6,
+      "skills": {
+        "Coalescence": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 650,
+    "name": "Phoenix Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Coalescence skill.",
+      "rarity": 7,
+      "skills": {
+        "Coalescence": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 879,
+    "name": "Phoenix Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Coalescence skill.",
+      "rarity": 8,
+      "skills": {
+        "Coalescence": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 555,
+    "name": "Chain Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Burst skill.",
+      "rarity": 5,
+      "skills": {
+        "Burst": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 556,
+    "name": "Chain Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Burst skill.",
+      "rarity": 7,
+      "skills": {
+        "Burst": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 839,
+    "name": "Chain Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Burst skill.",
+      "rarity": 8,
+      "skills": {
+        "Burst": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 565,
+    "name": "Counterattack Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Adrenaline Rush skill.",
+      "rarity": 5,
+      "skills": {
+        "Adrenaline Rush": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 566,
+    "name": "Counterattack Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Adrenaline Rush skill.",
+      "rarity": 7,
+      "skills": {
+        "Adrenaline Rush": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 801,
+    "name": "Counterattack Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Adrenaline Rush skill.",
+      "rarity": 8,
+      "skills": {
+        "Adrenaline Rush": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 571,
+    "name": "Descent Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Ambush skill.",
+      "rarity": 4,
+      "skills": {
+        "Ambush": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 572,
+    "name": "Descent Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Ambush skill.",
+      "rarity": 6,
+      "skills": {
+        "Ambush": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 840,
+    "name": "Descent Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Ambush skill.",
+      "rarity": 7,
+      "skills": {
+        "Ambush": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 538,
+    "name": "Bleed Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bleeding Resistance skill.",
+      "rarity": 3,
+      "skills": {
+        "Bleeding Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 539,
+    "name": "Bleed Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bleeding Resistance skill.",
+      "rarity": 5,
+      "skills": {
+        "Bleeding Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 540,
+    "name": "Bleed Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bleeding Resistance skill.",
+      "rarity": 6,
+      "skills": {
+        "Bleeding Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 612,
+    "name": "Guard Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Iron Skin skill.",
+      "rarity": 3,
+      "skills": {
+        "Iron Skin": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 613,
+    "name": "Guard Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Iron Skin skill.",
+      "rarity": 5,
+      "skills": {
+        "Iron Skin": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 614,
+    "name": "Guard Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Iron Skin skill.",
+      "rarity": 6,
+      "skills": {
+        "Iron Skin": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 677,
+    "name": "Survival Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Survival Expert skill.",
+      "rarity": 3,
+      "skills": {
+        "Survival Expert": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 678,
+    "name": "Survival Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Survival Expert skill.",
+      "rarity": 5,
+      "skills": {
+        "Survival Expert": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 679,
+    "name": "Survival Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Survival Expert skill.",
+      "rarity": 6,
+      "skills": {
+        "Survival Expert": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 635,
+    "name": "Maintenance Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Tool Specialist skill.",
+      "rarity": 4,
+      "skills": {
+        "Tool Specialist": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 636,
+    "name": "Maintenance Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Tool Specialist skill.",
+      "rarity": 6,
+      "skills": {
+        "Tool Specialist": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 637,
+    "name": "Maintenance Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Tool Specialist skill.",
+      "rarity": 7,
+      "skills": {
+        "Tool Specialist": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 626,
+    "name": "Intimidator Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Intimidator skill.",
+      "rarity": 3,
+      "skills": {
+        "Intimidator": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 627,
+    "name": "Intimidator Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Intimidator skill.",
+      "rarity": 5,
+      "skills": {
+        "Intimidator": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 628,
+    "name": "Intimidator Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Intimidator skill.",
+      "rarity": 6,
+      "skills": {
+        "Intimidator": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 577,
+    "name": "Escape Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bind Resistance skill.",
+      "rarity": 4,
+      "skills": {
+        "Bind Resistance": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 578,
+    "name": "Escape Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bind Resistance skill.",
+      "rarity": 6,
+      "skills": {
+        "Bind Resistance": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 579,
+    "name": "Escape Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Bind Resistance skill.",
+      "rarity": 7,
+      "skills": {
+        "Bind Resistance": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 557,
+    "name": "Chainblade Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Flayer skill.",
+      "rarity": 4,
+      "skills": {
+        "Flayer": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 558,
+    "name": "Chainblade Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Flayer skill.",
+      "rarity": 7,
+      "skills": {
+        "Flayer": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 622,
+    "name": "Imbibe Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Elemental Absorption skill.",
+      "rarity": 7,
+      "skills": {
+        "Elemental Absorption": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 804,
+    "name": "Imbibe Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Elemental Absorption skill.",
+      "rarity": 8,
+      "skills": {
+        "Elemental Absorption": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 561,
+    "name": "Convert Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Convert Element skill.",
+      "rarity": 7,
+      "skills": {
+        "Convert Element": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 728,
+    "name": "Convert Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Convert Element skill.",
+      "rarity": 8,
+      "skills": {
+        "Convert Element": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 659,
+    "name": "Sanity Charm I",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Antivirus skill.",
+      "rarity": 5,
+      "skills": {
+        "Antivirus": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 660,
+    "name": "Sanity Charm II",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Antivirus skill.",
+      "rarity": 6,
+      "skills": {
+        "Antivirus": 2
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 661,
+    "name": "Sanity Charm III",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Antivirus skill.",
+      "rarity": 7,
+      "skills": {
+        "Antivirus": 3
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 615,
+    "name": "Hope Charm",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Self-Improvement and Recovery Up skills.",
+      "rarity": 5,
+      "skills": {
+        "Recovery Up": 1,
+        "Self-Improvement": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 805,
+    "name": "Maintenance Charm IV",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Tool Specialist skill.",
+      "rarity": 8,
+      "skills": {
+        "Tool Specialist": 4
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 807,
+    "name": "Rice Ball Charm",
+    "expansion": "base",
+    "data": {
+      "effect": "A charm that grants the Rice Ball skill. (Arena Quests only.)",
+      "rarity": 6,
+      "skills": {
+        "Rice Ball": 1
+      },
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 846,
+    "name": "Unknown Charm",
+    "expansion": "base",
+    "data": {
+      "effect": "A talisman of indeterminable age. Said to draw out the holder's hidden strengths.",
+      "rarity": 5,
+      "skills": {},
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 844,
+    "name": "Historical Charm",
+    "expansion": "base",
+    "data": {
+      "effect": "An odd talisman that was written about in historical texts. Its glow contains the depths of the past.",
+      "rarity": 6,
+      "skills": {},
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 845,
+    "name": "Secret Charm",
+    "expansion": "base",
+    "data": {
+      "effect": "A talisman containing untold secrets of history. The holder will one day see the world's abyss.",
+      "rarity": 7,
+      "skills": {},
+      "type": "talisman"
+    }
+  },
+  {
+    "id": 843,
+    "name": "Golden Age Charm",
+    "expansion": "base",
+    "data": {
+      "effect": "A talisman inscribed with the wisdom of an advanced culture. Offers a glimpse into an era of legends.",
+      "rarity": 8,
+      "skills": {},
+      "type": "talisman"
+    }
+  }
+]

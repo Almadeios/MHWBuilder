@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MHW · Game Data Editor</title><link rel="stylesheet" href="/editor.css"><script type="module" src="/editor.js"></script></head>
+<body>
+<header><div><span class="eyebrow">MHW BUILDER · LOCAL TOOLS</span><h1>Game Data Editor</h1></div><span class="local-tag">Local workspace</span></header>
+<div class="workspace">
+<aside><label for="category">Content type</label><select id="category"></select>
+<label for="search">Find an entry</label><input id="search" type="search" placeholder="Search by name…">
+<div class="list-heading"><span id="count">Loading…</span><button id="new" class="subtle">+ New</button></div>
+<div id="entries" class="entries" aria-label="Catalog entries"></div></aside>
+<main><div class="toolbar"><div><span class="eyebrow" id="kind-label">CATALOG</span><h2 id="title">Loading your data…</h2><span id="dirty" class="muted"></span></div>
+<div class="actions"><button id="delete" class="remove" hidden>Delete</button><button id="duplicate">Duplicate</button><button id="preview">Preview changes</button><button id="save" class="primary">Save to app</button></div></div>
+<div id="message" role="status" aria-live="polite" hidden></div>
+<div class="actions" id="excel-tools"><button id="excel-template">Download Excel template</button><button id="excel-import">Import Excel</button><input id="excel-file" type="file" accept=".xlsx" hidden></div>
+<p class="help" id="excel-help">Add multiple entries from Excel. Download a template for this category, fill in new names and properties, then import and review before saving. Existing entries are never overwritten.</p>
+<form id="form"></form>
+<p class="footer-note">Save to app updates your master record and generates the builder data automatically. Reload the builder to use your changes.</p>
+</main></div>
+<dialog id="preview-dialog"><h2>Changes to the builder</h2><div id="preview-content"></div><div class="actions"><button id="close-preview">Keep editing</button><button id="confirm-save" class="primary">Save to app</button></div></dialog>
+<noscript>This editor needs JavaScript enabled.</noscript>
+<dialog id="excel-dialog"><h2>Import Excel</h2><div id="excel-preview"></div><div class="actions"><button id="excel-cancel">Cancel</button><button id="excel-apply" class="primary">Import entries</button></div></dialog>
+</body></html>

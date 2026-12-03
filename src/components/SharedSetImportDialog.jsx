@@ -16,7 +16,7 @@ const SharedSetImportDialog = ({ onClose, result }) => {
   const decorations = useMemo(() => getDecosFromNames(
     result?.decoNames || [], false, customDecoMap
   ), [customDecoMap, result]);
-  const defense = useMemo(() => getArmorDefenseFromNames(result?.armorNames || []), [result]);
+  const defense = useMemo(() => getArmorDefenseFromNames(result?.armorNames || [], result), [result]);
 
   if (!result) { return null; }
 

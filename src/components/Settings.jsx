@@ -1,3 +1,4 @@
+import GearBlacklist from './GearBlacklist';
 import { useState } from 'react';
 import TextField from '@mui/material/TextField';
 import {
@@ -183,6 +184,7 @@ const Settings = () => {
             <h1>Settings</h1>
             <p>Customize your workspace and control which equipment appears in your builds.</p>
         </header>
+        <GearBlacklist />
         <div className="armor-settings">
             <div className="settings-preferences-grid">
             <section className="search-section" aria-labelledby="general-settings-heading">

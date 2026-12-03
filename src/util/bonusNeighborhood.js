@@ -100,6 +100,9 @@ export const findLocalBonusWitness = ({
 
   for (const result of orderedResults) {
     if (performance.now() >= deadlineAt) { return null; }
+    if (result.armorNames?.some((name, index) => params.blacklistedArmor?.includes(name) ||
+      params.mandatoryArmor?.[index] && params.mandatoryArmor[index] !== name ||
+      params.blacklistedArmorTypes?.includes([...ARMOR_TYPES, 'talisman'][index]) && name !== 'None')) { continue; }
     const basePieces = result.armorNames?.slice(0, 5).map(name => [name, armorData[name]]);
     const talismanName = result.armorNames?.[5];
     const talismanData = result.talismanData?.[talismanName] || talismans[talismanName];

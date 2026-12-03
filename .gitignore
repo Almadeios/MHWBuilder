@@ -44,3 +44,6 @@ src/data/mhdb
 !/misc/jsoner.py
 !/misc/mhdb.py
 !/misc/set-overwrites.json
+
+.npm-cache/
+

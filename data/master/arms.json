@@ -1,0 +1,5969 @@
+[
+  {
+    "id": 265,
+    "name": "Hope Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Armor crafted specifically for members of the expedition. Pliant fingers help with precision work.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 292,
+    "name": "Leather Gloves",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Armguards reinforced with monster hide. They're light, but provide ample protection.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Hunger Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 272,
+    "name": "Chainmail Gloves",
+    "expansion": "base",
+    "data": {
+      "defense": 2,
+      "description": "Armguards made of woven chain links. They're easy to use and a breeze to maintain.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Geologist": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 237,
+    "name": "Bone Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Traditional armguards made from monster bones. It's a wonder these mismatched shapes fit together.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 311,
+    "name": "Talioth Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Talioth armguards. The forearm blades are a classic example of style over practicality.",
+      "dragonResistance": 2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Leap of Faith": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 274,
+    "name": "Chatacabra Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Chatacabra armguards. They protect the wrists without hampering weapon handling.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 298,
+    "name": "Quematrice Braces",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Armguards made from Quematrice parts. The wide cuffs allow the wrists to move unimpeded.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 223,
+    "name": "Alloy Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 6,
+      "description": "Armguards crafted from quality ore. Every element is streamlined for maximum utility.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Tremor Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 317,
+    "name": "Vespoid Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 4,
+      "description": "Vespoid armguards. They are as heavy as they look, but they afford significant defense.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 231,
+    "name": "Barina Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 8,
+      "description": "Lala Barina armguards that are so elegant they could pass as formal wear.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 1,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 278,
+    "name": "Conga Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 8,
+      "description": "Armguards made from Congalala materials. Crudely made but highly protective.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [],
+      "skills": {
+        "Stench Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 228,
+    "name": "Balahara Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 12,
+      "description": "Balahara armguards. The spikes are arranged artfully in a way that maximizes movement.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 286,
+    "name": "Doshaguma Braces",
+    "expansion": "base",
+    "data": {
+      "defense": 16,
+      "description": "Doshaguma armguards. Teeming with such feral power, they had to be restrained with metal bracers.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 2,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Recovery Speed": 1
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 267,
+    "name": "Ingot Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 16,
+      "description": "Armguards fashioned from lustrous, golden ore. A union of artistry and utility with no absence of durability.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Stun Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 3,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 308,
+    "name": "Rompopolo Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 18,
+      "description": "Rompopolo armguards. The poisonous needles in the claws are neat, but tricky to use.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 1,
+        "Wide-Range": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 295,
+    "name": "Nerscylla Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 20,
+      "description": "Armguards made from Nerscylla spoils. Extra play in the fingers helps improve weapon handling.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 262,
+    "name": "Hirabami Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 22,
+      "description": "Armguards made from Hirabami spoils. Wind rises at the fingertips in warning to all adversaries.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Ice Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 220,
+    "name": "Ajarakan Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 24,
+      "description": "Mighty Ajarakan armguards. They have just as much ground-shaking power as their namesake.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 3,
+      "setSkill": [],
+      "skills": {
+        "Bombardier": 1,
+        "Cliffhanger": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 289,
+    "name": "Duna Wildbraces",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Uth Duna armguards. The rows of stone beading are an elegant touch that boosts concentration.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Tool Specialist": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 305,
+    "name": "Rey Sandbraces",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Rey Dau armguards. A lingering charge gives the wearer a grip like a vice.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": -3,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Latent Power": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 314,
+    "name": "Udra Mirebraces",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Chilling Nu Udra armguards. They warp one's sense of touch, changing warmth to cold nothingness.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Speed Eating": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 243,
+    "name": "G Doshaguma Braces",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armguards made from Guardian Doshaguma spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Marathon Runner": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 251,
+    "name": "G Rathalos Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armguards made from Guardian Rathalos spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 246,
+    "name": "G Ebony Braces",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armguards made from Guardian Ebony Odogaron spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 320,
+    "name": "Xu Wu Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Xu Wu armguards. The clever design gives the wearer's fingers a nimble edge even in the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [],
+      "skills": {
+        "Maximum Might": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 240,
+    "name": "G Arkveld Vambraces",
+    "expansion": "base",
+    "data": {
+      "defense": 30,
+      "description": "Guardian Arkveld armguards. Instills the desire to tear at friend and foe alike.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "low",
+      "rarity": 4,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Flayer": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 266,
+    "name": "Hope Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armor crafted specifically for members of the expedition. Pliant fingers help with precision work.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 293,
+    "name": "Leather Gloves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armguards reinforced with monster hide. They're light, but provide ample protection.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 1,
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 273,
+    "name": "Chainmail Gloves Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armguards made of woven chain links. They're easy to use and a breeze to maintain.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Geologist": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 238,
+    "name": "Bone Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Traditional armguards made from monster bones. It's a wonder these mismatched shapes fit together.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 1,
+        "Speed Eating": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 224,
+    "name": "Alloy Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Armguards crafted from quality ore. Every element is streamlined for maximum utility.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 312,
+    "name": "Talioth Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Talioth armguards. The forearm blades are a classic example of style over practicality.",
+      "dragonResistance": 2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Burst": 1,
+        "Leap of Faith": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 313,
+    "name": "Talioth Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Talioth armguards. The forearm blades are a classic example of style over practicality.",
+      "dragonResistance": 2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Leap of Faith": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 318,
+    "name": "Vespoid Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid armguards. They are as heavy as they look, but they afford significant defense.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Paralysis Resistance": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 319,
+    "name": "Vespoid Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid armguards. They are as heavy as they look, but they afford significant defense.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 270,
+    "name": "Kut-Ku Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Yian Kut-Ku materials. The otherworldly pink plating repels even wyvern fangs.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Constitution": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 271,
+    "name": "Kut-Ku Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Yian Kut-Ku materials. The otherworldly pink plating repels even wyvern fangs.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 275,
+    "name": "Chatacabra Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra armguards. They protect the wrists without hampering weapon handling.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1,
+        "Wide-Range": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 276,
+    "name": "Chatacabra Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra armguards. They protect the wrists without hampering weapon handling.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 299,
+    "name": "Quematrice Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Quematrice parts. The wide cuffs allow the wrists to move unimpeded.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Fire Resistance": 1,
+        "Flinch Free": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 300,
+    "name": "Quematrice Braces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Quematrice parts. The wide cuffs allow the wrists to move unimpeded.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 232,
+    "name": "Barina Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina armguards that are so elegant they could pass as formal wear.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Recovery Up": 1
+      },
+      "slots": [],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 233,
+    "name": "Barina Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina armguards that are so elegant they could pass as formal wear.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 279,
+    "name": "Conga Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Congalala materials. Crudely made but highly protective.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 1,
+        "Speed Eating": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 280,
+    "name": "Conga Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Congalala materials. Crudely made but highly protective.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 309,
+    "name": "Rompopolo Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo armguards. The poisonous needles in the claws are neat, but tricky to use.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 310,
+    "name": "Rompopolo Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo armguards. The poisonous needles in the claws are neat, but tricky to use.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 259,
+    "name": "Gypceros Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Gypceros spoils. The springy nature of the material renders lesser attacks meaningless.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 1,
+        "Resentment": 2
+      },
+      "slots": [],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 260,
+    "name": "Gypceros Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Gypceros spoils. The springy nature of the material renders lesser attacks meaningless.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 296,
+    "name": "Nerscylla Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Nerscylla spoils. Extra play in the fingers helps improve weapon handling.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 297,
+    "name": "Nerscylla Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Nerscylla spoils. Extra play in the fingers helps improve weapon handling.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 229,
+    "name": "Balahara Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara armguards. The spikes are arranged artfully in a way that maximizes movement.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 230,
+    "name": "Balahara Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara armguards. The spikes are arranged artfully in a way that maximizes movement.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 263,
+    "name": "Hirabami Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Hirabami spoils. Wind rises at the fingertips in warning to all adversaries.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Peak Performance": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 264,
+    "name": "Hirabami Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Hirabami spoils. Wind rises at the fingertips in warning to all adversaries.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 303,
+    "name": "Rathian Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "The green scales gracing these Rathian armguards show their true beauty when wreathed in hellfire.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 2,
+        "Foray": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 304,
+    "name": "Rathian Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "The green scales gracing these Rathian armguards show their true beauty when wreathed in hellfire.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1,
+        "Foray": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 268,
+    "name": "Ingot Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armguards fashioned from lustrous, golden ore. A union of artistry and utility with no absence of durability.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 3,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 249,
+    "name": "G Fulgur Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Fulgur Anjanath spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Maximum Might": 1
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 250,
+    "name": "G Fulgur Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Fulgur Anjanath spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Maximum Might": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 287,
+    "name": "Doshaguma Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma armguards. Teeming with such feral power, they had to be restrained with metal bracers.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Stamina Surge": 1,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 288,
+    "name": "Doshaguma Braces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma armguards. Teeming with such feral power, they had to be restrained with metal bracers.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Stamina Surge": 1,
+        "Stun Resistance": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 244,
+    "name": "G Doshaguma Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Doshaguma spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 1,
+        "Iron Skin": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 245,
+    "name": "G Doshaguma Braces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Doshaguma spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 221,
+    "name": "Ajarakan Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mighty Ajarakan armguards. They have just as much ground-shaking power as their namesake.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bombardier": 2,
+        "Partbreaker": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 222,
+    "name": "Ajarakan Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mighty Ajarakan armguards. They have just as much ground-shaking power as their namesake.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bombardier": 1,
+        "Partbreaker": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 247,
+    "name": "G Ebony Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Ebony Odogaron spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 2,
+        "Divine Blessing": 1
+      },
+      "slots": [],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 248,
+    "name": "G Ebony Braces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Ebony Odogaron spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Divine Blessing": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 321,
+    "name": "Xu Wu Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu armguards. The clever design gives the wearer's fingers a nimble edge even in the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 322,
+    "name": "Xu Wu Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu armguards. The clever design gives the wearer's fingers a nimble edge even in the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 301,
+    "name": "Rathalos Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts. These armguards deliver sundering blows with the power of the King of the Skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Constitution": 2,
+        "Evade Window": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 302,
+    "name": "Rathalos Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts. These armguards deliver sundering blows with the power of the King of the Skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Constitution": 2
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 252,
+    "name": "G Rathalos Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Rathalos spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Intimidator": 1,
+        "Survival Expert": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 253,
+    "name": "G Rathalos Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Rathalos spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 256,
+    "name": "Gravios Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Armguards made from Gravios parts. Their powerful appearance hints at their true strength.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Flinch Free": 1,
+        "Peak Performance": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 257,
+    "name": "Gravios Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Armguards made from Gravios parts. Their powerful appearance hints at their true strength.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Peak Performance": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 235,
+    "name": "Blango Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Blangonga parts. The tough pelt is woven with gentle, inspiring elegance.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Counterstrike": 1,
+        "Palico Rally": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 236,
+    "name": "Blango Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Blangonga parts. The tough pelt is woven with gentle, inspiring elegance.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Counterstrike": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 277,
+    "name": "Commission Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armguards worn by hunters on an expedition to the New World. Sturdily made.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Quick Sheathe": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 284,
+    "name": "Death Stench Grip Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor drenched in the stench of decay and a sensation as if the god of death resides within.",
+      "dragonResistance": 4,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Resentment": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 239,
+    "name": "Butterfly Brachia Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Dazzling armor made from insect parts. The gorgeous material has a lovely silky feel to it.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Evade Window": 1,
+        "Recovery Speed": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 269,
+    "name": "King Beetle Brachia Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor to fulfill the ambitions of those who dreamed of wielding the power to rule over bug-kind.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Heroics": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 261,
+    "name": "High Metal Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor made from a generous portion of ore. Ordinary attacks won't even scratch it!",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 3,
+        "Partbreaker": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 234,
+    "name": "Battle Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armguards designed for seasoned hunters. Highly utile, with extra consideration given to mobility.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Free Meal": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 294,
+    "name": "Melahoa Branch Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Fragrant armguards with pastel coloring and a nostalgic scent that tug at an aging hunter's heart.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 2,
+        "Recovery Speed": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 3,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 227,
+    "name": "Artian Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Arm guards made from eldritch scraps. Unlocking its potential took patience.",
+      "dragonResistance": 3,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blight Resistance": 2,
+        "Flayer": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 285,
+    "name": "Dober Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 56,
+      "description": "Armguards made of unknown black bones, which surely belonged to a mighty beast.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Stamina Surge": 2
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 283,
+    "name": "Damascus Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 56,
+      "description": "Steel armor said to lead its wearer to glory. Once thought to be mythical.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1,
+        "Wide-Range": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 281,
+    "name": "Dahaad Shardbraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Jin Dahaad armguards. Directly rejecting warmth, they freeze everything they touch.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Adaptability": 1,
+        "Agitator": 2
+      },
+      "slots": [],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 282,
+    "name": "Dahaad Shardbraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Jin Dahaad armguards. Directly rejecting warmth, they freeze everything they touch.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Adaptability": 1,
+        "Agitator": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 290,
+    "name": "Duna Wildbraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Uth Duna armguards. The rows of stone beading are an elegant touch that boosts concentration.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Peak Performance": 2,
+        "Quick Sheathe": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 291,
+    "name": "Duna Wildbraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Uth Duna armguards. The rows of stone beading are an elegant touch that boosts concentration.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Peak Performance": 1,
+        "Quick Sheathe": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 306,
+    "name": "Rey Sandbraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Rey Dau armguards. A lingering charge gives the wearer a grip like a vice.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Latent Power": 2,
+        "Stun Resistance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 307,
+    "name": "Rey Sandbraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Rey Dau armguards. A lingering charge gives the wearer a grip like a vice.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Latent Power": 2
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 315,
+    "name": "Udra Mirebraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Chilling Nu Udra armguards. They warp one's sense of touch, changing warmth to cold nothingness.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Counterstrike": 2,
+        "Speed Eating": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 316,
+    "name": "Udra Mirebraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Chilling Nu Udra armguards. They warp one's sense of touch, changing warmth to cold nothingness.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Fury"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Counterstrike": 1,
+        "Speed Eating": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 254,
+    "name": "Gore Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Armguards made from Gore Magala materials. Even the largest prey will be drawn into oblivion.",
+      "dragonResistance": -1,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Constitution": 2,
+        "Evade Window": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 255,
+    "name": "Gore Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Armguards made from Gore Magala materials. Even the largest prey will be drawn into oblivion.",
+      "dragonResistance": -1,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Constitution": 1,
+        "Evade Window": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 225,
+    "name": "Arkvulcan Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Armguards made from Arkveld spoils. Legions a hundred thousand strong succumbed before the knight.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Convert Element": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 226,
+    "name": "Arkvulcan Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Armguards made from Arkveld spoils. Legions a hundred thousand strong succumbed before the knight.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Convert Element": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 241,
+    "name": "G Arkveld Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Guardian Arkveld armguards. Instills the desire to tear at friend and foe alike.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Blight Resistance": 1,
+        "Weakness Exploit": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 242,
+    "name": "G Arkveld Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Guardian Arkveld armguards. Instills the desire to tear at friend and foe alike.",
+      "dragonResistance": -4,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Guardian Arkveld's Vitality"
+      ],
+      "skills": {
+        "Weakness Exploit": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 258,
+    "name": "Guild Ace Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Armguards worn by an Astrum Unit hunter. Primarily made of leather to make weapon handling a breeze.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Foray": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 710,
+    "name": "Guild Cross Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armor for Arena champions. Worthy of its wearer's power. A complex design.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 1,
+        "Flinch Free": 2,
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 711,
+    "name": "Clerk Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Grand Hub handler armguards. Their minimalist design is perfectly suited to clerical work.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 1,
+        "Survival Expert": 1,
+        "Tool Specialist": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 712,
+    "name": "Mizutsune Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune armguards. Wedding attire so lavish and beautiful that it brings kings to their knees.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Evade Extender": 2,
+        "Evade Window": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 713,
+    "name": "Mizutsune Braces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune armguards. Wedding attire so lavish and beautiful that it brings kings to their knees.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Evade Extender": 1,
+        "Evade Window": 2
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 714,
+    "name": "Numinous Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards imbued with Zoh Shia's soul, which suppresses the desire to devastate the world.",
+      "dragonResistance": -4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Zoh Shia's Pulse"
+      ],
+      "skills": {
+        "Coalescence": 1,
+        "Elemental Absorption": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 715,
+    "name": "Numinous Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards imbued with Zoh Shia's soul, which suppresses the desire to devastate the world.",
+      "dragonResistance": -4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Zoh Shia's Pulse"
+      ],
+      "skills": {
+        "Elemental Absorption": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 780,
+    "name": "Lagiacrus Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Armguards made from Lagiacrus parts. Made with all the force of the leviathan, eclipsing standard equipment.",
+      "dragonResistance": -2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Aquatic/Oilsilt Mobility": 1,
+        "Stamina Surge": 2,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 781,
+    "name": "Lagiacrus Braces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Armguards made from Lagiacrus parts. Made with all the force of the leviathan, eclipsing standard equipment.",
+      "dragonResistance": -2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Stamina Surge": 2,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 782,
+    "name": "Regios Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Seregios armguards. A shining army routs a thousand foes and celebrates their newfound glory.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Seregios's Tenacity"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2,
+        "Evade Extender": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 783,
+    "name": "Regios Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 64,
+      "description": "Seregios armguards. A shining army routs a thousand foes and celebrates their newfound glory.",
+      "dragonResistance": 0,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [
+        "Seregios's Tenacity"
+      ],
+      "skills": {
+        "Adrenaline Rush": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 862,
+    "name": "Gogmazios Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Gogmazios armguards. Their black claws smother daylight and shroud the world in blackness.",
+      "dragonResistance": -5,
+      "fireResistance": -4,
+      "groupSkill": [],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gogmapocalypse",
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Maximum Might": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 863,
+    "name": "Gogmazios Vambraces Beta",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Gogmazios armguards. Their black claws smother daylight and shroud the world in blackness.",
+      "dragonResistance": -5,
+      "fireResistance": -4,
+      "groupSkill": [],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gogmapocalypse",
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Maximum Might": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 746,
+    "name": "Rey Sandbraces Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards made from special Rey Dau materials. The azure gauntlets evoke the ambition of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Rey Dau's Voltage"
+      ],
+      "skills": {
+        "Evade Extender": 2
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 779,
+    "name": "Duna Wildbraces Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards made from special Uth Duna materials. The vibrant beads evoke the ambition of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Uth Duna's Cover"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Tool Specialist": 3
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 828,
+    "name": "Udra Mirebraces Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards made from special Nu Udra materials. The undulating crimson gloves evoke the ambition of the Arch-tempered.",
+      "dragonResistance": 0,
+      "fireResistance": 5,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Nu Udra's Mutiny"
+      ],
+      "skills": {
+        "Resentment": 3
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -4
+    }
+  },
+  {
+    "id": 861,
+    "name": "Dahaad Shardbraces Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards made from special Jin Dahaad materials. The shining white gauntlets evoke the ambition of the Arch-tempered.",
+      "dragonResistance": -1,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Jin Dahaad's Revolt"
+      ],
+      "skills": {
+        "Coalescence": 3,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 747,
+    "name": "Sakuratide Bracers Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossomdance Ticket armguards. They embody the virtue of resplendent warriors from spring sunrises past.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Blossomdance Prayer"
+      ],
+      "skills": {
+        "Foray": 1,
+        "Item Prolonger": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 745,
+    "name": "Blossom Cuffs Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossom Ticket armguards. A flower-inspired design to add some elegance and cheer.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 776,
+    "name": "Afi Armguards Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flamefete Ticket armguards. They're imbued with blessed fire to be raised up in the midsummer heat, illuminating the people.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Flamefete Prayer"
+      ],
+      "skills": {
+        "Burst": 2
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 778,
+    "name": "Diver's Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Diving Ticket armguards. The device on the right arm is built to function under pressure— just like you.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Marathon Runner": 2
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 825,
+    "name": "Dreamwalker Braces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Dreamspell Ticket armguards. Pale fingertips trace one's neck, leaving the bite of autumn wind in their wake.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Dreamspell Prayer"
+      ],
+      "skills": {
+        "Flayer": 1,
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 826,
+    "name": "Harvest Trama Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Harvest Ticket armguards. Pumpkins reinforced with a special potion house the spirits of the dead.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 2,
+        "Free Meal": 2,
+        "Mushroomancer": 1
+      },
+      "slots": [],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 860,
+    "name": "Ceremonial Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lumenhymn Ticket armguards. Its fingers greet the splendor of winter with affection and gratitude.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Lumenhymn Prayer"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 864,
+    "name": "Orion Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Orion Ticket armguards that bear the name of a great hunter who weathered the coldest climes.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 2,
+        "Windproof": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 777,
+    "name": "Demon Arm Wraps Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Arm wraps worn by a demon of combat that contain the malefic powers of the Satsui no Hado. (Full Armor Set)",
+      "dragonResistance": 3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Master of the Fist"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 824,
+    "name": "Bale Gauntlets Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards worn by a dark knight. Shadowy proof of those who seek justice at all costs.",
+      "dragonResistance": 3,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Soul of the Dark Knight"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Maximum Might": 1,
+        "Resentment": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 827,
+    "name": "Omega Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "Armguards fashioned after the apex of autonomous weaponry. Analyze all possible threats.",
+      "dragonResistance": -2,
+      "fireResistance": 3,
+      "groupSkill": [],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Omega Resonance"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Divine Blessing": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 784,
+    "name": "Toe Bean Mittens Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 60,
+      "description": "Purr-fectly replicated Palico paws that allow you to wield both your weapon and the power of unbearable cuteness at once.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 7,
+      "setSkill": [],
+      "skills": {
+        "Bombardier": 3,
+        "Item Prolonger": 3
+      },
+      "slots": [
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 882,
+    "name": "Sororal Vambraces Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "Head armor beloved by ace hunter Nadia. These earrings somehow heighten your intuition.",
+      "dragonResistance": 3,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Gore Magala's Tyranny"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Partbreaker": 1,
+        "Evade Extender": 1
+      },
+      "slots": [
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 892,
+    "name": "Arkvulcan Vambraces Gamma",
+    "expansion": "base",
+    "data": {
+      "defense": 68,
+      "description": "",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Lord's Soul"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Arkveld's Hunger"
+      ],
+      "skills": {
+        "Weakness Exploit": 2,
+        "Flayer": 2
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 893,
+    "name": "Azure Age Sleeve Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "",
+      "dragonResistance": 3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [
+        "Leviathan's Fury"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Adrenaline Rush": 1,
+        "Constitution": 1
+      },
+      "slots": [
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 894,
+    "name": "Gala Suit Cuffs Alpha",
+    "expansion": "base",
+    "data": {
+      "defense": 66,
+      "description": "",
+      "dragonResistance": 4,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 8,
+      "setSkill": [],
+      "skills": {
+        "Peak Performance": 2,
+        "Maximum Might": 2
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1066,
+    "name": "Hope Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armor crafted specifically for members of the expedition. Pliant fingers help with precision work.",
+      "dragonResistance": 0,
+      "fireResistance": 1,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1067,
+    "name": "Leather Gloves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armguards reinforced with monster hide. They're light, but provide ample protection.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Botanist": 1,
+        "Hunger Resistance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1068,
+    "name": "Chainmail Gloves Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 26,
+      "description": "Armguards made of woven chain links. They're easy to use and a breeze to maintain.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Geologist": 1,
+        "Recovery Speed": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1069,
+    "name": "Bone Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Traditional armguards made from monster bones. It's a wonder these mismatched shapes fit together.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Marathon Runner": 1,
+        "Speed Eating": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1070,
+    "name": "Alloy Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Armguards crafted from quality ore. Every element is streamlined for maximum utility.",
+      "dragonResistance": 1,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1071,
+    "name": "Talioth Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Talioth armguards. The forearm blades are a classic example of style over practicality.",
+      "dragonResistance": 2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Burst": 1,
+        "Leap of Faith": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 1072,
+    "name": "Talioth Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Talioth armguards. The forearm blades are a classic example of style over practicality.",
+      "dragonResistance": 2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Leap of Faith": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 1073,
+    "name": "Vespoid Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid armguards. They are as heavy as they look, but they afford significant defense.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1074,
+    "name": "Vespoid Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 32,
+      "description": "Vespoid armguards. They are as heavy as they look, but they afford significant defense.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1075,
+    "name": "Kut-Ku Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Yian Kut-Ku materials. The otherworldly pink plating repels even wyvern fangs.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Constitution": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1076,
+    "name": "Kut-Ku Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Yian Kut-Ku materials. The otherworldly pink plating repels even wyvern fangs.",
+      "dragonResistance": 2,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -4,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1
+      },
+      "slots": [
+        3,
+        2,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1077,
+    "name": "Chatacabra Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra armguards. They protect the wrists without hampering weapon handling.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1,
+        "Wide-Range": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1078,
+    "name": "Chatacabra Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Chatacabra armguards. They protect the wrists without hampering weapon handling.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Item Prolonger": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1079,
+    "name": "Quematrice Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Quematrice parts. The wide cuffs allow the wrists to move unimpeded.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Fire Resistance": 1,
+        "Flinch Free": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1080,
+    "name": "Quematrice Braces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Quematrice parts. The wide cuffs allow the wrists to move unimpeded.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Flinch Free": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1081,
+    "name": "Barina Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina armguards that are so elegant they could pass as formal wear.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Recovery Up": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1082,
+    "name": "Barina Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lala Barina armguards that are so elegant they could pass as formal wear.",
+      "dragonResistance": 3,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Recovery Up": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1083,
+    "name": "Conga Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Congalala materials. Crudely made but highly protective.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 1,
+        "Speed Eating": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1084,
+    "name": "Conga Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Congalala materials. Crudely made but highly protective.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Mushroomancer": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1085,
+    "name": "Rompopolo Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo armguards. The poisonous needles in the claws are neat, but tricky to use.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1086,
+    "name": "Rompopolo Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Rompopolo armguards. The poisonous needles in the claws are neat, but tricky to use.",
+      "dragonResistance": 1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Earplugs": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1087,
+    "name": "Gypceros Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Gypceros spoils. The springy nature of the material renders lesser attacks meaningless.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 1,
+        "Resentment": 2
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1088,
+    "name": "Gypceros Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armguards made from Gypceros spoils. The springy nature of the material renders lesser attacks meaningless.",
+      "dragonResistance": 1,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 2
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 3
+    }
+  },
+  {
+    "id": 1089,
+    "name": "Nerscylla Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Nerscylla spoils. Extra play in the fingers helps improve weapon handling.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Alert"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1090,
+    "name": "Nerscylla Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Nerscylla spoils. Extra play in the fingers helps improve weapon handling.",
+      "dragonResistance": 2,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Neopteron Camouflage"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1091,
+    "name": "Balahara Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara armguards. The spikes are arranged artfully in a way that maximizes movement.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1,
+        "Stamina Surge": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1092,
+    "name": "Balahara Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Balahara armguards. The spikes are arranged artfully in a way that maximizes movement.",
+      "dragonResistance": 1,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Extender": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1093,
+    "name": "Hirabami Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Hirabami spoils. Wind rises at the fingertips in warning to all adversaries.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1,
+        "Peak Performance": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1094,
+    "name": "Hirabami Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "Armguards made from Hirabami spoils. Wind rises at the fingertips in warning to all adversaries.",
+      "dragonResistance": 0,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Evade Window": 1
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1095,
+    "name": "Rathian Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "The green scales gracing these Rathian armguards show their true beauty when wreathed in hellfire.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 2,
+        "Foray": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1096,
+    "name": "Rathian Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 38,
+      "description": "The green scales gracing these Rathian armguards show their true beauty when wreathed in hellfire.",
+      "dragonResistance": -3,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Divine Blessing": 1,
+        "Foray": 1
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1097,
+    "name": "Ingot Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armguards fashioned from lustrous, golden ore. A union of artistry and utility with no absence of durability.",
+      "dragonResistance": 0,
+      "fireResistance": -2,
+      "groupSkill": [],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Resentment": 1,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 3,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1098,
+    "name": "G Fulgur Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Fulgur Anjanath spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Agitator": 1,
+        "Maximum Might": 1
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1099,
+    "name": "G Fulgur Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Fulgur Anjanath spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Fulgur Anjanath's Will"
+      ],
+      "skills": {
+        "Maximum Might": 1
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1100,
+    "name": "Doshaguma Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma armguards. Teeming with such feral power, they had to be restrained with metal bracers.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Stamina Surge": 1,
+        "Stun Resistance": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1101,
+    "name": "Doshaguma Braces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Doshaguma armguards. Teeming with such feral power, they had to be restrained with metal bracers.",
+      "dragonResistance": 4,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Stamina Surge": 1,
+        "Stun Resistance": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1102,
+    "name": "G Doshaguma Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Doshaguma spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 1,
+        "Iron Skin": 2
+      },
+      "slots": [
+        2,
+        2,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1103,
+    "name": "G Doshaguma Braces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Doshaguma spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Doshaguma's Might"
+      ],
+      "skills": {
+        "Heroics": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1104,
+    "name": "Ajarakan Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mighty Ajarakan armguards. They have just as much ground-shaking power as their namesake.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bombardier": 2,
+        "Partbreaker": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1105,
+    "name": "Ajarakan Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mighty Ajarakan armguards. They have just as much ground-shaking power as their namesake.",
+      "dragonResistance": 0,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Bombardier": 1,
+        "Partbreaker": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1106,
+    "name": "G Ebony Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Ebony Odogaron spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 2,
+        "Divine Blessing": 1
+      },
+      "slots": [
+        1,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1107,
+    "name": "G Ebony Braces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Ebony Odogaron spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": 4,
+      "fireResistance": -2,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Ebony Odogaron's Power"
+      ],
+      "skills": {
+        "Burst": 1,
+        "Divine Blessing": 1
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1108,
+    "name": "Xu Wu Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu armguards. The clever design gives the wearer's fingers a nimble edge even in the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Flexible Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1109,
+    "name": "Xu Wu Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Xu Wu armguards. The clever design gives the wearer's fingers a nimble edge even in the dark.",
+      "dragonResistance": 2,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Buttery Leathercraft"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Xu Wu's Vigor"
+      ],
+      "skills": {
+        "Earplugs": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1110,
+    "name": "Rathalos Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts. These armguards deliver sundering blows with the power of the King of the Skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Constitution": 2,
+        "Evade Window": 1
+      },
+      "slots": [
+        2,
+        2
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1111,
+    "name": "Rathalos Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Crafted from Rathalos parts. These armguards deliver sundering blows with the power of the King of the Skies.",
+      "dragonResistance": -3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Constitution": 2
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1112,
+    "name": "G Rathalos Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Rathalos spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Pulse"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Intimidator": 1,
+        "Survival Expert": 1,
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1113,
+    "name": "G Rathalos Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Guardian Rathalos spoils. They agitate the wearer unless in constant motion.",
+      "dragonResistance": -5,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Rathalos's Flare"
+      ],
+      "skills": {
+        "Weakness Exploit": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1114,
+    "name": "Gravios Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Armguards made from Gravios parts. Their powerful appearance hints at their true strength.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scaling Prowess"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Flinch Free": 1,
+        "Peak Performance": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1115,
+    "name": "Gravios Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 52,
+      "description": "Armguards made from Gravios parts. Their powerful appearance hints at their true strength.",
+      "dragonResistance": -2,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Scale Layering"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Gravios's Protection"
+      ],
+      "skills": {
+        "Peak Performance": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1116,
+    "name": "Blango Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Blangonga parts. The tough pelt is woven with gentle, inspiring elegance.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Counterstrike": 1,
+        "Palico Rally": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1117,
+    "name": "Blango Vambraces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Armguards made from Blangonga parts. The tough pelt is woven with gentle, inspiring elegance.",
+      "dragonResistance": 0,
+      "fireResistance": -4,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 4,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Blangonga's Spirit"
+      ],
+      "skills": {
+        "Counterstrike": 1
+      },
+      "slots": [
+        3,
+        3
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1118,
+    "name": "Commission Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armguards worn by hunters on an expedition to the New World. Sturdily made.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Agitator": 1,
+        "Quick Sheathe": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1119,
+    "name": "Death Stench Grip Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor drenched in the stench of decay and a sensation as if the god of death resides within.",
+      "dragonResistance": 4,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Resentment": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1120,
+    "name": "Butterfly Brachia Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Dazzling armor made from insect parts. The gorgeous material has a lovely silky feel to it.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 1,
+        "Evade Window": 1,
+        "Recovery Speed": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1121,
+    "name": "King Beetle Brachia Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor to fulfill the ambitions of those who dreamed of wielding the power to rule over bug-kind.",
+      "dragonResistance": 2,
+      "fireResistance": -1,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Foray": 1,
+        "Heroics": 1,
+        "Poison Resistance": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1122,
+    "name": "High Metal Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armor made from a generous portion of ore. Ordinary attacks won't even scratch it!",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 3,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blast Resistance": 3,
+        "Partbreaker": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1123,
+    "name": "Battle Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Armguards designed for seasoned hunters. Highly utile, with extra consideration given to mobility.",
+      "dragonResistance": 0,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Free Meal": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -1,
+      "type": "arms",
+      "waterResistance": -1
+    }
+  },
+  {
+    "id": 1124,
+    "name": "Melahoa Branch Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Fragrant armguards with pastel coloring and a nostalgic scent that tug at an aging hunter's heart.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Imparted Wisdom"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Paralysis Resistance": 2,
+        "Recovery Speed": 3
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": 3,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1125,
+    "name": "Artian Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 44,
+      "description": "Arm guards made from eldritch scraps. Unlocking its potential took patience.",
+      "dragonResistance": 3,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Guardian's Protection"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Blight Resistance": 2,
+        "Flayer": 1
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -2,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  },
+  {
+    "id": 1126,
+    "name": "Guild Cross Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Armor for Arena champions. Worthy of its wearer's power. A complex design.",
+      "dragonResistance": 0,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 0,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Bind Resistance": 1,
+        "Flinch Free": 2,
+        "Tremor Resistance": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": 0
+    }
+  },
+  {
+    "id": 1127,
+    "name": "Clerk Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Grand Hub handler armguards. Their minimalist design is perfectly suited to clerical work.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Glory's Favor"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Palico Rally": 1,
+        "Survival Expert": 1,
+        "Tool Specialist": 2
+      },
+      "slots": [
+        3,
+        2
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1128,
+    "name": "Mizutsune Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune armguards. Wedding attire so lavish and beautiful that it brings kings to their knees.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Fortifying Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Evade Extender": 2,
+        "Evade Window": 2
+      },
+      "slots": [
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1129,
+    "name": "Mizutsune Braces Beta+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Mizutsune armguards. Wedding attire so lavish and beautiful that it brings kings to their knees.",
+      "dragonResistance": -1,
+      "fireResistance": 0,
+      "groupSkill": [
+        "Alluring Pelt"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [
+        "Mizutsune's Prowess"
+      ],
+      "skills": {
+        "Evade Extender": 1,
+        "Evade Window": 2
+      },
+      "slots": [
+        3,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1130,
+    "name": "Sakuratide Bracers Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossomdance Ticket armguards. They embody the virtue of resplendent warriors from spring sunrises past.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Blossomdance Prayer"
+      ],
+      "skills": {
+        "Foray": 1,
+        "Item Prolonger": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": -3,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1131,
+    "name": "Blossom Cuffs Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Blossom Ticket armguards. A flower-inspired design to add some elegance and cheer.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Poison Resistance": 2
+      },
+      "slots": [
+        2,
+        2,
+        2
+      ],
+      "thunderResistance": 4,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1132,
+    "name": "Afi Armguards Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Flamefete Ticket armguards. They're imbued with blessed fire to be raised up in the midsummer heat, illuminating the people.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Flamefete Prayer"
+      ],
+      "skills": {
+        "Burst": 2
+      },
+      "slots": [
+        2,
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": -3
+    }
+  },
+  {
+    "id": 1133,
+    "name": "Diver's Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Diving Ticket armguards. The device on the right arm is built to function under pressure— just like you.",
+      "dragonResistance": 1,
+      "fireResistance": 1,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Ambush": 1,
+        "Marathon Runner": 2
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 4
+    }
+  },
+  {
+    "id": 1134,
+    "name": "Dreamwalker Braces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Dreamspell Ticket armguards. Pale fingertips trace one's neck, leaving the bite of autumn wind in their wake.",
+      "dragonResistance": 2,
+      "fireResistance": -3,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 2,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Dreamspell Prayer"
+      ],
+      "skills": {
+        "Flayer": 1,
+        "Sleep Resistance": 1
+      },
+      "slots": [
+        3,
+        2,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1135,
+    "name": "Harvest Trama Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Harvest Ticket armguards. Pumpkins reinforced with a special potion house the spirits of the dead.",
+      "dragonResistance": 1,
+      "fireResistance": 4,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": 1,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [],
+      "skills": {
+        "Constitution": 2,
+        "Free Meal": 2,
+        "Mushroomancer": 1
+      },
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "thunderResistance": 1,
+      "type": "arms",
+      "waterResistance": 1
+    }
+  },
+  {
+    "id": 1136,
+    "name": "Ceremonial Vambraces Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 36,
+      "description": "Lumenhymn Ticket armguards. Its fingers greet the splendor of winter with affection and gratitude.",
+      "dragonResistance": 2,
+      "fireResistance": 2,
+      "groupSkill": [
+        "Festival Spirit"
+      ],
+      "iceResistance": -3,
+      "rank": "high",
+      "rarity": 5,
+      "setSkill": [
+        "Lumenhymn Prayer"
+      ],
+      "skills": {
+        "Latent Power": 1,
+        "Tool Specialist": 1
+      },
+      "slots": [
+        3,
+        1,
+        1
+      ],
+      "thunderResistance": 2,
+      "type": "arms",
+      "waterResistance": 2
+    }
+  },
+  {
+    "id": 1137,
+    "name": "Demon Arm Wraps Alpha+",
+    "expansion": "base",
+    "data": {
+      "defense": 48,
+      "description": "Arm wraps worn by a demon of combat that contain the malefic powers of the Satsui no Hado. (Full Armor Set)",
+      "dragonResistance": 3,
+      "fireResistance": 3,
+      "groupSkill": [
+        "Master of the Fist"
+      ],
+      "iceResistance": -2,
+      "rank": "high",
+      "rarity": 6,
+      "setSkill": [],
+      "skills": {
+        "Partbreaker": 1
+      },
+      "slots": [
+        3,
+        3,
+        1
+      ],
+      "thunderResistance": 0,
+      "type": "arms",
+      "waterResistance": -2
+    }
+  }
+]

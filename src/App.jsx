@@ -53,7 +53,7 @@ const App = () => {
 
   const renderTab = (name, index) => {
     const Icon = tabIcons[index];
-    return <Tab key={name} label={<><Icon /><span>{name}</span></>} {...tabProps(index)} />;
+    return <Tab key={name} aria-label={name} label={<><Icon /><span>{name}</span></>} {...tabProps(index)} />;
   };
 
   return (
