@@ -74,10 +74,11 @@ const dataField = (parent, key, options = {}) => field(parent, options.label || 
     value => { draft.data[key] = value; }, options);
 function slotsEditor(parent, key, label) {
     const grid = el('div', undefined, 'grid');
+    const data = draft.data;
     const current = [...draft.data[key] || []];
     for (let index = 0; index < master.config.limits.maxSlots; index++) {
         field(grid, `${label} ${index + 1}`, current[index] || 0, value => {
-            current[index] = Number(value); draft.data[key] = current.filter(v => v > 0);
+            current[index] = Number(value); data[key] = current.filter(v => v > 0);
         }, { choices: [[0, 'No slot'], ...Array.from({ length: master.config.limits.maxSlotSize }, (_, i) => [i + 1, `Level ${i + 1}`])] });
     }
     parent.append(grid);
@@ -423,7 +424,7 @@ async function submit(preview = false, remove = false) {
     busy = true;
     const lockedControls = [...document.querySelectorAll('button, input, select, textarea')].map(node => [node, node.disabled]);
     lockedControls.forEach(([node]) => { node.disabled = true; });
-    const payload = { kind, revision, originalId, resolveLegacy, ...(kind === 'charm-rules' ? { rules: draft } : { record: draft }) };
+    const payload = { kind, revision, originalId, resolveLegacy, ...kind === 'charm-rules' ? { rules: draft } : { record: draft } };
     try {
         const response = await fetch(remove ? '/api/delete' : preview ? '/api/preview' : '/api/save', { method: 'POST',
             headers: { 'Content-Type': 'application/json', 'X-Editor-Token': token }, body: JSON.stringify(payload) });
