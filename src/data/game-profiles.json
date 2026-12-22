@@ -1,0 +1,24 @@
+{
+  "mhw": {
+    "id": "mhw",
+    "label": "MHW",
+    "name": "Monster Hunter Wilds",
+    "status": "ready",
+    "masterDirectory": "data/master",
+    "runtimeDirectory": "src/data",
+    "ruleset": "mhw",
+    "storagePrefix": "",
+    "sharedCatalogs": []
+  },
+  "mhwa": {
+    "id": "mhwa",
+    "label": "MHWA",
+    "name": "Monster Hunter Wilds Ascendance",
+    "status": "preparing",
+    "masterDirectory": "data/mhwa",
+    "runtimeDirectory": "src/data/mhwa",
+    "ruleset": null,
+    "storagePrefix": "mhwa:",
+    "sharedCatalogs": []
+  }
+}

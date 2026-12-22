@@ -1,4 +1,5 @@
 import SKILLS from '../data/compact/skills.json';
+import { gameStorageKey } from './gameStorage';
 import { applyConfiguredDefense } from './configuredEffects';
 import SET_SKILLS from '../data/compact/set-skills.json';
 import GROUP_SKILLS from '../data/compact/group-skills.json';
@@ -419,7 +420,7 @@ export const getArmorDefenseFromNames = (theNames, result = {}) => {
 export const saveToLocalStorage = (key, data) => {
     const updatedData = JSON.stringify(data);
     try {
-        localStorage.setItem(key, updatedData);
+        localStorage.setItem(gameStorageKey('mhw', key), updatedData);
         return true;
     } catch (error) {
         console.error(`Unable to save localStorage key: "${key}":`, error);
@@ -444,7 +445,7 @@ export const getArmorBonusPointsFromNames = names => {
     return { setSkillPoints, groupSkillPoints };
 };
 export const getFromLocalStorage = (key, defaultValue = null) => {
-    const data = localStorage.getItem(key);
+    const data = localStorage.getItem(gameStorageKey('mhw', key));
 
     if (data === null) {
         return defaultValue;

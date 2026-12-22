@@ -19,6 +19,7 @@ let effectOptions;
 let skillIcons = [];
 let canImportExcel = false;
 let pendingExcel = null;
+let editorGame = 'mhw';
 let canDeleteEntry = false;
 const restartEditorMessage = 'The editor server needs a restart to delete entries. In its terminal press Ctrl+C, run npm run data:editor again, then refresh this page. The entry has not been deleted.';
 
@@ -424,10 +425,10 @@ async function submit(preview = false, remove = false) {
     busy = true;
     const lockedControls = [...document.querySelectorAll('button, input, select, textarea')].map(node => [node, node.disabled]);
     lockedControls.forEach(([node]) => { node.disabled = true; });
-    const payload = { kind, revision, originalId, resolveLegacy, ...kind === 'charm-rules' ? { rules: draft } : { record: draft } };
+    const payload = { game: editorGame, kind, revision, originalId, resolveLegacy, ...kind === 'charm-rules' ? { rules: draft } : { record: draft } };
     try {
         const response = await fetch(remove ? '/api/delete' : preview ? '/api/preview' : '/api/save', { method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'X-Editor-Token': token }, body: JSON.stringify(payload) });
+            headers: { 'Content-Type': 'application/json', 'X-Editor-Token': token, 'X-Editor-Game': editorGame }, body: JSON.stringify(payload) });
         const result = await response.json();
         if (!response.ok) { throw new Error(remove && response.status === 404 ? restartEditorMessage : result.error || 'Unable to save.'); }
         if (preview) {
@@ -478,8 +479,9 @@ async function excelAction(action) {
     }
 }
 async function excelRequest(endpoint, payload) {
-    const response = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Editor-Token': token },
-        body: JSON.stringify({ ...payload, revision }) });
+    const response = await fetch(endpoint, { method: 'POST', headers: {
+        'Content-Type': 'application/json', 'X-Editor-Token': token, 'X-Editor-Game': editorGame },
+        body: JSON.stringify({ ...payload, revision, game: editorGame }) });
     const result = await response.json();
     if (!response.ok) { throw new Error(result.error || 'Excel import failed.'); }
     return result;
@@ -487,7 +489,7 @@ async function excelRequest(endpoint, payload) {
 $('#excel-template').addEventListener('click', () => {
     if (!requireExcelServer()) { return; }
     excelAction(async () => {
-        const response = await fetch(`/api/excel-template?kind=${encodeURIComponent(kind)}&id=${originalId || ''}`);
+        const response = await fetch(`/api/excel-template?game=${editorGame}&kind=${encodeURIComponent(kind)}&id=${originalId || ''}`);
         if (!response.ok) { throw new Error((await response.json()).error); }
         const url = URL.createObjectURL(await response.blob());
         const link = el('a'); link.href = url; link.download = `${kind}-import.xlsx`; document.body.append(link); link.click(); link.remove();
@@ -553,15 +555,50 @@ $('#category').addEventListener('change', event => {
     renderList(); renderForm();
 });
 window.addEventListener('beforeunload', event => { if (dirty) { event.preventDefault(); event.returnValue = ''; } });
-try {
-    const response = await fetch('/api/catalog');
-    if (!response.ok) { throw new Error('Could not load catalogs. Keep the editor terminal open and reload.'); }
-    const result = await response.json(); master = result.master; revision = result.revision; token = result.token; effectOptions = result.effectOptions;
-    skillIcons = result.icons || [];
-    canImportExcel = Boolean(result.capabilities?.excelImport);
-    canDeleteEntry = Boolean(result.capabilities?.deleteAllCatalogs);
-    Object.keys(master.catalogs).concat('charm-rules').forEach(key => {
-        const option = el('option', labels[key] || `Weapon · ${titleCase(key)}`); option.value = key; $('#category').append(option);
-    });
-    draft = copy(master.catalogs[kind][0]); originalId = draft.id; refreshLists(); renderList(); renderForm();
-} catch (error) { $('#title').textContent = 'Unable to open your data'; message(error.message, true); }
+async function loadGame(game) {
+    busy = true;
+    document.querySelectorAll('button, input, select, textarea').forEach(node => { node.disabled = true; });
+    try {
+        const response = await fetch(`/api/catalog?game=${game}`);
+        if (!response.ok) { throw new Error('Could not load catalogs. Keep the editor terminal open and reload.'); }
+        const result = await response.json();
+        if (result.game?.id !== game) { throw new Error('Restart the editor server, then refresh this page to enable separate game catalogs.'); }
+        editorGame = game; $('#game').value = game;
+        try { localStorage.setItem('editor:selected-game', game); } catch { /* Selection still works for this session. */ }
+        master = result.master; revision = result.revision; token = result.token; effectOptions = result.effectOptions;
+        dirty = false; resolveLegacy = false; pendingExcel = null; originalId = null; draft = null;
+        $('#preview-dialog').close(); $('#excel-dialog').close(); message('');
+        $('#category').replaceChildren(); $('#entries').replaceChildren(); $('#form').replaceChildren(); $('#search').value = '';
+        document.querySelectorAll('datalist').forEach(node => node.remove());
+        skillIcons = result.icons || [];
+        canImportExcel = Boolean(result.capabilities?.excelImport);
+        canDeleteEntry = Boolean(result.capabilities?.deleteAllCatalogs);
+        const ready = Boolean(master && result.game.status === 'ready');
+        for (const id of ['duplicate', 'preview', 'save', 'delete', 'excel-tools', 'excel-help']) { $(`#${id}`).hidden = !ready; }
+        $('#new').disabled = !ready; $('#category').disabled = !ready; $('#search').disabled = !ready;
+        if (!ready) {
+            $('#kind-label').textContent = 'MHWA'; $('#title').textContent = 'Ascendance · In preparation';
+            $('#dirty').textContent = ''; $('#count').textContent = 'Catalog not available yet';
+            const panel = section('Waiting for confirmed data and rules',
+                'MHWA has its own workspace. Armor, weapons, skills, decorations and charm rules will be enabled when their formats and behavior are confirmed.');
+            panel.append(el('p', 'No MHW equipment or charm rules are copied into MHWA. Shared decorations have not been assumed. Switch to MHW to maintain the base game.', 'help'));
+            return;
+        }
+        document.querySelectorAll('button, input, select, textarea').forEach(node => { node.disabled = false; });
+        Object.keys(master.catalogs).concat('charm-rules').forEach(key => {
+            const option = el('option', labels[key] || `Weapon · ${titleCase(key)}`); option.value = key; $('#category').append(option);
+        });
+        kind = 'head'; const record = master.catalogs[kind][0];
+        draft = record ? copy(record) : freshRecord(); originalId = record?.id ?? null;
+        refreshLists(); renderList(); renderForm();
+    } catch (error) {
+        $('#title').textContent = 'Unable to open your data'; message(error.message, true);
+    } finally { busy = false; $('#game').disabled = false; }
+}
+$('#game').addEventListener('change', event => {
+    if (!canDiscard()) { event.target.value = editorGame; return; }
+    loadGame(event.target.value);
+});
+let initialEditorGame = 'mhw';
+try { if (localStorage.getItem('editor:selected-game') === 'mhwa') { initialEditorGame = 'mhwa'; } } catch { /* Use MHW. */ }
+await loadGame(initialEditorGame);

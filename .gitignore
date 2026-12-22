@@ -46,4 +46,5 @@ src/data/mhdb
 !/misc/set-overwrites.json
 
 .npm-cache/
+/GUIA_COMANDOS.txt
 

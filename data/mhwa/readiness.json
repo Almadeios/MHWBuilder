@@ -1,0 +1,10 @@
+{
+  "game": "mhwa",
+  "status": "preparing",
+  "catalogSchema": null,
+  "catalogs": {},
+  "equipmentRules": null,
+  "charmRules": null,
+  "damageRules": null,
+  "sharedCatalogs": []
+}

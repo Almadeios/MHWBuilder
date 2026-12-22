@@ -10,7 +10,7 @@ import SET_SKILLS_DB from '../data/detailed/set-skills.json';
 import GROUP_SKILLS_DB from '../data/detailed/group-skills.json';
 import DECORATIONS from '../data/compact/decoration.json';
 import {
-    getSearchUrl, generateStyle,
+    getSearchUrl, generateStyle, getFromLocalStorage,
     getMaxLevel, getSkillPopup,
     isGroupSkill, isSetSkill,
     copyTextToClipboard
@@ -234,10 +234,7 @@ const Search = () => {
             params.useOnlyOwnedTalismans,
             Object.entries(params.decoMods).map(x => `${x[0]}-${x[1]}`).sort().join(".")
         ].join(",");
-        let fromTheSto = localStorage.getItem('paramStr');
-        if (fromTheSto) {
-            fromTheSto = JSON.parse(fromTheSto);
-        }
+        const fromTheSto = getFromLocalStorage('paramStr');
         const same = paramStr === fromTheSto || false;
         updateField('paramStr', paramStr);
 

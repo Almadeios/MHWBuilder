@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { compileMaster, equalData, namespaceFor, validateMaster } from './lib/game-data.mjs';
+import { requireEditableGame } from './lib/game-profiles.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const readJson = file => JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
@@ -83,6 +84,7 @@ function main(args) {
     const command = args.shift() || 'validate';
     if (!['validate', 'preview', 'generate', 'check', 'clone', 'help'].includes(command)) { throw new Error(`Unknown command: ${command}`); }
     if (command === 'help') {
+        console.log('Game defaults to MHW. Use --game mhw explicitly if needed; MHWA authoring is not enabled yet.');
         console.log('data:validate | data:preview | data:generate | data:check\ndata:clone -- --kind head --from "Hope Mask" --name "New Mask" [--expansion base]');
         return;
     }
@@ -97,11 +99,12 @@ function main(args) {
     }
     while (args.length) {
         const key = args.shift();
-        if (!['--kind', '--from', '--name', '--expansion'].includes(key) || !args.length) { throw new Error(`Unknown or incomplete option: ${key}`); }
+        if (!['--game', '--kind', '--from', '--name', '--expansion'].includes(key) || !args.length) { throw new Error(`Unknown or incomplete option: ${key}`); }
         options[key.slice(2)] = args.shift();
     }
-    if (command !== 'clone' && Object.keys(options).length) { throw new Error('Options are only supported by clone'); }
-    const directory = path.join(root, 'data/master');
+    if (command !== 'clone' && Object.keys(options).some(key => key !== 'game')) { throw new Error('Catalog options are only supported by clone'); }
+    const profile = requireEditableGame(options.game || 'mhw');
+    const directory = path.join(root, profile.masterDirectory);
     const master = loadMaster(directory);
     const validation = validateMaster(master);
     for (const message of validation.warnings) { console.warn(`Warning: ${message}`); }
@@ -117,7 +120,7 @@ function main(args) {
     console.log(`Preserving ${Object.keys(master.compatibility.searchOverrides).length} documented legacy search/display differences.`);
     if (command === 'validate') { return; }
     const { outputs, ids } = compileMaster(master);
-    const changes = outputChanges(outputs, path.join(root, 'src/data'));
+    const changes = outputChanges(outputs, path.join(root, profile.runtimeDirectory));
     for (const change of changes) {
         console.log(`${change.file}: +${change.added.length} added, ~${change.changed.length} changed, -${change.removed.length} removed`);
         for (const [label, names] of [['+', change.added], ['~', change.changed], ['-', change.removed]]) {
@@ -131,7 +134,7 @@ function main(args) {
     if (command === 'check') { throw new Error('Generated data is stale. Review npm run data:preview, then run npm run data:generate.'); }
     if (command === 'preview') { console.log('Preview only; no files were written.'); return; }
     writeBatch([
-        ...changes.map(change => [path.join(root, 'src/data', change.file), outputs[change.file]]),
+        ...changes.map(change => [path.join(root, profile.runtimeDirectory, change.file), outputs[change.file]]),
         ...registryChanged ? [[path.join(directory, 'ids.json'), ids]] : []
     ]);
     console.log(`Generated ${changes.length} files. Existing unchanged files were left untouched.`);

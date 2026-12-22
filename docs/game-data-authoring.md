@@ -6,6 +6,29 @@ compact and detailed entry by hand.
 
 ## Open the visual editor
 
+The **Game** selector separates MHW from MHWA. MHW retains the existing catalogs
+in `data/master` and its generated runtime files in `src/data`. MHWA is explicitly
+in preparation: `data/mhwa/readiness.json` contains no invented catalog schema,
+charm rules or assumed shared decorations. Its future runtime location is
+`src/data/mhwa`, never the MHW output directory.
+
+Editor reads, writes, deletion and Excel previews are scoped to the selected game.
+MHWA editing and generation are blocked until a dedicated schema and ruleset are
+implemented. Selecting MHWA shows its preparation screen instead of the MHW forms.
+Restart the editor server after installing this change.
+
+The application remembers the selected game. Existing unprefixed local-storage
+keys remain owned by MHW, preserving inventories, builds, charms and blacklists;
+MHWA has a reserved `mhwa:` namespace with no fallback to MHW values. Legacy shared
+links open MHW even if MHWA was last selected. The MHWA screen does not mount the
+MHW storage provider, optimizer, saved-build screen or charm generator.
+
+To enable MHWA later, implement its own catalog schema, compiler, editor adapter,
+runtime entry, ruleset and ID namespace, then confirm compatibility explicitly.
+Changing the profile's status alone does not enable the base-game engine for MHWA.
+The shared profile registry is `src/data/game-profiles.json`; only MHW currently
+has an implemented runtime and authoring adapter.
+
 Double-click **`Open Data Editor.cmd`** in the project folder. Alternatively:
 
 ```powershell

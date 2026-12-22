@@ -1,4 +1,4 @@
-﻿import http from 'node:http';
+import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,9 +8,9 @@ import { loadMaster, outputChanges, writeBatch } from './game-data.mjs';
 import { compileMaster, namespaceFor } from './lib/game-data.mjs';
 import { rejectDuplicateRecord } from './lib/editor-duplicates.mjs';
 import { createImportTemplate, prepareExcelImport } from './lib/excel-import.mjs';
+import { gameProfiles, getGameProfile, requireEditableGame } from './lib/game-profiles.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const masterDirectory = path.join(root, 'data/master');
 const assets = path.join(root, 'scripts/editor');
 const iconDirectory = path.join(root, 'public/images/icons');
 const iconFiles = () => fs.readdirSync(iconDirectory, { withFileTypes: true })
@@ -30,7 +30,10 @@ const readBody = async request => {
         body += chunk;
         if (Buffer.byteLength(body) > 4 * 1024 * 1024) { throw new Error('This edit is too large. Save a smaller batch.'); }
     }
-    return JSON.parse(body);
+    const edit = JSON.parse(body);
+    const requestedGame = request.headers['x-editor-game'] || new URL(request.url, origin).searchParams.get('game') || 'mhw';
+    if (edit.game !== undefined && edit.game !== requestedGame) { throw new Error('Game selection changed. Reload the editor.'); }
+    return edit;
 };
 
 const server = http.createServer(async(request, response) => {
@@ -40,10 +43,17 @@ const server = http.createServer(async(request, response) => {
             send(response, 403, { error: 'Open the editor through its localhost address.' }); return;
         }
         const pathname = new URL(request.url, origin).pathname;
+        const game = getGameProfile(request.headers['x-editor-game'] || new URL(request.url, origin).searchParams.get('game') || 'mhw');
+        const masterDirectory = path.join(root, game.masterDirectory);
+        if (pathname.startsWith('/api/') && pathname !== '/api/catalog') { requireEditableGame(game.id); }
         if (request.method === 'GET' && pathname === '/api/catalog') {
+            if (game.status !== 'ready') {
+                send(response, 200, { game, games: gameProfiles, token, master: null, capabilities: {} }); return;
+            }
+            requireEditableGame(game.id);
             const master = loadMaster(masterDirectory);
             const effectOptions = JSON.parse(fs.readFileSync(path.join(root, 'src/data/effect-options.json'), 'utf8'));
-            send(response, 200, { master, revision: revision(master), token, effectOptions,
+            send(response, 200, { game, games: gameProfiles, master, revision: revision(master), token, effectOptions,
                 icons: iconFiles().map(file => file.slice(0, -4)), capabilities: { deleteEntry: true, deleteAllCatalogs: true, excelImport: true } }); return;
         }
         if (request.method === 'GET' && pathname === '/api/excel-template') {
@@ -66,20 +76,20 @@ const server = http.createServer(async(request, response) => {
                 if (!Object.hasOwn(current.catalogs, edit.kind) || typeof edit.file !== 'string') { throw new Error('Choose a category and .xlsx file.'); }
                 const prepared = await prepareExcelImport(current, edit.kind, Buffer.from(edit.file, 'base64'));
                 if (edit.revision !== revision(loadMaster(masterDirectory))) { throw new Error('Data changed during import. Reload and try again.'); }
-                const changes = outputChanges(prepared.outputs, path.join(root, 'src/data'));
+                const changes = outputChanges(prepared.outputs, path.join(root, game.runtimeDirectory));
                 const importId = randomBytes(24).toString('hex');
                 if (imports.size >= 10) { imports.delete(imports.keys().next().value); }
-                imports.set(importId, { ...prepared, kind: edit.kind, revision: edit.revision, changes, expires: Date.now() + 15 * 60 * 1000 });
+                imports.set(importId, { ...prepared, game: game.id, kind: edit.kind, revision: edit.revision, changes, expires: Date.now() + 15 * 60 * 1000 });
                 send(response, 200, { importId, added: prepared.added, changes, warnings: prepared.warnings }); return;
             }
             const pending = imports.get(edit.importId);
-            if (!pending || pending.revision !== edit.revision) { throw new Error('This preview expired. Import and preview the file again.'); }
+            if (!pending || pending.game !== game.id || pending.revision !== edit.revision) { throw new Error('This preview expired. Import and preview the file again.'); }
             const { master, kind, outputs, ids, changes } = pending;
             writeBatch([
                 [path.join(masterDirectory, master.config.catalogs[kind]), master.catalogs[kind]],
                 [path.join(masterDirectory, 'config.json'), master.config],
                 [path.join(masterDirectory, 'ids.json'), ids],
-                ...changes.map(change => [path.join(root, 'src/data', change.file), outputs[change.file]])
+                ...changes.map(change => [path.join(root, game.runtimeDirectory, change.file), outputs[change.file]])
             ]);
             imports.delete(edit.importId);
             const saved = loadMaster(masterDirectory);
@@ -172,10 +182,10 @@ const server = http.createServer(async(request, response) => {
                 savedId = record.id;
             }
             const { outputs, ids, warnings } = compileMaster(master);
-            const changes = outputChanges(outputs, path.join(root, 'src/data'));
+            const changes = outputChanges(outputs, path.join(root, game.runtimeDirectory));
             if (pathname === '/api/preview') { send(response, 200, { changes, warnings }); return; }
             writeBatch([...sources, [path.join(masterDirectory, 'ids.json'), ids],
-                ...changes.map(change => [path.join(root, 'src/data', change.file), outputs[change.file]])]);
+                ...changes.map(change => [path.join(root, game.runtimeDirectory, change.file), outputs[change.file]])]);
             const saved = loadMaster(masterDirectory);
             send(response, 200, { master: saved, revision: revision(saved), changes, warnings, savedId }); return;
         }
